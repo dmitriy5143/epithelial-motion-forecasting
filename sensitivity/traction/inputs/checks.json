@@ -1,0 +1,23 @@
+{
+  "independent_checked_recordings": [
+    "high_density/island01",
+    "low_density/island01",
+    "cn03_1_4/island01",
+    "cn03_5_8/island05",
+    "cytod/island01"
+  ],
+  "worlds": [
+    "a1_d1",
+    "a1_d2",
+    "a2_d1",
+    "a2_d2",
+    "zero"
+  ],
+  "tested_frame_map_scores": 2325,
+  "maximum_independent_abs_rho_diff": 6.38378239159465e-16,
+  "nominal_all_source_frame_map_scores": 1990,
+  "nominal_max_frame_abs_vs_archive": 6.938893903907228e-16,
+  "frame_table_sha256": "874601a9d6949cb847d4257f3125c200abfc9a17c2dd86d0b6392a2ac048a398",
+  "source_files": 110,
+  "maximum_abs_difference_nominal_traction_magnitude_Pa": 9.094947017729282e-13
+}
