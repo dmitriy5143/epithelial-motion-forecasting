@@ -1,0 +1,63 @@
+{
+  "source_records": [
+    "cn03_1_4/island01",
+    "cn03_1_4/island02",
+    "cn03_1_4/island03",
+    "cn03_1_4/island04",
+    "cn03_5_8/island05",
+    "cn03_5_8/island06",
+    "cn03_5_8/island07",
+    "cn03_5_8/island08",
+    "cytod/island01",
+    "cytod/island02",
+    "cytod/island03",
+    "cytod/island04",
+    "cytod/island05",
+    "cytod/island06",
+    "high_density/island01",
+    "high_density/island02",
+    "high_density/island03",
+    "high_density/island04",
+    "low_density/island01",
+    "low_density/island02",
+    "low_density/island03",
+    "low_density/island04"
+  ],
+  "source_rows": 105890,
+  "alpha": 0.01,
+  "threshold": 0.0,
+  "choice_counts": {
+    "(0.01, 0.0)": 14,
+    "(100.0, 0.0)": 8
+  },
+  "weight": -0.368908557513085,
+  "clip": 1.6775641412520548,
+  "speed_tertiles": [
+    0.04663611347673916,
+    0.1107528515590994
+  ],
+  "means": [
+    [
+      -0.00826612524851665,
+      0.0004298288140218953
+    ],
+    [
+      -0.01663099510785675,
+      -0.0009506286462899551
+    ],
+    [
+      -0.06018983448863236,
+      0.00016313802120312894
+    ]
+  ],
+  "bank_counts": [
+    35297,
+    35296,
+    35297
+  ],
+  "bank_hash": "6ffaacf7423e392a756977c36599b6aa206aba0bef59d8374b46df0624069cd7",
+  "protocol_hash": "a7453eaacd6ef0a9b96919379505e826ceac84fb7bd78da57dd2af6ee299dcbe",
+  "source_table_hash": "f0e1044729725a21c0cd4cad99cabaa326b2c812d8ca3be383090686466daeda",
+  "source_predictions_hash": "68d7c189d306a2cb10be317862d2d87a324b85b28b5db16d1fe77cb02648944a",
+  "code_hash": "66bf6e241f45e58a85595ca902562d1ba559ac4d76cc0a94bbc31709047c1b89"
+}

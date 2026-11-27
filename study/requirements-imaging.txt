@@ -1,0 +1,3 @@
+-r requirements.lock.txt
+tifffile==2025.5.10
+opencv-python-headless==4.11.0.86

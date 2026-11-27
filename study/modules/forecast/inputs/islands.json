@@ -1,0 +1,90 @@
+{
+  "cn03_1_4/island01": {
+    "offset": 6,
+    "condition": "cn03"
+  },
+  "cn03_1_4/island02": {
+    "offset": 6,
+    "condition": "cn03"
+  },
+  "cn03_1_4/island03": {
+    "offset": 6,
+    "condition": "cn03"
+  },
+  "cn03_1_4/island04": {
+    "offset": 6,
+    "condition": "cn03"
+  },
+  "cn03_5_8/island05": {
+    "offset": 6,
+    "condition": "cn03"
+  },
+  "cn03_5_8/island06": {
+    "offset": 6,
+    "condition": "cn03"
+  },
+  "cn03_5_8/island07": {
+    "offset": 6,
+    "condition": "cn03"
+  },
+  "cn03_5_8/island08": {
+    "offset": 6,
+    "condition": "cn03"
+  },
+  "cytod/island01": {
+    "offset": 6,
+    "condition": "cytod"
+  },
+  "cytod/island02": {
+    "offset": 6,
+    "condition": "cytod"
+  },
+  "cytod/island03": {
+    "offset": 6,
+    "condition": "cytod"
+  },
+  "cytod/island04": {
+    "offset": 6,
+    "condition": "cytod"
+  },
+  "cytod/island05": {
+    "offset": 6,
+    "condition": "cytod"
+  },
+  "cytod/island06": {
+    "offset": 6,
+    "condition": "cytod"
+  },
+  "high_density/island01": {
+    "offset": 0,
+    "condition": "high_density"
+  },
+  "high_density/island02": {
+    "offset": 0,
+    "condition": "high_density"
+  },
+  "high_density/island03": {
+    "offset": 0,
+    "condition": "high_density"
+  },
+  "high_density/island04": {
+    "offset": 0,
+    "condition": "high_density"
+  },
+  "low_density/island01": {
+    "offset": 0,
+    "condition": "low_density"
+  },
+  "low_density/island02": {
+    "offset": 0,
+    "condition": "low_density"
+  },
+  "low_density/island03": {
+    "offset": 0,
+    "condition": "low_density"
+  },
+  "low_density/island04": {
+    "offset": 0,
+    "condition": "low_density"
+  }
+}

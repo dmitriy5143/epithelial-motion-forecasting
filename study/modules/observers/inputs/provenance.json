@@ -1,0 +1,94 @@
+[
+  {
+    "film": "Devany180715_FOV2",
+    "source_doi": "10.6084/m9.figshare.14043848.v2",
+    "membership_gfp": {
+      "id": "Devany180715_FOV2",
+      "group": "4_mg_CL",
+      "archive": 26512961,
+      "member": "4mgcl/2/gfp.tif"
+    },
+    "raw_sha256_pcm_array": "49d4a3c8ea06af29b06c69a75810da5220cddd19bb4d7bb4f0f6449facb712bc",
+    "gfp_member_crc32": "6664c78f",
+    "outline_receipt": {
+      "figshare_id": 26512961,
+      "archive": "180715 4mgcl - images.zip",
+      "url": "https://ndownloader.figshare.com/files/26512961",
+      "member": "4mgcl/2/outline15.tif",
+      "local": "Devany180715_FOV2_outline.tif",
+      "bytes": 18904452,
+      "crc32": "ab1efaac",
+      "sha256": "3bc525b40a140b5f0f0ad947460387d09d95f13fbcc96315a19ef50b6d6036b4"
+    },
+    "archived_forecast_sha256": "fb554fefee860150bbd50802e1a63d37eb2ac599564b5ce15eddadfc44482c17",
+    "archived_field_sha256": "92f89b28dcb3ea34d8e445682b3159b395bb23f4fdcdddb80b8e3c70e995ece9"
+  },
+  {
+    "film": "Devany180906_FOV2",
+    "source_doi": "10.6084/m9.figshare.14043848.v2",
+    "membership_gfp": {
+      "id": "Devany180906_FOV2",
+      "group": "FAK_inhibitor",
+      "archive": 26512979,
+      "member": "fak inh/2/gfp.tif"
+    },
+    "raw_sha256_pcm_array": "c5a0c47870da08b1fa8b09507518ceab5389c25c1fd1fe4970977891e38e71ed",
+    "gfp_member_crc32": "4c55c408",
+    "outline_receipt": {
+      "figshare_id": 26512979,
+      "archive": "180906 fak inh - images.zip",
+      "url": "https://ndownloader.figshare.com/files/26512979",
+      "member": "fak inh/2/outline15.tif",
+      "local": "Devany180906_FOV2_outline.tif",
+      "bytes": 9408726,
+      "crc32": "4a7e012a",
+      "sha256": "d18e18c8f1469209bdda0a2bb6da9629b6326649667445692de7d365e70e4175"
+    },
+    "archived_forecast_sha256": "13206df1fb817956f2208c73a44b25b784fe718a914995be6472876e2f6b68b4",
+    "archived_field_sha256": "2605dfd1d342a5c25d9e4571ee817bc710adff731eda80965c2f95d7f492ba5c",
+    "workbook_receipt": {
+      "figshare_id": 26512751,
+      "archive": "180906 star mdck 2mg 500 nM fak inh.zip",
+      "url": "https://ndownloader.figshare.com/files/26512751",
+      "member": "180906_500nMPND11862mgcol_12.xlsx",
+      "local": "Devany180906_table12.xlsx",
+      "bytes": 4527601,
+      "crc32": "e2af3930",
+      "sha256": "655a216fac33541ee5cac2cfacc3c1ee1c9604164953dd8bd72bf415c816458c"
+    }
+  },
+  {
+    "film": "Devany180930_FOV2",
+    "source_doi": "10.6084/m9.figshare.14043848.v2",
+    "membership_gfp": {
+      "id": "Devany180930_FOV2",
+      "group": "WT_2mg_collagen",
+      "archive": 26495855,
+      "member": "180930 wt mdck 2mg col/2/gfp.tif"
+    },
+    "raw_sha256_pcm_array": "1a000dbed0a79c07acbd981021a576b1de16c33a48f1dd1b2d805a43f882c05f",
+    "gfp_member_crc32": "b5201ba0",
+    "outline_receipt": {
+      "figshare_id": 26495855,
+      "archive": "180930 wt mdck 2mg col - images.zip",
+      "url": "https://ndownloader.figshare.com/files/26495855",
+      "member": "180930 wt mdck 2mg col/2/outline15.tif",
+      "local": "Devany180930_FOV2_outline.tif",
+      "bytes": 16679968,
+      "crc32": "68f2be3c",
+      "sha256": "afafd1fd0afac57c3785969112021f1e40b3339f7ce4543caf43f5c7490619f8"
+    },
+    "archived_forecast_sha256": "e1cd179ec87e36200a6d2e02820d8608965d3563282acc7c98bb650f13e962d3",
+    "archived_field_sha256": "f96536d0fc17e2db806cf6299a88ab142e143d6bd0134ca48fd3c6a9ea90cf95",
+    "workbook_receipt": {
+      "figshare_id": 26512793,
+      "archive": "180930 star mdck 2mg col wt.zip",
+      "url": "https://ndownloader.figshare.com/files/26512793",
+      "member": "180930wt2mgcol_12.xlsx",
+      "local": "Devany180930_table12.xlsx",
+      "bytes": 8760268,
+      "crc32": "adc73d20",
+      "sha256": "35dee89b268f126d93445edbe5753cdb796f82fe4f2ba9341b96308006edfd04"
+    }
+  }
+]

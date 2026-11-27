@@ -1,0 +1,14 @@
+# Main findings and figures
+
+The six PNGs and their accompanying tables are copies of the outputs of the four-module calculation. Values are conditional on the indicated recordings. [Reproduction instructions](../README.md) · [Full figure captions](../CAPTIONS.md)
+
+| Scientific question | Figure | Numerical results |
+|---|---|---|
+| Does a set that contains a good candidate improve the issued single-cell forecast? | [1. Candidate coverage and issued predictions](historical/coverage.png) | [MDCK Edge](historical/edge_macro.csv), [DCIS.COM independent repeats](historical/dcis_by_biological_repeat.csv), [training sensitivity](historical/training_and_composition_ranges.csv) |
+| How much do structured kinematics and reconstructed mechanics add? | [2. Kinematics, functionals and mechanics](historical/physics.png) | [Paired velocity contrasts](historical/physics_velocity_contrasts.csv), [functional changes](historical/functional_macro.csv), [mechanical perturbations](historical/mechanical_by_scenario.csv) |
+| Do the candidate directions and the recent velocity history carry information? | [3. Forecast means, angles and temporal support](controls/figure_controls.png) | [Matched-mean distributions](controls/factorial_comparisons.csv), [lag controls](controls/lag_contrasts.csv), [64-candidate controls by cohort](historical/k64_by_dataset.csv) |
+| How do point predictors rank, and does earlier traction correlate with later errors? | [4. Point forecasts and traction](forecast/forecast_traction.png) | [Point errors by cohort](forecast/point_macro.csv), [traction associations](forecast/traction_macro.csv) |
+| Do the five rules retain the same ranking across recording dates? | [5. Three SSBD recording dates](forecast/ssbd265_dates.png) | [Per-recording component RMSE](forecast/point_recordings.csv), filtered to dataset SSBD265 and scope all (the primary capped set) |
+| Does the ranking change when the same predictions are scored with two motion measurements? | [6. Paired movement measurements](observers/figure_devany.png) | [Paired scores on matched Devany windows](observers/devany_comparison.csv) |
+
+On the three historical Edge films the best of 64 directed candidates had endpoint RMSE 5.48 px after observing the target; randomizing angles at matched radii gave 5.57 px. At issue time the reference point had RMSE 20.67 px and the candidate-choice rule selected on validation data had RMSE 20.90 px. On the 22 source islands, scalar memory reduced mean paired velocity RMSE by 8.72% relative to persistence. The additional gain of the spatial operator relative to scalar memory averaged 0.11%, with a conditional recording-bootstrap interval from −0.23% to +0.42%. Point accuracy, retrospective coverage and direction-sensitive distribution scores answer different questions.

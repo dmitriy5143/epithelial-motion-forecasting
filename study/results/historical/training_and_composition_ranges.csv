@@ -1,0 +1,7 @@
+series,contrast,settings,mean,min,max,sample_sd,settings_improved
+composition,point_continuous_gain_pct,6,-0.0965751189311,-0.985927579036,0.583911316742,0.556190859408,3
+composition,ridge_continuous_gain_pct,6,0.343138057818,-0.16692281481,0.813037989756,0.321279868082,5
+composition,validation_selected_selector_gain_pct,6,-0.899055949894,-1.17592220375,-0.321266708603,0.336198447029,0
+optimization,point_continuous_gain_pct,6,0.0585463658092,-0.600556013334,0.363137616027,0.342660833257,5
+optimization,ridge_continuous_gain_pct,6,0.344498973651,0.117362700375,0.625235476107,0.184337535782,6
+optimization,validation_selected_selector_gain_pct,6,-1.19617181143,-2.27924926249,-0.546333352026,0.712343523292,0

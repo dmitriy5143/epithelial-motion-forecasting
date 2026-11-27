@@ -1,0 +1,61 @@
+{
+  "recomputed_outputs": {
+    ".csv": 29,
+    ".png": 6,
+    ".json": 2,
+    ".tif": 6
+  },
+  "source_images_matching_sha256": 273,
+  "ssbd_recordings_remeasured": 3,
+  "primary_checks": {
+    "point_recording_scope_rows": 93,
+    "point_max_abs_vs_archive": 1.2601031329495527e-14,
+    "ssbd_k64_recording_seed_pairs": 9,
+    "ssbd_k64_metrics_checked_per_pair": 6,
+    "ssbd_k64_max_abs_vs_archive": 9.71445146547012e-17,
+    "traction_baseline_maps_and_sensitivities": 1020,
+    "traction_baseline_maps_max_abs": 3.0531133177191805e-16,
+    "traction_recording_model_comparisons_at_full_precision": 69,
+    "traction_max_abs_vs_archive": 1.4016565685892601e-14,
+    "devany_observer_alignment": {
+      "Devany180715_FOV2": {
+        "keys": 159,
+        "models": 5,
+        "max_prediction_vector_error": 5.003707553108402e-17,
+        "max_ncc_outcome_vector_error": 0.0
+      },
+      "Devany180906_FOV2": {
+        "keys": 51,
+        "models": 5,
+        "max_prediction_vector_error": 2.823925224926892e-17,
+        "max_ncc_outcome_vector_error": 0.0
+      },
+      "Devany180930_FOV2": {
+        "keys": 83,
+        "models": 5,
+        "max_prediction_vector_error": 3.1031676915590914e-17,
+        "max_ncc_outcome_vector_error": 0.0
+      }
+    },
+    "source_recording_count": 22,
+    "source_out_of_recording_rows": 105890,
+    "primary_traction_node_intervals": {
+      "Bera": 58621,
+      "Source": 92003
+    }
+  },
+  "numerical_tables_and_json_identical_to_reference": true,
+  "figure_labels_review": {
+    "revised_figures": [
+      1,
+      2
+    ],
+    "unchanged_figures": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "scientific_data_unchanged": true
+  }
+}

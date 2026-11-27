@@ -1,0 +1,4 @@
+method,comparator,mean_paired_gain_pct,lower_pct,upper_pct,n_positive
+spatial,persistence,8.82936857126,7.82449370636,9.79733306542,22
+scalar,persistence,8.71590693886,7.55951777187,9.84718263808,22
+spatial,scalar,0.110093057445,-0.228586269469,0.416444829644,15

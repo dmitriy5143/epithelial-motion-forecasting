@@ -1,0 +1,5 @@
+model,reference,n,energy,reference_energy,mean_paired_change_pct,lower_conditional_pct,upper_conditional_pct,lower_score_records
+corrected_directional,scalar_directional,22,0.0730307849249,0.0759872605557,-4.1951187701,-4.73784979861,-3.70282350004,22
+corrected_random,scalar_random,22,0.073247894408,0.0755521186563,-3.48779499459,-4.28246158612,-2.72676394278,22
+scalar_random,scalar_directional,22,0.0755521186563,0.0759872605557,-0.380428124044,-0.623716072607,-0.13016763612,15
+corrected_random,corrected_directional,22,0.073247894408,0.0730307849249,0.342886648889,0.224458552033,0.472393209716,2
