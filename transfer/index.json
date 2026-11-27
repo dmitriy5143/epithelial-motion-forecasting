@@ -1,0 +1,979 @@
+{
+  "disposition": {
+    "wolf": {
+      "status": "scored",
+      "reason": "Both published phase recordings passed the scale, checksum and imposed displacement checks. Each condition contributes one representative tissue. The two samples have undocumented culture identities.",
+      "scored_records": 2
+    },
+    "known": {
+      "status": "scored",
+      "reason": "All 68 registered tissue fields passed archive conversion checks. Consecutive phase frames from two matched samples supported the velocity units and orientation. The author-defined middle-density panels report five independent source experiments per tissue size.",
+      "scored_records": 68
+    }
+  },
+  "reference": {
+    "wolf": "wolf/scores",
+    "known": "known/results"
+  },
+  "fields": {
+    "wolf": [
+      {
+        "path": "wolf/fields/WOLF_control.npz",
+        "bytes": 756092,
+        "sha256": "f4fe559273227d263f0add34bcf2d3a8497fc808f0ae17becda9c21b6d14a344",
+        "pieces": [
+          [
+            "wolf-fields-001.zip",
+            "wolf/fields/WOLF_control.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "wolf/fields/WOLF_stimulated.npz",
+        "bytes": 750414,
+        "sha256": "33225550972728372f9c5879027f7ff8d9344137c090fb9b0f6e67a4c30fc7b2",
+        "pieces": [
+          [
+            "wolf-fields-001.zip",
+            "wolf/fields/WOLF_stimulated.npz.part00000"
+          ]
+        ]
+      }
+    ],
+    "known": [
+      {
+        "path": "known/fields/F1d1L1.npz",
+        "bytes": 11820155,
+        "sha256": "d26a5299795daee48daa7ea4ab308e68d383d4bae621b79bb4310738c3283e09",
+        "pieces": [
+          [
+            "known-fields-001.zip",
+            "known/fields/F1d1L1.npz.part00000"
+          ],
+          [
+            "known-fields-001.zip",
+            "known/fields/F1d1L1.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d1L2.npz",
+        "bytes": 11784041,
+        "sha256": "c9020ef193ba65daa3d512b7e9c2d55403c59e9304a51344b4dc3259a3d2826b",
+        "pieces": [
+          [
+            "known-fields-001.zip",
+            "known/fields/F1d1L2.npz.part00000"
+          ],
+          [
+            "known-fields-001.zip",
+            "known/fields/F1d1L2.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d1s1.npz",
+        "bytes": 4845381,
+        "sha256": "40e0eeb7bc6a68b086429921055e2e1dc5fe3cb355bade21b56809c1f1bda88c",
+        "pieces": [
+          [
+            "known-fields-001.zip",
+            "known/fields/F1d1s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d1s2.npz",
+        "bytes": 5059899,
+        "sha256": "1eef078726e75d7692e1cb8a097561af0809904cbaf39c2e6185dd445f30c56e",
+        "pieces": [
+          [
+            "known-fields-001.zip",
+            "known/fields/F1d1s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d2L1.npz",
+        "bytes": 12429635,
+        "sha256": "2bae88a8ea8f8cf8f47d80f4095391461caa48bd548c01120eb17173bbd37aaf",
+        "pieces": [
+          [
+            "known-fields-001.zip",
+            "known/fields/F1d2L1.npz.part00000"
+          ],
+          [
+            "known-fields-001.zip",
+            "known/fields/F1d2L1.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d2L2.npz",
+        "bytes": 12609054,
+        "sha256": "30fc3643a058615ce6380dac5459ba3a6cd5170684cebb2fd3c9fa05f25e890c",
+        "pieces": [
+          [
+            "known-fields-001.zip",
+            "known/fields/F1d2L2.npz.part00000"
+          ],
+          [
+            "known-fields-001.zip",
+            "known/fields/F1d2L2.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d2s1.npz",
+        "bytes": 5555242,
+        "sha256": "309524b3c275315201985cfe3145413c5f6b474b29cee47cc16092cbfde22360",
+        "pieces": [
+          [
+            "known-fields-001.zip",
+            "known/fields/F1d2s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d2s2.npz",
+        "bytes": 5804186,
+        "sha256": "4124d514c6653e81364516bfca05a7495df2aa89b29cadf38f57f4d78c52a297",
+        "pieces": [
+          [
+            "known-fields-001.zip",
+            "known/fields/F1d2s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d3L1.npz",
+        "bytes": 11738337,
+        "sha256": "0abbc830553644283a2bb5fb10d9050df70b1306dbc68970c23122196d6a7c62",
+        "pieces": [
+          [
+            "known-fields-002.zip",
+            "known/fields/F1d3L1.npz.part00000"
+          ],
+          [
+            "known-fields-002.zip",
+            "known/fields/F1d3L1.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d3L2.npz",
+        "bytes": 11822651,
+        "sha256": "2e3dc87d0ff47148c70206781c54bc0b74d969d51c2b59b0b5d574295f66d657",
+        "pieces": [
+          [
+            "known-fields-002.zip",
+            "known/fields/F1d3L2.npz.part00000"
+          ],
+          [
+            "known-fields-002.zip",
+            "known/fields/F1d3L2.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d3s1.npz",
+        "bytes": 5161081,
+        "sha256": "5a02ecc8c0690f182313f87dc3c52c6639eae08a3368a0ccc6d579dfa400ee79",
+        "pieces": [
+          [
+            "known-fields-002.zip",
+            "known/fields/F1d3s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d3s2.npz",
+        "bytes": 4843802,
+        "sha256": "49ac4817543ba342c66bcb3c4eed5d5d88a9e334b5af1ba8a7396b072607cf77",
+        "pieces": [
+          [
+            "known-fields-002.zip",
+            "known/fields/F1d3s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d4L1.npz",
+        "bytes": 11950226,
+        "sha256": "cb37fcc03d139b88e1bcb1ed3802413c5b80605591bb04fd729af810ac38a44c",
+        "pieces": [
+          [
+            "known-fields-002.zip",
+            "known/fields/F1d4L1.npz.part00000"
+          ],
+          [
+            "known-fields-002.zip",
+            "known/fields/F1d4L1.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d4L2.npz",
+        "bytes": 11956828,
+        "sha256": "6a73b16f2cff2e9a11126279945269dd9ce9b4f9f07b7ebc155631a84974bf2a",
+        "pieces": [
+          [
+            "known-fields-002.zip",
+            "known/fields/F1d4L2.npz.part00000"
+          ],
+          [
+            "known-fields-002.zip",
+            "known/fields/F1d4L2.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d4s1.npz",
+        "bytes": 5253247,
+        "sha256": "cbf7e7ccfbe65ecf55be789723d8e65665be55353a73dfc9b003a14d779418e9",
+        "pieces": [
+          [
+            "known-fields-002.zip",
+            "known/fields/F1d4s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F1d4s2.npz",
+        "bytes": 4988297,
+        "sha256": "da9ee30c55b2a8e38aa29a8fc3d1eaa4635d008df4d75007b05731c5797ae062",
+        "pieces": [
+          [
+            "known-fields-002.zip",
+            "known/fields/F1d4s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d1L1.npz",
+        "bytes": 11832267,
+        "sha256": "240e3d5e201ea90cd7203343a55f56dd7f3a4405c673baaf3bd7a2e9f2cb3919",
+        "pieces": [
+          [
+            "known-fields-003.zip",
+            "known/fields/F3d1L1.npz.part00000"
+          ],
+          [
+            "known-fields-003.zip",
+            "known/fields/F3d1L1.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d1L2.npz",
+        "bytes": 12042909,
+        "sha256": "a824c3bbd3e5e32813b213847828fa54f8fe6720cd83cde0e6cb4a082a7e2d5e",
+        "pieces": [
+          [
+            "known-fields-003.zip",
+            "known/fields/F3d1L2.npz.part00000"
+          ],
+          [
+            "known-fields-003.zip",
+            "known/fields/F3d1L2.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d1s1.npz",
+        "bytes": 4781554,
+        "sha256": "1f0d6af76c867677d091269f6d7d9b4b0f36896dee7e54552b81a464ad3d064a",
+        "pieces": [
+          [
+            "known-fields-003.zip",
+            "known/fields/F3d1s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d1s2.npz",
+        "bytes": 4887769,
+        "sha256": "6d845f67a9cffaa333115190bca67a627ec1b0c82389c5c2656fa6b0d9ee90d0",
+        "pieces": [
+          [
+            "known-fields-003.zip",
+            "known/fields/F3d1s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d2L1.npz",
+        "bytes": 11446422,
+        "sha256": "e1f7ec0e8f13c42f80ca02798167408b19464092e0e33583b2278e071bd70238",
+        "pieces": [
+          [
+            "known-fields-003.zip",
+            "known/fields/F3d2L1.npz.part00000"
+          ],
+          [
+            "known-fields-003.zip",
+            "known/fields/F3d2L1.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d2L2.npz",
+        "bytes": 11373136,
+        "sha256": "9b53028748193cd748eeb4353616c13da09e9ee7c1c650a82c275ff16f4a7ddc",
+        "pieces": [
+          [
+            "known-fields-003.zip",
+            "known/fields/F3d2L2.npz.part00000"
+          ],
+          [
+            "known-fields-003.zip",
+            "known/fields/F3d2L2.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d2s1.npz",
+        "bytes": 4467397,
+        "sha256": "d053a2c1e72a1c902534f0e5fef91090926b967c7c676a183e504c0f911023bc",
+        "pieces": [
+          [
+            "known-fields-003.zip",
+            "known/fields/F3d2s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d2s2.npz",
+        "bytes": 4693156,
+        "sha256": "e805ff1ce55169d26394cf41e7c0a6060d4bf165eeaa04720a1ad4f6e5e63138",
+        "pieces": [
+          [
+            "known-fields-003.zip",
+            "known/fields/F3d2s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d3L1.npz",
+        "bytes": 11539087,
+        "sha256": "282dd910f2b94c49cfa45f8131862f30963b3e10684f3fb7195d71ec7ce67202",
+        "pieces": [
+          [
+            "known-fields-003.zip",
+            "known/fields/F3d3L1.npz.part00000"
+          ],
+          [
+            "known-fields-004.zip",
+            "known/fields/F3d3L1.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d3s2.npz",
+        "bytes": 4981812,
+        "sha256": "5caa79e8a424cb6128a01d628db48721b00b3186e51dd6cf52b6259f9efaba1f",
+        "pieces": [
+          [
+            "known-fields-004.zip",
+            "known/fields/F3d3s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d4L1.npz",
+        "bytes": 11744171,
+        "sha256": "f9b4cefad0b6a655aff113cbaf5fb011850d457446b76af13824a6a55f225a04",
+        "pieces": [
+          [
+            "known-fields-004.zip",
+            "known/fields/F3d4L1.npz.part00000"
+          ],
+          [
+            "known-fields-004.zip",
+            "known/fields/F3d4L1.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d4L2.npz",
+        "bytes": 12170796,
+        "sha256": "7b2743e4e57090e0429674039bb9b59ce2386561afb3d6e89852efeed3ddbbcd",
+        "pieces": [
+          [
+            "known-fields-004.zip",
+            "known/fields/F3d4L2.npz.part00000"
+          ],
+          [
+            "known-fields-004.zip",
+            "known/fields/F3d4L2.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d4s1.npz",
+        "bytes": 5138956,
+        "sha256": "f00b11365cc91fc0034419b4ccec2a7fe2e2637060b60fbcab350e6d1d5e1d85",
+        "pieces": [
+          [
+            "known-fields-004.zip",
+            "known/fields/F3d4s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F3d4s2.npz",
+        "bytes": 4760292,
+        "sha256": "119b060b2eeb7d88963648d6f410ec775a376c8d422fb370f2713d5f3195ccb6",
+        "pieces": [
+          [
+            "known-fields-004.zip",
+            "known/fields/F3d4s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d1s1.npz",
+        "bytes": 4490140,
+        "sha256": "1f824d34339ee53e2d42582873a41604c5fee2f7c5b5a3a98a69469b61bff72d",
+        "pieces": [
+          [
+            "known-fields-004.zip",
+            "known/fields/F5d1s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d1s2.npz",
+        "bytes": 4729142,
+        "sha256": "906d455890183a4974cdbf0fb75980adac48bebfa8c1df00429ae42532d2c03d",
+        "pieces": [
+          [
+            "known-fields-004.zip",
+            "known/fields/F5d1s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d1s3.npz",
+        "bytes": 4966653,
+        "sha256": "7bc0b45264b9a5e6f27130c91ffd3258e3316fbc2263747b8d85c8d5462b34bd",
+        "pieces": [
+          [
+            "known-fields-004.zip",
+            "known/fields/F5d1s3.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d1s4.npz",
+        "bytes": 4932642,
+        "sha256": "0a6178dd3d7401e26cae55eb408f732c7f062e1ec6ee3846621976fab7f94aac",
+        "pieces": [
+          [
+            "known-fields-004.zip",
+            "known/fields/F5d1s4.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d1s5.npz",
+        "bytes": 5108484,
+        "sha256": "781b3108d14fb8789208239c7e05d87bf55131f26649a7f3919c86bf8ad97420",
+        "pieces": [
+          [
+            "known-fields-004.zip",
+            "known/fields/F5d1s5.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d1s6.npz",
+        "bytes": 4842482,
+        "sha256": "b9a7640bdd7586a3394897d55d41d9680bff696056e41bc3d3b08afc5f71e191",
+        "pieces": [
+          [
+            "known-fields-004.zip",
+            "known/fields/F5d1s6.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d2L1.npz",
+        "bytes": 11504919,
+        "sha256": "ffb9e2627722fecd0a6def6593f12d1a500c21cdea20c4c5157f67df98411a94",
+        "pieces": [
+          [
+            "known-fields-005.zip",
+            "known/fields/F5d2L1.npz.part00000"
+          ],
+          [
+            "known-fields-005.zip",
+            "known/fields/F5d2L1.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d2L2.npz",
+        "bytes": 11983628,
+        "sha256": "e8bdb678cd450aa5669f8b58925bd5393e2131aaff095f673405e5969ed6f258",
+        "pieces": [
+          [
+            "known-fields-005.zip",
+            "known/fields/F5d2L2.npz.part00000"
+          ],
+          [
+            "known-fields-005.zip",
+            "known/fields/F5d2L2.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d2L4.npz",
+        "bytes": 10997144,
+        "sha256": "058f4a9308044dc093bcce055b1240d00cb34b85b7ba900886a6ce38dba545d4",
+        "pieces": [
+          [
+            "known-fields-005.zip",
+            "known/fields/F5d2L4.npz.part00000"
+          ],
+          [
+            "known-fields-005.zip",
+            "known/fields/F5d2L4.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d3s1.npz",
+        "bytes": 4510302,
+        "sha256": "f635e5d5f49b2dca9ce3354345e7e0ea20a337b51791c8da709f3e9963aa7205",
+        "pieces": [
+          [
+            "known-fields-005.zip",
+            "known/fields/F5d3s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d3s2.npz",
+        "bytes": 4616497,
+        "sha256": "f66278c3767bfbf38e177a98d40253c03b034fe7b69e9f9d0c9ea22aaab39ec2",
+        "pieces": [
+          [
+            "known-fields-005.zip",
+            "known/fields/F5d3s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d3s3.npz",
+        "bytes": 5181530,
+        "sha256": "fab54c8b5a23d42c104fdddf85aff416e1d1c2c95ccba08419ecd2444695579a",
+        "pieces": [
+          [
+            "known-fields-005.zip",
+            "known/fields/F5d3s3.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d3s4.npz",
+        "bytes": 4913226,
+        "sha256": "5529f655d5974ac528e48331d1a472ff0a2b42efbbee744eb5583316095e25d6",
+        "pieces": [
+          [
+            "known-fields-005.zip",
+            "known/fields/F5d3s4.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d4s1.npz",
+        "bytes": 4253086,
+        "sha256": "6375cd0f78487bd41e8f1a908ee3dfd0bb0597043fd45e7c01de0ed9223984ca",
+        "pieces": [
+          [
+            "known-fields-005.zip",
+            "known/fields/F5d4s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F5d4s2.npz",
+        "bytes": 4508486,
+        "sha256": "3ddbeeabe1264b035e8176226498bc5c202db5b57d0b017b258dead480cb4a7c",
+        "pieces": [
+          [
+            "known-fields-005.zip",
+            "known/fields/F5d4s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F7d1L1.npz",
+        "bytes": 11561790,
+        "sha256": "fb838ca46dc3d0733532a05bfbc4c308187d4bf2201747d8139a9327adbf11ba",
+        "pieces": [
+          [
+            "known-fields-005.zip",
+            "known/fields/F7d1L1.npz.part00000"
+          ],
+          [
+            "known-fields-005.zip",
+            "known/fields/F7d1L1.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F7d3s1.npz",
+        "bytes": 4822462,
+        "sha256": "99ae9bdd2b3475210d3147fe2736f0dc526d9483bd69bc4effcf870af0a10889",
+        "pieces": [
+          [
+            "known-fields-006.zip",
+            "known/fields/F7d3s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F7d4s1.npz",
+        "bytes": 5073669,
+        "sha256": "358a1be7507249d870568cdaf6c92a3830d9ea0a72c5f84a9cb77a83672024b2",
+        "pieces": [
+          [
+            "known-fields-006.zip",
+            "known/fields/F7d4s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d1s1.npz",
+        "bytes": 4235040,
+        "sha256": "2d9dd632d2419ed6defc58007ca8cd43c26bdadb5a0e6c84554025f882306f9f",
+        "pieces": [
+          [
+            "known-fields-006.zip",
+            "known/fields/F8d1s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d1s2.npz",
+        "bytes": 3983126,
+        "sha256": "edbbcebe3da0e62864f22daefddb10d250dc409ce0f4975217b901d962a2dede",
+        "pieces": [
+          [
+            "known-fields-006.zip",
+            "known/fields/F8d1s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d1s3.npz",
+        "bytes": 4519299,
+        "sha256": "648143e36654b66ce8da61d7ef2023872fb672745b7e364a4e4ae6ed9b50ed93",
+        "pieces": [
+          [
+            "known-fields-006.zip",
+            "known/fields/F8d1s3.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d1s4.npz",
+        "bytes": 4549231,
+        "sha256": "9772845ee42b2cdc44f63ed1e14735da7945587c5039cf39b82777bb64f534fa",
+        "pieces": [
+          [
+            "known-fields-006.zip",
+            "known/fields/F8d1s4.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d1s5.npz",
+        "bytes": 4598712,
+        "sha256": "eea35482255103f92173d66909897f1dcc59c89a5aea5257e5e2ee8ab9b9ed66",
+        "pieces": [
+          [
+            "known-fields-006.zip",
+            "known/fields/F8d1s5.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d1s6.npz",
+        "bytes": 4560941,
+        "sha256": "8f299f1b3855502bc434459d60c862457de4d2aa1af7344ab0622d9209357ed7",
+        "pieces": [
+          [
+            "known-fields-006.zip",
+            "known/fields/F8d1s6.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d2L1.npz",
+        "bytes": 11323704,
+        "sha256": "727e6384020a0648c418deee5274a7c0058d849ec8bfaa238ffd815467342eb9",
+        "pieces": [
+          [
+            "known-fields-006.zip",
+            "known/fields/F8d2L1.npz.part00000"
+          ],
+          [
+            "known-fields-006.zip",
+            "known/fields/F8d2L1.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d2L2.npz",
+        "bytes": 11200574,
+        "sha256": "ea7951be310ea3789dd1c8723d51c8f0ab1e8d12947d1d449151894f87485494",
+        "pieces": [
+          [
+            "known-fields-006.zip",
+            "known/fields/F8d2L2.npz.part00000"
+          ],
+          [
+            "known-fields-006.zip",
+            "known/fields/F8d2L2.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d2L3.npz",
+        "bytes": 10822779,
+        "sha256": "a1fdc0c600cd8cf499364b60d9b8ee72c53688b3fa3779128957c3bb0ed8d0f2",
+        "pieces": [
+          [
+            "known-fields-006.zip",
+            "known/fields/F8d2L3.npz.part00000"
+          ],
+          [
+            "known-fields-006.zip",
+            "known/fields/F8d2L3.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d3s1.npz",
+        "bytes": 4393573,
+        "sha256": "bdc4905c48174b0b27094c4175104efdb92851788bcdf7fcbbdf5f4ae9f89669",
+        "pieces": [
+          [
+            "known-fields-006.zip",
+            "known/fields/F8d3s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d3s2.npz",
+        "bytes": 3807229,
+        "sha256": "9348a26d614412b4c61c3d7f4ce7e361f86a6971fb4eaadd628d23a2e261e9bd",
+        "pieces": [
+          [
+            "known-fields-007.zip",
+            "known/fields/F8d3s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d3s5.npz",
+        "bytes": 4598896,
+        "sha256": "e9f10edb9a1115d6598e11af357fcc568c7f11029ef7944bcae89b82ed3bf994",
+        "pieces": [
+          [
+            "known-fields-007.zip",
+            "known/fields/F8d3s5.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d3s6.npz",
+        "bytes": 4926590,
+        "sha256": "20880f3d5154a05ca7b828beb59a8b948ba94ccbe2d4938a66c262f394c0d510",
+        "pieces": [
+          [
+            "known-fields-007.zip",
+            "known/fields/F8d3s6.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d4s1.npz",
+        "bytes": 4366651,
+        "sha256": "7bca90b7bbc5b3abeaa18754436af0ee8467ecde7b010ee24184b3afbab63d8d",
+        "pieces": [
+          [
+            "known-fields-007.zip",
+            "known/fields/F8d4s1.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d4s2.npz",
+        "bytes": 4326156,
+        "sha256": "3a6927e12422b16efa416c3d95f7bd051e29bb3281edc3d52830ff2ce73fff39",
+        "pieces": [
+          [
+            "known-fields-007.zip",
+            "known/fields/F8d4s2.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d4s3.npz",
+        "bytes": 4584758,
+        "sha256": "a90e149797772778b7605164603f39648fd3d1ee48a29397e9d07f6ec016217c",
+        "pieces": [
+          [
+            "known-fields-007.zip",
+            "known/fields/F8d4s3.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d4s4.npz",
+        "bytes": 4511853,
+        "sha256": "8289dcc4b95dbd6aa5477fc7efde0b6a71a19d6502146d30ac215eef1ee817aa",
+        "pieces": [
+          [
+            "known-fields-007.zip",
+            "known/fields/F8d4s4.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F8d4s5.npz",
+        "bytes": 4773948,
+        "sha256": "81d6fba4c28e36f9711f99f7bf1798185291a1b13ec9df6c9dd8c03b192a63e0",
+        "pieces": [
+          [
+            "known-fields-007.zip",
+            "known/fields/F8d4s5.npz.part00000"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F9d1L1.npz",
+        "bytes": 11330907,
+        "sha256": "94230fb7452b7de82a0f8f5145270df733bf409d139b9a6d68a23aa420609740",
+        "pieces": [
+          [
+            "known-fields-007.zip",
+            "known/fields/F9d1L1.npz.part00000"
+          ],
+          [
+            "known-fields-007.zip",
+            "known/fields/F9d1L1.npz.part00001"
+          ]
+        ]
+      },
+      {
+        "path": "known/fields/F9d2s1.npz",
+        "bytes": 4605249,
+        "sha256": "12154566c18b3d15ada798179ee3a8fe3db8efc6697e92123885ada8ab1c2cc7",
+        "pieces": [
+          [
+            "known-fields-007.zip",
+            "known/fields/F9d2s1.npz.part00000"
+          ]
+        ]
+      }
+    ]
+  },
+  "archives": {
+    "known-fields-001.zip": "d0032930ba3ce03fde3249d9cd3f19c2411d2e7c8dd9e88bd2db78f8c445a804",
+    "known-fields-002.zip": "538dd5c4007649292a8f813a58df84b7b383b22bd905540758611076af9db374",
+    "known-fields-003.zip": "2d721fb0a07dd3d6a0d0c007a5bcf9c8128488ba1539be6132e2563600ef5715",
+    "known-fields-004.zip": "b43a4f733924a68415b1c434b5c298b502b5881cee53ed3ed87c99452969f729",
+    "known-fields-005.zip": "844fbd0b1963af8d64635f4583a61d3fe235d049a9738bc04af221254638a99a",
+    "known-fields-006.zip": "264c76fbac1273ecdf69d8a2062b05ce78e689955ccad2ddd6c4ffc3c5e9a16a",
+    "known-fields-007.zip": "36433323e5925684b7b5815e28c579da7ce6754120e65010127c100a307d57c2",
+    "wolf-fields-001.zip": "8676120284fd83cef048c9d97bf6766d30eb979c75358a35848230c2918a2682"
+  },
+  "core_sha256": {
+    "FIELD_SHA256SUMS": "9069b6fc99a3c41baef9f84d2e778fdf62fce70ca19cab6f6109a2916b541839",
+    "README.md": "8edb53e6fdd111f510fa8909019f39dd8ac4aa7d0a065bd5f6f4cb539cd143e2",
+    "RESULTS.md": "5581b4860e6ccb9385600d5b2ea285ec252e2152485a4bb6b85db4757289226c",
+    "combine.py": "06abb096374ed19d415c15417e34f6444e311c4d62e8f11148f64e3d6835d73b",
+    "environment.json": "935a97a1c8bd7371f38c4c63ff1fc80ff31b783931577c878668eedf9e040a65",
+    "known/ContinuityEqn_FVM.m": "044e610c911c0083860083689d3d5c7e8e6d6fb0d37da997328d8ef24ae89906",
+    "known/acquisition/Kymographs.mat/source_md5.txt": "ad6f82c650d1846396c2891dcb115bc237e836d39b2df0ecacd8cfabe1d73c40",
+    "known/acquisition/PIVunsmoothed.mat/source_md5.txt": "fbda726bb4fe46cb03593bf9dcb29ea417b45433bab7af7928197b2e35f0780e",
+    "known/archive_components.json": "978cc709ec06ff0dc01e93ca214ba46b4531716672e613a8b7885d92e17d5511",
+    "known/convert_and_score.py": "975e07eaccafc92cb4f61989475b336da42200d710fd997cb39df6db4d5c1db1",
+    "known/fetch_components.py": "50c5b8399c8eb8b4f44b1ee2a5652d840264a81bf4d8a88778236e111a9711fc",
+    "known/heinrich_metadata.json": "a8ac066f4de865e9732d7c9350a8e7d8dd458ea3542a720e9212bb264a82c2eb",
+    "known/inspect_mat.py": "6e8deab4bdcd998706ce1c9f7ed12549749b09b59290ede2a1e606bcc8eab9c1",
+    "known/measure_units.py": "f2dc7eda689586985bdcc4c86fe4d8d2fa7ba75c06ed7f96e316e789ab737c8f",
+    "known/measurement_timing.csv": "d0c268d990547956f0af75a808bd5247e2f42354be5d6aa136b88e02d88e41cf",
+    "known/measurement_validation.json": "28d2b7a0aab2f9a9754fa833b63faf309b83fea908061b7110fd45abb0028fe9",
+    "known/middle_density_groups.csv": "05a3bce934757d4e10057d9671d1e3a64c2d33bc0384e3205c5874f3b7c876f8",
+    "known/middle_density_sizes.csv": "08975e1213f8cbe83fc423909b1a3f583a0b764e6a0bbb4872dcf4ef75b9f6e6",
+    "known/piv_headers.json": "35b6ad9b663904dea7bb34fcd6d9ffbbed9c70841f7d51179995971c96066fe5",
+    "known/rebuild_from_zenodo.py": "410338242c54f02ee00accb8475bae8dc909ac8427fe72cf2d8c54fd39bc123e",
+    "known/results/bank_recordings.csv": "c7167d47dc1acb243a7e31d0272af589b1084da9610b5bf5dab0375eedd880a7",
+    "known/results/bank_seeds.csv": "3fba72094bb17ecd3ae35f0ca06bd05ef976e09879f2432c13b8e2d3d4af609d",
+    "known/results/conditions.csv": "3cb5f370e96a217b7f408cbca586687e190238a9dfe29248c8c7ec625d853ac0",
+    "known/results/groups.csv": "4b440ee96206da1717123d328750359ad2e59507e682ed5da6560e6e4e4a8276",
+    "known/results/inputs.json": "f183a3a29d13168c7f558e1da1e8e8f7fa39522613fc24891e825f0fd4bd91df",
+    "known/results/intervals.csv": "207ce6958959f914f06b45420e41b3fbda3ec00c36f3ef3c4af514d9e4a7d81e",
+    "known/results/points.csv": "cfa4e9d2407d1fbadc7f17ba984f42f03e7cc8508764ab3093ac691c3ef95cd6",
+    "known/results/support.csv": "62eefd2850244c5727c73fda7607a1b3a68e85a8f06425ab865931b5a2e45b93",
+    "known/roster.csv": "6bcbed2e7b9c1b85d4a0f597e395f4d600642deea6bb401d38abae1ca8cef1ff",
+    "known/sensitivity.py": "cfbbde92626fc521819f32924d87ec9de41ba335f268b86b517e17fca14516f5",
+    "known/source_lock.json": "3d8626373e0e569cdbd03f4fc076b5537f7b256065163d35335eefd43c2b465e",
+    "known/source_protocol.md": "4064e2c977edb78b8f06158cf47579e95c16f609e520e3b6a0e0c05f37667f9f",
+    "known/t0SummaryStats.mat": "73e1ad42c8c5122e72f3374185d51d006875a85fd4594eb5226eeca01a0b9ed9",
+    "known/uncapped_sensitivity.csv": "bf58c6c25fc452626b590a9bd7f4791ee924e25bf2973435526af8463e34ac82",
+    "known/unpack.py": "4c5ca0e24c34ccc6ed8277132cde23a3fd3469ecb059c1038c6496d83c8e9fe7",
+    "known/verify_roster.py": "36dcd5d334a2cc7d06bf3fd15443c60d07146297beda81dffd1cb5bf366399b1",
+    "manuscript_table.csv": "2a8ff874c5133074772e0a63c3b2938204fdeca4ba597b0a91a7cdb17ebd4a22",
+    "pipeline/audit_support.py": "0a31009ae4ff113ebff0074bee7b2ae34c1daf518993f08de8f66989fc5772d1",
+    "pipeline/frozen.py": "dd1f545a62f49d9fe3e3ee79afdbb53fae68cfb2b8b9f7ed06de2eaba780ecde",
+    "pipeline/inputs/controls.json": "7fc1f6c419b2b2965e2ebc52e3e4638c05b29f0a6f76553d887e4a8d174dd241",
+    "pipeline/inputs/donors.npz": "6ffaacf7423e392a756977c36599b6aa206aba0bef59d8374b46df0624069cd7",
+    "pipeline/inputs/scalar.json": "3d547adf5c0ce2274404005b441dae84aeeb92f21e12db573d0bfdd239d7e409",
+    "pipeline/measure.py": "8e545952a8568941cb0a59ce089c7166744e3ca6c3cfd1113f100d16ad84e062",
+    "pipeline/ncc.py": "8c81a25f2e727b5f0dcc606bfd06c97fb87829f22417fe441731876bf642f88a",
+    "pipeline/protocol.md": "f057949d4834b45f0d346d57e12decf0d76a98f6bff71d8c4026730027e061bd",
+    "pipeline/protocol_lock.json": "df0e66e818fc8175cb839f41d63d8bfed471d935c7f99661ddfa3ddd9179da91",
+    "pipeline/score.py": "41e48456de406ef87f7080e0991c2fc308602d9a91a54328e73a4d901040e8b8",
+    "pipeline/validation/heinrich_groups.json": "15e6d8aabf5e426f3f802b2b0edb2f5eeccd2518ebf67a0519d1a75a802cb070",
+    "pipeline/validation/heinrich_independent.json": "d68bdbce7816e7707f90ac040627b82554e8ea83fe5d14298e96520e8922f9f0",
+    "pipeline/validation/heinrich_native.json": "429fc088659494a98c736eb7bae95424335c2272426644f74fff51e0989c1c6f",
+    "pipeline/validation/heinrich_support.json": "f7eb7ea1d757d435f38c844093f25e7e04a9232a500383d27357b3eb872c91da",
+    "pipeline/validation/wolf_groups.json": "66a70caa8a4ee5f53921bfba96f2894417df4e044e4cc3449f7a3b22ad47d5fb",
+    "pipeline/validation/wolf_native.json": "4b191a312f2485e3fc1e7ac20bc62034498d7122ece1dd7b1eeb7dc0c4f917da",
+    "pipeline/validation/wolf_support.json": "e312a3316c19dfb09a5c312090c4f07912d49cdf345f4dd9f94b7b77e54302f8",
+    "pipeline/verify_groups.py": "2cbe4b602314635df01efac37e87f0e9b648781c868141ebd0e5ffe89df37848",
+    "pipeline/verify_native.py": "ef1ca0d118a44ea138aa51dff6db0e0430fd3a8af75d972ba03f7ca79e7041cd",
+    "pipeline/verify_new.py": "e41a55b1167f892938f3c9cb8cb5ddbf4a4cf70210a3697f2a038d91d4e28098",
+    "protocol.md": "601665d88dc8bd5f28be51733fd12e1177a1854dde882350a2b7bbce4a1ec1d2",
+    "protocol_frozen_utc.txt": "271d532c9b6207509d28d701ffab79a5f37a57e6a3bc1202769f893d9ef1ef31",
+    "protocol_versions.json": "efd56cd4c3198c59c4be0d28612535c63f599f2b5b193a05d55fd7d18ac8ea69",
+    "replay.py": "9ce21570c6508befb2a70529ff942da5a00d6e3178d830ee68ea3665744735a0",
+    "requirements.txt": "fbe590d9f570db6b89db605c2465c951abae53c3b7edba22febe4b668f71c7ef",
+    "verify_protocols.py": "b419f3c6e6925a6267bd1ea8864c800cb806e367dd9231f8b5c6129f7312f792",
+    "wolf/acquire.py": "48877338bc3f47e7570e8592fd192783ad5726a6b19521d885f570f2db3757ef",
+    "wolf/deposit.json": "c563f232ff22d35b37a51751ecaaa4aff93fe8151c69b3754e65d1d921b96931",
+    "wolf/fields/WOLF_control.json": "2bf64f1391b9266299588adfb426e4e64e2ee5e58adec2e38fc6796dcf0a25bd",
+    "wolf/fields/WOLF_stimulated.json": "7db119e7f576c5d531bef1ceb7a81c27230d02fc8ce82f88cde22a0e538da17c",
+    "wolf/independent.json": "7612156aa9fc0c5846a6af31c8b1c01e06a32b0cd0683ba1a47bc1bbc06fe590",
+    "wolf/locked_utc.txt": "dc7f692a7f749b6665dd84e7c5f39cae9bf8ddf341429a56a43ed12c6fd214f4",
+    "wolf/prepare.py": "7be18e2d148d35a086847c1d9bbd75d6b5a2b71048f0542a511735d3470db854",
+    "wolf/protocol.md": "57ae930f5ef69afdb7c9cec848edc960998416d3eff6a67c49d9df38de06bcca",
+    "wolf/protocol.sha256": "ad59ba1de28734b9bf5f7ad8d8e4c5ce84e96fd947d7bf49e6dea51c164f5d3c",
+    "wolf/roster.csv": "f34942314742b3ae3a4c3f4afe06e20338a525ef653ff43f8779b10c10fa0d90",
+    "wolf/scores/bank_recordings.csv": "9bb87ea5f48aec716044c629667ed3b52d4f8979d52be006a9f5ed26c1fd27bd",
+    "wolf/scores/bank_seeds.csv": "fe6d5d0e6dfdc19ecee2ff49c44efab71935506706f5a49bb5d3884d2f45774d",
+    "wolf/scores/conditions.csv": "e690e45d644671346f15e7fe0633a164b3c757fff6fbd73c5d0499528bcf54b3",
+    "wolf/scores/groups.csv": "b06b258ec75d353ddd0f8a5857d9184b421eb2067657fa2224d449bfab3c6c0e",
+    "wolf/scores/inputs.json": "f6b2299311399b4c1d795d55e842dc778d43642000b263c429ba27b214533bcc",
+    "wolf/scores/intervals.csv": "5e6ffebb24675f17844b2d59986c65d33a018bbc20d923fb24cd6569fe229eb2",
+    "wolf/scores/points.csv": "2ff8d657a5d62af67f31ae8109bc42ac6e0244239e6285d8f6ec142351160f4a",
+    "wolf/scores/support.csv": "ba84afa61f1722bb107722ad50c12d16a74327960564cb3a24cd93a508f4e773"
+  }
+}

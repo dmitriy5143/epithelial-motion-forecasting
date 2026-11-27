@@ -1,0 +1,549 @@
+{
+  "method": "Independent real-vector formulation and explicit distinct pair enumeration",
+  "records": [
+    {
+      "recording": "Heinrich_F1d1L1",
+      "n": 18044,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 1.0408340855860843e-16
+    },
+    {
+      "recording": "Heinrich_F1d1L2",
+      "n": 18046,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 6.938893903907228e-18,
+      "bank_max_abs": 1.0408340855860843e-16
+    },
+    {
+      "recording": "Heinrich_F1d1s1",
+      "n": 18043,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 1.0408340855860843e-16
+    },
+    {
+      "recording": "Heinrich_F1d1s2",
+      "n": 18042,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 6.938893903907228e-18,
+      "bank_max_abs": 1.734723475976807e-16
+    },
+    {
+      "recording": "Heinrich_F1d2L1",
+      "n": 18043,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 8.326672684688674e-17
+    },
+    {
+      "recording": "Heinrich_F1d2L2",
+      "n": 18036,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 1.1796119636642288e-16
+    },
+    {
+      "recording": "Heinrich_F1d2s1",
+      "n": 18041,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 6.245004513516506e-17
+    },
+    {
+      "recording": "Heinrich_F1d2s2",
+      "n": 18042,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 1.3877787807814457e-16
+    },
+    {
+      "recording": "Heinrich_F1d3L1",
+      "n": 18045,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 6.938893903907228e-18,
+      "bank_max_abs": 6.245004513516506e-17
+    },
+    {
+      "recording": "Heinrich_F1d3L2",
+      "n": 18043,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 2.0122792321330962e-16
+    },
+    {
+      "recording": "Heinrich_F1d3s1",
+      "n": 18040,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 9.71445146547012e-17
+    },
+    {
+      "recording": "Heinrich_F1d3s2",
+      "n": 18043,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 1.1102230246251565e-16
+    },
+    {
+      "recording": "Heinrich_F1d4L1",
+      "n": 18043,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 9.71445146547012e-17
+    },
+    {
+      "recording": "Heinrich_F1d4L2",
+      "n": 18041,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 7.632783294297951e-17
+    },
+    {
+      "recording": "Heinrich_F1d4s1",
+      "n": 18037,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 1.3877787807814457e-16
+    },
+    {
+      "recording": "Heinrich_F1d4s2",
+      "n": 18046,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 9.71445146547012e-17
+    },
+    {
+      "recording": "Heinrich_F3d1L1",
+      "n": 17789,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 8.326672684688674e-17
+    },
+    {
+      "recording": "Heinrich_F3d1L2",
+      "n": 17792,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 9.71445146547012e-17
+    },
+    {
+      "recording": "Heinrich_F3d1s1",
+      "n": 17785,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 6.938893903907228e-18,
+      "bank_max_abs": 7.632783294297951e-17
+    },
+    {
+      "recording": "Heinrich_F3d1s2",
+      "n": 17786,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 6.938893903907228e-18,
+      "bank_max_abs": 8.326672684688674e-17
+    },
+    {
+      "recording": "Heinrich_F3d2L1",
+      "n": 17782,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 8.326672684688674e-17
+    },
+    {
+      "recording": "Heinrich_F3d2L2",
+      "n": 17790,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 1.1102230246251565e-16
+    },
+    {
+      "recording": "Heinrich_F3d2s1",
+      "n": 17781,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 1.6653345369377348e-16
+    },
+    {
+      "recording": "Heinrich_F3d2s2",
+      "n": 17786,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 1.1102230246251565e-16
+    },
+    {
+      "recording": "Heinrich_F3d3L1",
+      "n": 17780,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 8.326672684688674e-17
+    },
+    {
+      "recording": "Heinrich_F3d3s2",
+      "n": 17778,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 9.71445146547012e-17
+    },
+    {
+      "recording": "Heinrich_F3d4L1",
+      "n": 17789,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 9.71445146547012e-17
+    },
+    {
+      "recording": "Heinrich_F3d4L2",
+      "n": 17789,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 1.942890293094024e-16
+    },
+    {
+      "recording": "Heinrich_F3d4s1",
+      "n": 17786,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 9.71445146547012e-17
+    },
+    {
+      "recording": "Heinrich_F3d4s2",
+      "n": 17786,
+      "issued": 17792,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 1.6653345369377348e-16
+    },
+    {
+      "recording": "Heinrich_F5d1s1",
+      "n": 18040,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 3.0531133177191805e-16
+    },
+    {
+      "recording": "Heinrich_F5d1s2",
+      "n": 18044,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 3.0531133177191805e-16
+    },
+    {
+      "recording": "Heinrich_F5d1s3",
+      "n": 18038,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 2.0816681711721685e-16
+    },
+    {
+      "recording": "Heinrich_F5d1s4",
+      "n": 18043,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 3.885780586188048e-16
+    },
+    {
+      "recording": "Heinrich_F5d1s5",
+      "n": 18041,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 1.6653345369377348e-16
+    },
+    {
+      "recording": "Heinrich_F5d1s6",
+      "n": 18047,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 1.8041124150158794e-16
+    },
+    {
+      "recording": "Heinrich_F5d2L1",
+      "n": 18044,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 1.3877787807814457e-16
+    },
+    {
+      "recording": "Heinrich_F5d2L2",
+      "n": 18046,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 2.498001805406602e-16
+    },
+    {
+      "recording": "Heinrich_F5d2L4",
+      "n": 18046,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 1.8041124150158794e-16
+    },
+    {
+      "recording": "Heinrich_F5d3s1",
+      "n": 18040,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 3.0531133177191805e-16
+    },
+    {
+      "recording": "Heinrich_F5d3s2",
+      "n": 18042,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 2.3592239273284576e-16
+    },
+    {
+      "recording": "Heinrich_F5d3s3",
+      "n": 18040,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 3.608224830031759e-16
+    },
+    {
+      "recording": "Heinrich_F5d3s4",
+      "n": 18038,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 2.7755575615628914e-16
+    },
+    {
+      "recording": "Heinrich_F5d4s1",
+      "n": 18044,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 2.498001805406602e-16
+    },
+    {
+      "recording": "Heinrich_F5d4s2",
+      "n": 18039,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 2.498001805406602e-16
+    },
+    {
+      "recording": "Heinrich_F7d1L1",
+      "n": 18043,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 6.938893903907228e-18,
+      "bank_max_abs": 6.245004513516506e-17
+    },
+    {
+      "recording": "Heinrich_F7d3s1",
+      "n": 18037,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 9.71445146547012e-17
+    },
+    {
+      "recording": "Heinrich_F7d4s1",
+      "n": 18043,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 1.3877787807814457e-17,
+      "bank_max_abs": 2.0816681711721685e-16
+    },
+    {
+      "recording": "Heinrich_F8d1s1",
+      "n": 18036,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 4.440892098500626e-16
+    },
+    {
+      "recording": "Heinrich_F8d1s2",
+      "n": 18039,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 3.0531133177191805e-16
+    },
+    {
+      "recording": "Heinrich_F8d1s3",
+      "n": 18033,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 1.942890293094024e-16
+    },
+    {
+      "recording": "Heinrich_F8d1s4",
+      "n": 18037,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 1.3877787807814457e-16
+    },
+    {
+      "recording": "Heinrich_F8d1s5",
+      "n": 18041,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 3.3306690738754696e-16
+    },
+    {
+      "recording": "Heinrich_F8d1s6",
+      "n": 18024,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 3.0531133177191805e-16
+    },
+    {
+      "recording": "Heinrich_F8d2L1",
+      "n": 18046,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 2.220446049250313e-16
+    },
+    {
+      "recording": "Heinrich_F8d2L2",
+      "n": 18046,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 1.6653345369377348e-16
+    },
+    {
+      "recording": "Heinrich_F8d2L3",
+      "n": 18044,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 1.942890293094024e-16
+    },
+    {
+      "recording": "Heinrich_F8d3s1",
+      "n": 18043,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 2.7755575615628914e-16
+    },
+    {
+      "recording": "Heinrich_F8d3s2",
+      "n": 18028,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 2.220446049250313e-16
+    },
+    {
+      "recording": "Heinrich_F8d3s5",
+      "n": 18045,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 2.220446049250313e-16
+    },
+    {
+      "recording": "Heinrich_F8d3s6",
+      "n": 18042,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 3.608224830031759e-16
+    },
+    {
+      "recording": "Heinrich_F8d4s1",
+      "n": 18037,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 1.6653345369377348e-16
+    },
+    {
+      "recording": "Heinrich_F8d4s2",
+      "n": 18040,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 3.0531133177191805e-16
+    },
+    {
+      "recording": "Heinrich_F8d4s3",
+      "n": 18039,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 2.498001805406602e-16
+    },
+    {
+      "recording": "Heinrich_F8d4s4",
+      "n": 18042,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 2.498001805406602e-16
+    },
+    {
+      "recording": "Heinrich_F8d4s5",
+      "n": 18042,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 2.7755575615628914e-16
+    },
+    {
+      "recording": "Heinrich_F9d1L1",
+      "n": 18046,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 9.71445146547012e-17
+    },
+    {
+      "recording": "Heinrich_F9d2s1",
+      "n": 18043,
+      "issued": 18048,
+      "terminal": 128,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 2.7755575615628914e-16
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "roster_sha256": "f34942314742b3ae3a4c3f4afe06e20338a525ef653ff43f8779b10c10fa0d90",
+  "fields_sha256": {
+    "WOLF_control": "f4fe559273227d263f0add34bcf2d3a8497fc808f0ae17becda9c21b6d14a344",
+    "WOLF_stimulated": "33225550972728372f9c5879027f7ff8d9344137c090fb9b0f6e67a4c30fc7b2"
+  },
+  "source_parameters_sha256": {
+    "controls.json": "7fc1f6c419b2b2965e2ebc52e3e4638c05b29f0a6f76553d887e4a8d174dd241",
+    "donors.npz": "6ffaacf7423e392a756977c36599b6aa206aba0bef59d8374b46df0624069cd7",
+    "scalar.json": "3d547adf5c0ce2274404005b441dae84aeeb92f21e12db573d0bfdd239d7e409"
+  }
+}

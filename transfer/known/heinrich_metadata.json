@@ -1,0 +1,292 @@
+{
+  "created": "2020-05-27T20:20:43.348608+00:00",
+  "modified": "2024-07-19T19:58:35.772833+00:00",
+  "id": 3858845,
+  "conceptrecid": "3858844",
+  "doi": "10.5281/zenodo.3858845",
+  "conceptdoi": "10.5281/zenodo.3858844",
+  "doi_url": "https://doi.org/10.5281/zenodo.3858845",
+  "metadata": {
+    "title": "Data: Size-dependent patterns of cell proliferation and migration in freely-expanding epithelia",
+    "doi": "10.5281/zenodo.3858845",
+    "publication_date": "2020-05-27",
+    "description": "<p>Raw images (&#39;*.tif&quot; file extensions) and core measurement files&nbsp;(&#39;*.mat file extension). For small and large circles, we include images of phase, GFP, RFP, and nuclei. We also include two ellipses in phase. &#39;<a href=\"https://zenodo.org/api/files/f94dc36b-aa3a-40f5-800a-035282fdfad7/t0SummaryStats.mat\">t0SummaryStats.mat</a>&#39;&nbsp;gives information for the starting conditions of tissues represented by the&nbsp;&#39;<a href=\"https://zenodo.org/api/files/f94dc36b-aa3a-40f5-800a-035282fdfad7/PIVunsmoothed.mat\">PIVunsmoothed.mat</a>&#39; and &#39;<a href=\"https://zenodo.org/api/files/f94dc36b-aa3a-40f5-800a-035282fdfad7/Kymographs.mat\">Kymographs.mat</a>&#39; datasets. &#39;<a href=\"https://zenodo.org/api/files/f94dc36b-aa3a-40f5-800a-035282fdfad7/ContinuityEqn_FVM.m\">ContinuityEqn_FVM.m</a>&#39; includes the solution to the continuity equation via the finite volume method as detailed in the materials and methods, and relies on data in&nbsp;&#39;<a href=\"https://zenodo.org/api/files/f94dc36b-aa3a-40f5-800a-035282fdfad7/Kymographs.mat\">Kymographs.mat</a>&#39; and &#39;<a href=\"https://zenodo.org/api/files/f94dc36b-aa3a-40f5-800a-035282fdfad7/t0SummaryStats_continuityEqn.mat\">t0SummaryStats_continuityEqn.mat</a>&#39;.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Matthew A. Heinrich",
+        "affiliation": "Princeton University",
+        "orcid": "0000-0002-9041-5554"
+      },
+      {
+        "name": "Ricard Alert",
+        "affiliation": "Princeton University"
+      },
+      {
+        "name": "Julienne M. LaChance",
+        "affiliation": "Princeton University"
+      },
+      {
+        "name": "Tom J. Zajdel",
+        "affiliation": "Princeton University",
+        "orcid": "0000-0002-7957-3180"
+      },
+      {
+        "name": "Andrej Kosmrlj",
+        "affiliation": "Princeton University"
+      },
+      {
+        "name": "Daniel J  Cohen",
+        "affiliation": "Princeton University",
+        "orcid": "0000-0001-5819-1135"
+      }
+    ],
+    "version": "1",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "3858844"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Data: Size-dependent patterns of cell proliferation and migration in freely-expanding epithelia",
+  "links": {
+    "self": "https://zenodo.org/api/records/3858845",
+    "self_html": "https://zenodo.org/records/3858845",
+    "preview_html": "https://zenodo.org/records/3858845?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.3858845",
+    "self_doi": "https://doi.org/10.5281/zenodo.3858845",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3858845",
+    "reserve_doi": "https://zenodo.org/api/records/3858845/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/3858844",
+    "parent_html": "https://zenodo.org/records/3858844",
+    "parent_doi": "https://doi.org/10.5281/zenodo.3858844",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3858844",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:3858845/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:3858845/sequence/default",
+    "files": "https://zenodo.org/api/records/3858845/files",
+    "media_files": "https://zenodo.org/api/records/3858845/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:3858845:ellipse_4_1_phase.tif/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:3858845:ellipse_4_1_phase.tif/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:3858845:ellipse_4_1_phase.tif/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:3858845:ellipse_4_1_phase.tif/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:3858845:ellipse_4_1_phase.tif/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:3858845:ellipse_4_1_phase.tif/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/3858845/versions/latest",
+    "latest_html": "https://zenodo.org/records/3858845/latest",
+    "versions": "https://zenodo.org/api/records/3858845/versions",
+    "draft": "https://zenodo.org/api/records/3858845/draft",
+    "access_links": "https://zenodo.org/api/records/3858845/access/links",
+    "access_grants": "https://zenodo.org/api/records/3858845/access/grants",
+    "access_users": "https://zenodo.org/api/records/3858845/access/users",
+    "access_request": "https://zenodo.org/api/records/3858845/access/request",
+    "access": "https://zenodo.org/api/records/3858845/access",
+    "communities": "https://zenodo.org/api/records/3858845/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/3858845/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/3858845/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/3858845/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/3858845/quota-increase",
+    "requests": "https://zenodo.org/api/records/3858845/requests"
+  },
+  "updated": "2024-07-19T19:58:35.772833+00:00",
+  "recid": "3858845",
+  "revision": 6,
+  "files": [
+    {
+      "id": "ed96842e-c2b2-43c6-82b3-9c47bdd3264d",
+      "key": "ellipse_4_1_phase.tif",
+      "size": 475154325,
+      "checksum": "md5:e3477275fc695b7fc42b5e289964dbdb",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/ellipse_4_1_phase.tif/content"
+      }
+    },
+    {
+      "id": "7faf95a2-c0f2-4534-8c43-6c5aa76ec620",
+      "key": "Kymographs.mat",
+      "size": 24063525,
+      "checksum": "md5:3636abf1b8e74800acb65c38cdc82541",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/Kymographs.mat/content"
+      }
+    },
+    {
+      "id": "c911c011-0111-4126-a506-69141f7ac518",
+      "key": "t0SummaryStats.mat",
+      "size": 1834,
+      "checksum": "md5:d5ae53f9656ac9becf62cc156a1eb39b",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/t0SummaryStats.mat/content"
+      }
+    },
+    {
+      "id": "85d12a36-b060-4f52-b503-e9ddfc16bbf0",
+      "key": "PIVunsmoothed.mat",
+      "size": 2650029105,
+      "checksum": "md5:54519c507e3a61c3bc7e16208f0050ca",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/PIVunsmoothed.mat/content"
+      }
+    },
+    {
+      "id": "47c471b2-745e-4468-99d3-03797ab36009",
+      "key": "t0SummaryStats_continuityEqn.mat",
+      "size": 1667,
+      "checksum": "md5:ba283c4c5aabf800e1a7038ab9662afb",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/t0SummaryStats_continuityEqn.mat/content"
+      }
+    },
+    {
+      "id": "da55e4c4-230b-4426-9594-52b49c8c64ab",
+      "key": "ContinuityEqn_FVM.m",
+      "size": 1825,
+      "checksum": "md5:e5a13f7e352c5a638390484e98d502b5",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/ContinuityEqn_FVM.m/content"
+      }
+    },
+    {
+      "id": "f0fa1869-8294-47c8-a1c5-696a506dc7bd",
+      "key": "CellCycle_processed.mat",
+      "size": 48983220,
+      "checksum": "md5:b80cbf5c5e41975fa6e8706d5a83c89f",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/CellCycle_processed.mat/content"
+      }
+    },
+    {
+      "id": "3c65ae8b-a83d-420c-91fe-5efbd1376320",
+      "key": "small_GFP.tif",
+      "size": 180668006,
+      "checksum": "md5:dd69d28f3358faaf94a6b2484507791f",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/small_GFP.tif/content"
+      }
+    },
+    {
+      "id": "e4f9b523-b9b9-4b73-9443-47c1d0a9acc4",
+      "key": "large_mask.tif",
+      "size": 267365798,
+      "checksum": "md5:79a6be45f48d7d7e7f810e4bf221ba61",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/large_mask.tif/content"
+      }
+    },
+    {
+      "id": "c720dedf-5a55-48bb-82ca-f33d36735063",
+      "key": "small_mask.tif",
+      "size": 267365798,
+      "checksum": "md5:5cde5ca99eae36f150005a3f32ab0774",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/small_mask.tif/content"
+      }
+    },
+    {
+      "id": "901c76a4-1407-4dc8-8999-051e2697d514",
+      "key": "ellipse_8_1_phase.tif",
+      "size": 475154325,
+      "checksum": "md5:e3477275fc695b7fc42b5e289964dbdb",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/ellipse_8_1_phase.tif/content"
+      }
+    },
+    {
+      "id": "4a93c096-0223-476c-bacd-02c9b0d54f0a",
+      "key": "small_nuclei.tif",
+      "size": 523939238,
+      "checksum": "md5:22db43e2193e143fb9d5983f086012ff",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/small_nuclei.tif/content"
+      }
+    },
+    {
+      "id": "a795f102-29af-4e88-8a90-da505ad5a619",
+      "key": "small_Phase.tif",
+      "size": 534629798,
+      "checksum": "md5:3a2b0805f236cdcb00883041a76cfc14",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/small_Phase.tif/content"
+      }
+    },
+    {
+      "id": "6d7d0cce-fb44-4169-9037-2b59778675fa",
+      "key": "large_GFP.tif",
+      "size": 180668006,
+      "checksum": "md5:c2c658e3b04e78cccc9ebecb72f8bb33",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/large_GFP.tif/content"
+      }
+    },
+    {
+      "id": "958d5eb1-fb5e-4162-89b5-fd01d3eef60e",
+      "key": "small_RFP.tif",
+      "size": 180668006,
+      "checksum": "md5:94ccc77ee122e9cf0c588f0e26710fd0",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/small_RFP.tif/content"
+      }
+    },
+    {
+      "id": "501ef9db-ef80-41e2-8e90-eaef2e55ddd0",
+      "key": "large_nuclei.tif",
+      "size": 523939238,
+      "checksum": "md5:19a933ce727addc63e48b9ce1a646bbf",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/large_nuclei.tif/content"
+      }
+    },
+    {
+      "id": "080d8dbf-79c0-434c-8f1c-00e39b41450f",
+      "key": "large_RFP.tif",
+      "size": 180668006,
+      "checksum": "md5:fbfa184583427cad5b5947de491609fa",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/large_RFP.tif/content"
+      }
+    },
+    {
+      "id": "6c990b1f-50d2-4cc2-bdf1-d93bc0ff81a6",
+      "key": "Large_phase.tif",
+      "size": 534629798,
+      "checksum": "md5:298f9580c5af0f661674f49210522efa",
+      "links": {
+        "self": "https://zenodo.org/api/records/3858845/files/Large_phase.tif/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "103607"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 2594,
+    "unique_downloads": 2388,
+    "views": 872,
+    "unique_views": 826,
+    "version_downloads": 2588,
+    "version_unique_downloads": 2384,
+    "version_unique_views": 817,
+    "version_views": 863
+  },
+  "state": "done",
+  "submitted": true
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-11-27T09:40:14.052186+00:00",
+  "scope": "protocol and executable frozen after archived numerical checks; no outcome of a newly admitted cohort was read",
+  "code_and_model_sha256": {
+    "protocol.md": "819990fd748384b12d09290724c2e3046c8dfbcbf74ecd2fae742a27e0eeff97",
+    "frozen.py": "dd1f545a62f49d9fe3e3ee79afdbb53fae68cfb2b8b9f7ed06de2eaba780ecde",
+    "score.py": "41e48456de406ef87f7080e0991c2fc308602d9a91a54328e73a4d901040e8b8",
+    "measure.py": "8e545952a8568941cb0a59ce089c7166744e3ca6c3cfd1113f100d16ad84e062",
+    "ncc.py": "8c81a25f2e727b5f0dcc606bfd06c97fb87829f22417fe441731876bf642f88a",
+    "inputs/controls.json": "7fc1f6c419b2b2965e2ebc52e3e4638c05b29f0a6f76553d887e4a8d174dd241",
+    "inputs/donors.npz": "6ffaacf7423e392a756977c36599b6aa206aba0bef59d8374b46df0624069cd7",
+    "inputs/scalar.json": "3d547adf5c0ce2274404005b441dae84aeeb92f21e12db573d0bfdd239d7e409"
+  },
+  "historical_source_sha256": {
+    "points.py": "f359288aba8b55c2b7d5ff244e9dedd109ad261c26da1461106d2811dea56eca",
+    "rebuild_ssbd.py": "2562b0c90d241ab1b1d8d42c87b36063cb956f03015a6b5c2b0e82b71bc9d94a",
+    "inputs/scalar.json": "3d547adf5c0ce2274404005b441dae84aeeb92f21e12db573d0bfdd239d7e409",
+    "inputs/controls.json": "7fc1f6c419b2b2965e2ebc52e3e4638c05b29f0a6f76553d887e4a8d174dd241",
+    "inputs/donors.npz": "6ffaacf7423e392a756977c36599b6aa206aba0bef59d8374b46df0624069cd7"
+  }
+}

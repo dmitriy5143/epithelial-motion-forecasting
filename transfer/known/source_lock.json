@@ -1,0 +1,12 @@
+{
+  "frozen_utc": "2026-11-27T09:43:49.508834+00:00",
+  "scores_seen": false,
+  "sha256": {
+    "roster.csv": "6bcbed2e7b9c1b85d4a0f597e395f4d600642deea6bb401d38abae1ca8cef1ff",
+    "source_protocol.md": "17f0b2123becc6abead810d813db3ec51946838f2c07ce4ad56ecb2005d445de",
+    "t0SummaryStats.mat": "73e1ad42c8c5122e72f3374185d51d006875a85fd4594eb5226eeca01a0b9ed9",
+    "heinrich_metadata.json": "a8ac066f4de865e9732d7c9350a8e7d8dd458ea3542a720e9212bb264a82c2eb",
+    "../protocol.md": "25aa4432caa8d1e0e473f9ad03033a5c5006ee06fa6d67918b6749f264e88a04",
+    "../pipeline/protocol_lock.json": "df0e66e818fc8175cb839f41d63d8bfed471d935c7f99661ddfa3ddd9179da91"
+  }
+}

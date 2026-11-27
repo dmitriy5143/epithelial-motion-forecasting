@@ -1,0 +1,54 @@
+[
+  {
+    "tissue": "F1d2s1",
+    "phase": "small_Phase.tif",
+    "area_mask_match_mm2": 2.3821062981249996,
+    "raw_pairs": 12,
+    "locations": 78,
+    "phase_um_per_pixel": 3.65,
+    "native_dt_minutes": 20,
+    "expected_um_per_hour_per_pixel_per_pair": 10.95,
+    "slopes_um_per_hour_per_pixel_xy": [
+      9.92618169808245,
+      10.288889643564017
+    ],
+    "component_correlations_xy": [
+      0.9613280200517644,
+      0.9872287163715514
+    ],
+    "source_raw_component_rmse_um_h": 2.960762320549138,
+    "median_kymo_to_archive_magnitude_ratio": 1.0230904980226396,
+    "aligned_raw_temporal_filter_coefficients_previous_same_next": [
+      0.10384720215982686,
+      0.6594199097761753,
+      0.1458413877434864
+    ],
+    "centered_three_frame_raw_component_rmse_um_h": 2.634300110561338
+  },
+  {
+    "tissue": "F1d1L1",
+    "phase": "Large_phase.tif",
+    "area_mask_match_mm2": 8.75540711375,
+    "raw_pairs": 12,
+    "locations": 277,
+    "phase_um_per_pixel": 3.65,
+    "native_dt_minutes": 20,
+    "expected_um_per_hour_per_pixel_per_pair": 10.95,
+    "slopes_um_per_hour_per_pixel_xy": [
+      10.49538806204308,
+      10.596304497958256
+    ],
+    "component_correlations_xy": [
+      0.9883583999633184,
+      0.9889262715676084
+    ],
+    "source_raw_component_rmse_um_h": 1.4681479025450634,
+    "median_kymo_to_archive_magnitude_ratio": 1.0873107966769042,
+    "aligned_raw_temporal_filter_coefficients_previous_same_next": [
+      0.0498641918182548,
+      0.8362840161238774,
+      0.05400385629288915
+    ],
+    "centered_three_frame_raw_component_rmse_um_h": 1.9722208119069011
+  }
+]

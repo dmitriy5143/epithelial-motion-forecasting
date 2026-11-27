@@ -1,0 +1,21 @@
+{
+  "method": "Independent real-vector formulation and explicit distinct pair enumeration",
+  "records": [
+    {
+      "recording": "WOLF_control",
+      "n": 5024,
+      "issued": 5024,
+      "terminal": 70,
+      "point_max_abs": 0.0,
+      "bank_max_abs": 9.71445146547012e-17
+    },
+    {
+      "recording": "WOLF_stimulated",
+      "n": 6383,
+      "issued": 6383,
+      "terminal": 128,
+      "point_max_abs": 2.7755575615628914e-17,
+      "bank_max_abs": 1.3877787807814457e-16
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": "public editorial edition",
+  "analysis_plan": "Locally fixed before external outcome evaluation. Dates in historical checksum records refer to the original documents.",
+  "editorial_changes": "Public descriptions prepared after evaluation. Clarified definitions, dataset identifiers, sampling, measurement and scope; removed internal names. Inclusion, fitted parameters, sampling seeds, outcome definitions and reference results are unchanged.",
+  "documents": {
+    "protocol.md": {
+      "original_sha256": "25aa4432caa8d1e0e473f9ad03033a5c5006ee06fa6d67918b6749f264e88a04",
+      "public_sha256": "601665d88dc8bd5f28be51733fd12e1177a1854dde882350a2b7bbce4a1ec1d2"
+    },
+    "pipeline/protocol.md": {
+      "original_sha256": "819990fd748384b12d09290724c2e3046c8dfbcbf74ecd2fae742a27e0eeff97",
+      "public_sha256": "f057949d4834b45f0d346d57e12decf0d76a98f6bff71d8c4026730027e061bd"
+    },
+    "known/source_protocol.md": {
+      "original_sha256": "17f0b2123becc6abead810d813db3ec51946838f2c07ce4ad56ecb2005d445de",
+      "public_sha256": "4064e2c977edb78b8f06158cf47579e95c16f609e520e3b6a0e0c05f37667f9f"
+    },
+    "wolf/protocol.md": {
+      "original_sha256": "858b49a117b33608d69b21ed1abd5cd5a06ad5fe117465ec1c718e6dd21f656f",
+      "public_sha256": "57ae930f5ef69afdb7c9cec848edc960998416d3eff6a67c49d9df38de06bcca"
+    }
+  }
+}

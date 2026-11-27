@@ -1,0 +1,3 @@
+recording,condition,acquisition_date,culture_id,analysis_group,measurement,active_intervals,active_intervals_with_issue,scored_intervals,issued,issued_terminal,scored,missing,past_limit_fraction,majority_past_at_limit,majority_no_issues,min_dt_min,median_dt_min,max_dt_min
+WOLF_control,Wolf_control,undocumented,undocumented,WOLF_control,phase_NCC_central_native,57,57,57,5024,70,5024,0,0.0015923566878980893,False,False,10.0,10.0,10.0
+WOLF_stimulated,Wolf_stimulated,undocumented,undocumented,WOLF_stimulated,phase_NCC_central_native,57,57,57,6383,128,6383,0,0.037913206955976816,False,False,10.0,10.0,10.0

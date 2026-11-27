@@ -1,0 +1,18 @@
+[
+  {
+    "recording": "WOLF_control",
+    "mask_planes_compared": 61,
+    "mask_pixels_per_plane": 1681,
+    "all_masks_equal": true,
+    "correlation_windows_compared": 96,
+    "maximum_component_difference_px": 1.6282701515990539e-06
+  },
+  {
+    "recording": "WOLF_stimulated",
+    "mask_planes_compared": 61,
+    "mask_pixels_per_plane": 1681,
+    "all_masks_equal": true,
+    "correlation_windows_compared": 96,
+    "maximum_component_difference_px": 9.133616583056892e-07
+  }
+]

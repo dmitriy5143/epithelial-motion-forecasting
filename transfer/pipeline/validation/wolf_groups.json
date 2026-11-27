@@ -1,0 +1,470 @@
+{
+  "conditions": [
+    {
+      "persistence": 0.1237686066344103,
+      "scalar": 0.1290836602865985,
+      "three_bin": 0.13309536495461924,
+      "shrink": 0.15220130169378238,
+      "direct_ridge": 0.1486514295943387,
+      "dir_oracle_rmse": 0.05185741199297789,
+      "null_oracle_rmse": 0.05201856774443442,
+      "corrected_dir_es": 0.10802778114228091,
+      "corrected_rand_es": 0.1096485863675567,
+      "scalar_dir_es": 0.1059545842168272,
+      "scalar_rand_es": 0.1053040175682024,
+      "three_bin_vs_shrink_pct": -12.553070523406461,
+      "three_bin_vs_scalar_pct": 3.1078330588966363,
+      "shrink_vs_scalar_pct": 17.909037716978915,
+      "ridge_vs_shrink_pct": -2.3323533110023997,
+      "three_bin_vs_persistence_pct": 7.535641366439916,
+      "shrink_vs_persistence_pct": 22.972461137384403,
+      "scalar_vs_persistence_pct": 4.294347166634838,
+      "ridge_vs_persistence_pct": 20.10430886842547,
+      "corrected_direction_gain_pct": 1.4781815972005563,
+      "scalar_direction_gain_pct": -0.6177985072634451,
+      "three_bin_minus_shrink": -0.019105936739163137,
+      "oracle_denominator": 0.07722624829362063,
+      "oracle_gain_retained_pct": 99.79131997861167,
+      "condition": "Wolf_control",
+      "n": 5024,
+      "scored_records": 1,
+      "total_records": 1,
+      "n_groups": 1,
+      "n_groups_with_scores": 1,
+      "signs_groups": {
+        "three_bin_vs_shrink_pct": {
+          "positive": 0,
+          "negative": 1,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "three_bin_vs_scalar_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "shrink_vs_scalar_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "ridge_vs_shrink_pct": {
+          "positive": 0,
+          "negative": 1,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "three_bin_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "shrink_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "scalar_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "ridge_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "corrected_direction_gain_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "scalar_direction_gain_pct": {
+          "positive": 0,
+          "negative": 1,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "oracle_denominator": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        }
+      },
+      "signs_records": {
+        "three_bin_vs_shrink_pct": {
+          "positive": 0,
+          "negative": 1,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "three_bin_vs_scalar_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "shrink_vs_scalar_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "ridge_vs_shrink_pct": {
+          "positive": 0,
+          "negative": 1,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "three_bin_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "shrink_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "scalar_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "ridge_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "corrected_direction_gain_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "scalar_direction_gain_pct": {
+          "positive": 0,
+          "negative": 1,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "oracle_denominator": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        }
+      }
+    },
+    {
+      "persistence": 0.15230316854094236,
+      "scalar": 0.15461703318242906,
+      "three_bin": 0.15591163014603301,
+      "shrink": 0.18516949666925694,
+      "direct_ridge": 0.18648518034308667,
+      "dir_oracle_rmse": 0.0677153318285314,
+      "null_oracle_rmse": 0.06812787469775344,
+      "corrected_dir_es": 0.12608620422584307,
+      "corrected_rand_es": 0.1268141720022458,
+      "scalar_dir_es": 0.12651941456948926,
+      "scalar_rand_es": 0.12555166302992313,
+      "three_bin_vs_shrink_pct": -15.80058651640841,
+      "three_bin_vs_scalar_pct": 0.8372925912221385,
+      "shrink_vs_scalar_pct": 19.760089078141686,
+      "ridge_vs_shrink_pct": 0.7105293784859912,
+      "three_bin_vs_persistence_pct": 2.3692623335808127,
+      "shrink_vs_persistence_pct": 21.579543251248513,
+      "scalar_vs_persistence_pct": 1.5192491815195996,
+      "ridge_vs_persistence_pct": 22.443401624277737,
+      "corrected_direction_gain_pct": 0.5740429203684116,
+      "scalar_direction_gain_pct": -0.7707994591322098,
+      "three_bin_minus_shrink": -0.02925786652322393,
+      "oracle_denominator": 0.08690170135389766,
+      "oracle_gain_retained_pct": 99.52527641830393,
+      "condition": "Wolf_stimulated",
+      "n": 6383,
+      "scored_records": 1,
+      "total_records": 1,
+      "n_groups": 1,
+      "n_groups_with_scores": 1,
+      "signs_groups": {
+        "three_bin_vs_shrink_pct": {
+          "positive": 0,
+          "negative": 1,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "three_bin_vs_scalar_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "shrink_vs_scalar_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "ridge_vs_shrink_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "three_bin_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "shrink_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "scalar_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "ridge_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "corrected_direction_gain_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "scalar_direction_gain_pct": {
+          "positive": 0,
+          "negative": 1,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "oracle_denominator": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        }
+      },
+      "signs_records": {
+        "three_bin_vs_shrink_pct": {
+          "positive": 0,
+          "negative": 1,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "three_bin_vs_scalar_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "shrink_vs_scalar_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "ridge_vs_shrink_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "three_bin_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "shrink_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "scalar_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "ridge_vs_persistence_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "corrected_direction_gain_pct": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "scalar_direction_gain_pct": {
+          "positive": 0,
+          "negative": 1,
+          "zero": 0,
+          "unavailable": 0
+        },
+        "oracle_denominator": {
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "unavailable": 0
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "persistence": 0.1237686066344103,
+      "scalar": 0.1290836602865985,
+      "three_bin": 0.13309536495461924,
+      "shrink": 0.15220130169378238,
+      "direct_ridge": 0.1486514295943387,
+      "dir_oracle_rmse": 0.05185741199297789,
+      "null_oracle_rmse": 0.05201856774443442,
+      "corrected_dir_es": 0.10802778114228091,
+      "corrected_rand_es": 0.1096485863675567,
+      "scalar_dir_es": 0.1059545842168272,
+      "scalar_rand_es": 0.1053040175682024,
+      "three_bin_vs_shrink_pct": -12.553070523406461,
+      "three_bin_vs_scalar_pct": 3.1078330588966363,
+      "shrink_vs_scalar_pct": 17.909037716978915,
+      "ridge_vs_shrink_pct": -2.3323533110023997,
+      "three_bin_vs_persistence_pct": 7.535641366439916,
+      "shrink_vs_persistence_pct": 22.972461137384403,
+      "scalar_vs_persistence_pct": 4.294347166634838,
+      "ridge_vs_persistence_pct": 20.10430886842547,
+      "corrected_direction_gain_pct": 1.4781815972005563,
+      "scalar_direction_gain_pct": -0.6177985072634451,
+      "three_bin_minus_shrink": -0.019105936739163137,
+      "oracle_denominator": 0.07722624829362063,
+      "oracle_gain_retained_pct": 99.79131997861167,
+      "condition": "Wolf_control",
+      "n": 5024,
+      "scored_records": 1,
+      "total_records": 1,
+      "analysis_group": "WOLF_control"
+    },
+    {
+      "persistence": 0.15230316854094236,
+      "scalar": 0.15461703318242906,
+      "three_bin": 0.15591163014603301,
+      "shrink": 0.18516949666925694,
+      "direct_ridge": 0.18648518034308667,
+      "dir_oracle_rmse": 0.0677153318285314,
+      "null_oracle_rmse": 0.06812787469775344,
+      "corrected_dir_es": 0.12608620422584307,
+      "corrected_rand_es": 0.1268141720022458,
+      "scalar_dir_es": 0.12651941456948926,
+      "scalar_rand_es": 0.12555166302992313,
+      "three_bin_vs_shrink_pct": -15.80058651640841,
+      "three_bin_vs_scalar_pct": 0.8372925912221385,
+      "shrink_vs_scalar_pct": 19.760089078141686,
+      "ridge_vs_shrink_pct": 0.7105293784859912,
+      "three_bin_vs_persistence_pct": 2.3692623335808127,
+      "shrink_vs_persistence_pct": 21.579543251248513,
+      "scalar_vs_persistence_pct": 1.5192491815195996,
+      "ridge_vs_persistence_pct": 22.443401624277737,
+      "corrected_direction_gain_pct": 0.5740429203684116,
+      "scalar_direction_gain_pct": -0.7707994591322098,
+      "three_bin_minus_shrink": -0.02925786652322393,
+      "oracle_denominator": 0.08690170135389766,
+      "oracle_gain_retained_pct": 99.52527641830393,
+      "condition": "Wolf_stimulated",
+      "n": 6383,
+      "scored_records": 1,
+      "total_records": 1,
+      "analysis_group": "WOLF_stimulated"
+    }
+  ],
+  "records": [
+    {
+      "persistence": 0.1237686066344103,
+      "scalar": 0.1290836602865985,
+      "three_bin": 0.13309536495461924,
+      "shrink": 0.15220130169378238,
+      "direct_ridge": 0.1486514295943387,
+      "dir_oracle_rmse": 0.05185741199297789,
+      "null_oracle_rmse": 0.05201856774443442,
+      "corrected_dir_es": 0.10802778114228091,
+      "corrected_rand_es": 0.1096485863675567,
+      "scalar_dir_es": 0.1059545842168272,
+      "scalar_rand_es": 0.1053040175682024,
+      "three_bin_vs_shrink_pct": -12.553070523406461,
+      "three_bin_vs_scalar_pct": 3.1078330588966363,
+      "shrink_vs_scalar_pct": 17.909037716978915,
+      "ridge_vs_shrink_pct": -2.3323533110023997,
+      "three_bin_vs_persistence_pct": 7.535641366439916,
+      "shrink_vs_persistence_pct": 22.972461137384403,
+      "scalar_vs_persistence_pct": 4.294347166634838,
+      "ridge_vs_persistence_pct": 20.10430886842547,
+      "corrected_direction_gain_pct": 1.4781815972005563,
+      "scalar_direction_gain_pct": -0.6177985072634451,
+      "oracle_denominator": 0.07722624829362063,
+      "oracle_gain_retained_pct": 99.79131997861167,
+      "recording": "WOLF_control",
+      "condition": "Wolf_control",
+      "analysis_group": "WOLF_control",
+      "n": 5024,
+      "scored_records": 1,
+      "total_records": 1,
+      "three_bin_minus_shrink": -0.019105936739163137
+    },
+    {
+      "persistence": 0.15230316854094236,
+      "scalar": 0.15461703318242906,
+      "three_bin": 0.15591163014603301,
+      "shrink": 0.18516949666925694,
+      "direct_ridge": 0.18648518034308667,
+      "dir_oracle_rmse": 0.0677153318285314,
+      "null_oracle_rmse": 0.06812787469775344,
+      "corrected_dir_es": 0.12608620422584307,
+      "corrected_rand_es": 0.1268141720022458,
+      "scalar_dir_es": 0.12651941456948926,
+      "scalar_rand_es": 0.12555166302992313,
+      "three_bin_vs_shrink_pct": -15.80058651640841,
+      "three_bin_vs_scalar_pct": 0.8372925912221385,
+      "shrink_vs_scalar_pct": 19.760089078141686,
+      "ridge_vs_shrink_pct": 0.7105293784859912,
+      "three_bin_vs_persistence_pct": 2.3692623335808127,
+      "shrink_vs_persistence_pct": 21.579543251248513,
+      "scalar_vs_persistence_pct": 1.5192491815195996,
+      "ridge_vs_persistence_pct": 22.443401624277737,
+      "corrected_direction_gain_pct": 0.5740429203684116,
+      "scalar_direction_gain_pct": -0.7707994591322098,
+      "oracle_denominator": 0.08690170135389766,
+      "oracle_gain_retained_pct": 99.52527641830393,
+      "recording": "WOLF_stimulated",
+      "condition": "Wolf_stimulated",
+      "analysis_group": "WOLF_stimulated",
+      "n": 6383,
+      "scored_records": 1,
+      "total_records": 1,
+      "three_bin_minus_shrink": -0.02925786652322393
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "created": "2022-07-26T19:44:11.991402+00:00",
+  "modified": "2024-07-17T11:06:50.320683+00:00",
+  "id": 5880000,
+  "conceptrecid": "5120699",
+  "doi": "10.5281/zenodo.5880000",
+  "conceptdoi": "10.5281/zenodo.5120699",
+  "doi_url": "https://doi.org/10.5281/zenodo.5880000",
+  "metadata": {
+    "title": "Short-term bioelectric stimulation of collective cell migration in tissues reprograms long-term supracellular dynamics",
+    "doi": "10.5281/zenodo.5880000",
+    "publication_date": "2021-03-02",
+    "description": "<p>Full-resolution&nbsp;representative&nbsp;data sufficient to repeat analyses for the work of:&nbsp;AE Wolf, MA Heinrich, IB Breinyn, TJ Zajdel, and DJ Cohen&nbsp;in &quot;Short-term bioelectric stimulation of collective cell migration in tissues reprograms long-term supracellular dynamics&quot;.</p>\n\n<p>Please see the _README2.0.0.txt file for explanations on contents in this Zenodo repository.</p>\n\n<p>Relevant&nbsp;codes used in our analyses are available on Github (github.com/CohenLabPrinceton/ElectrotaxisSupracellularMemory).</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Wolf, Abraham E.",
+        "affiliation": "Department of Chemical and Biological Engineering, Princeton University, Princeton, NJ 08544",
+        "orcid": "0000-0002-1135-6497"
+      },
+      {
+        "name": "Heinrich, Matthew A.",
+        "affiliation": "Department of Mechanical and Aerospace Engineering, Princeton University, Princeton, NJ 08544",
+        "orcid": "0000-0002-9041-5554"
+      },
+      {
+        "name": "Breinyn, Isaac B.",
+        "affiliation": "Department of Quantitative and Computational Biology, Princeton University, Princeton, New Jersey 08544, USA",
+        "orcid": "0000-0002-4831-8398"
+      },
+      {
+        "name": "Zajdel, Tom J.",
+        "affiliation": "Department of Mechanical and Aerospace Engineering, Princeton University, Princeton, NJ 08544",
+        "orcid": "0000-0002-7957-3180"
+      },
+      {
+        "name": "Cohen, Daniel J.",
+        "affiliation": "Department of Mechanical and Aerospace Engineering, Princeton University, Princeton, NJ 08544",
+        "orcid": "0000-0001-5819-1135"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Cohen, Daniel J.",
+        "affiliation": "Department of Mechanical and Aerospace Engineering, Princeton University, Princeton, NJ 08544",
+        "type": "ContactPerson",
+        "orcid": "0000-0001-5819-1135"
+      }
+    ],
+    "keywords": [
+      "Bioelectricity",
+      "Cell Migration",
+      "Collective Behavior",
+      "Collective Migration",
+      "Bioengineering"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.1093/pnasnexus/pgac002",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1101/2021.07.27.453602",
+        "relation": "references",
+        "resource_type": "publication-preprint",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.5120700",
+        "relation": "isNewVersionOf",
+        "resource_type": "dataset",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1093/pnasnexus/pgac002",
+        "relation": "isReferencedBy",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      }
+    ],
+    "version": "2.0.0",
+    "language": "eng",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "journal": {
+      "issue": "1",
+      "title": "PNAS Nexus",
+      "volume": "1"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "5120699"
+          }
+        }
+      ]
+    },
+    "notes": "The paper was published on March 2, 2022 by PNAS Nexus Journal at https://doi.org/10.1093/pnasnexus/pgac002. This zenodo upload (Version 2.0.0 of 10.5281/zenodo.5120699) corresponds to that updated published article, after peer-review was completed. The original zenodo upload (version 1.0.0, zenodo record 5120700) corresponded to the preprint before peer-review, which was published at https://www.biorxiv.org/content/10.1101/2021.07.27.453602. Support for this work was provided in part by National Institute of Health Award R35 GM133574-03 and National Science Foundation CAREER Award 2046977."
+  },
+  "title": "Short-term bioelectric stimulation of collective cell migration in tissues reprograms long-term supracellular dynamics",
+  "links": {
+    "self": "https://zenodo.org/api/records/5880000",
+    "self_html": "https://zenodo.org/records/5880000",
+    "preview_html": "https://zenodo.org/records/5880000?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.5880000",
+    "self_doi": "https://doi.org/10.5281/zenodo.5880000",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.5880000",
+    "reserve_doi": "https://zenodo.org/api/records/5880000/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/5120699",
+    "parent_html": "https://zenodo.org/records/5120699",
+    "parent_doi": "https://doi.org/10.5281/zenodo.5120699",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.5120699",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:5880000/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:5880000/sequence/default",
+    "files": "https://zenodo.org/api/records/5880000/files",
+    "media_files": "https://zenodo.org/api/records/5880000/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:5880000:Uncompressed%20version%20of%20Movie6--Control%20&%20Stimulated%20Strain%20Waves%20in%20x%20and%20y.tif/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:5880000:Uncompressed%20version%20of%20Movie6--Control%20&%20Stimulated%20Strain%20Waves%20in%20x%20and%20y.tif/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:5880000:Uncompressed%20version%20of%20Movie6--Control%20&%20Stimulated%20Strain%20Waves%20in%20x%20and%20y.tif/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:5880000:Uncompressed%20version%20of%20Movie6--Control%20&%20Stimulated%20Strain%20Waves%20in%20x%20and%20y.tif/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:5880000:Uncompressed%20version%20of%20Movie6--Control%20&%20Stimulated%20Strain%20Waves%20in%20x%20and%20y.tif/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:5880000:Uncompressed%20version%20of%20Movie6--Control%20&%20Stimulated%20Strain%20Waves%20in%20x%20and%20y.tif/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/5880000/versions/latest",
+    "latest_html": "https://zenodo.org/records/5880000/latest",
+    "versions": "https://zenodo.org/api/records/5880000/versions",
+    "draft": "https://zenodo.org/api/records/5880000/draft",
+    "access_links": "https://zenodo.org/api/records/5880000/access/links",
+    "access_grants": "https://zenodo.org/api/records/5880000/access/grants",
+    "access_users": "https://zenodo.org/api/records/5880000/access/users",
+    "access_request": "https://zenodo.org/api/records/5880000/access/request",
+    "access": "https://zenodo.org/api/records/5880000/access",
+    "communities": "https://zenodo.org/api/records/5880000/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/5880000/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/5880000/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/5880000/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/5880000/quota-increase",
+    "requests": "https://zenodo.org/api/records/5880000/requests"
+  },
+  "updated": "2024-07-17T11:06:50.320683+00:00",
+  "recid": "5880000",
+  "revision": 5,
+  "files": [
+    {
+      "id": "9c3d2070-8806-45ee-b777-2979bf3c7f94",
+      "key": "Isolated part of Movie6--Control x Strains Heatmap Video.avi",
+      "size": 13013810,
+      "checksum": "md5:410878e13b2597d05e3bf65362857a94",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Isolated%20part%20of%20Movie6--Control%20x%20Strains%20Heatmap%20Video.avi/content"
+      }
+    },
+    {
+      "id": "659972ea-f5dd-4f0e-9718-d8dc79b5eae4",
+      "key": "Isolated part of Movie3--Stimulated Vy Heatmap Video.avi",
+      "size": 8282564,
+      "checksum": "md5:5ecde1801a2df06c42494848d9003644",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Isolated%20part%20of%20Movie3--Stimulated%20Vy%20Heatmap%20Video.avi/content"
+      }
+    },
+    {
+      "id": "704d27bd-405b-459a-9eff-d7dc133c03cb",
+      "key": "Isolated part of Movie6--Control y Strains Heatmap Video.avi",
+      "size": 13550740,
+      "checksum": "md5:9f7aae1f01dcf7e79c95c710835ccb34",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Isolated%20part%20of%20Movie6--Control%20y%20Strains%20Heatmap%20Video.avi/content"
+      }
+    },
+    {
+      "id": "406b4e37-c65d-4b69-9492-d6025bc75a2e",
+      "key": "Isolated part of Movie6--Stimulated x Strains Heatmap Video.avi",
+      "size": 12759128,
+      "checksum": "md5:437d26c2c76929064df3d9b165155d9b",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Isolated%20part%20of%20Movie6--Stimulated%20x%20Strains%20Heatmap%20Video.avi/content"
+      }
+    },
+    {
+      "id": "ba2c70e9-cfe9-47da-9364-c62c10c14b47",
+      "key": "Isolated part of Movie3--Stimulated Vx Heatmap Video.avi",
+      "size": 7899912,
+      "checksum": "md5:8b544b848d2ae80bb8c2e77d21124a0a",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Isolated%20part%20of%20Movie3--Stimulated%20Vx%20Heatmap%20Video.avi/content"
+      }
+    },
+    {
+      "id": "913fe725-ff18-49a4-9e19-23526831c1fb",
+      "key": "Stimulated tissue PIV data.mat",
+      "size": 159083657,
+      "checksum": "md5:a72dad4ee010500eeb70e9b916adc196",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Stimulated%20tissue%20PIV%20data.mat/content"
+      }
+    },
+    {
+      "id": "8fa60b58-66f7-4864-b899-21ea924ea48d",
+      "key": "Isolated part of Movie6--Stimulated y Strains Heatmap Video.avi",
+      "size": 13688244,
+      "checksum": "md5:faec081fba8064b6ad2b89b922737c87",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Isolated%20part%20of%20Movie6--Stimulated%20y%20Strains%20Heatmap%20Video.avi/content"
+      }
+    },
+    {
+      "id": "be0c3d57-5771-45d4-b048-20cd0eaae071",
+      "key": "Isolated part of Movie3--Control Vy Heatmap Video.avi",
+      "size": 8245366,
+      "checksum": "md5:b3c80ce89bc5becac8115d23e34b1819",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Isolated%20part%20of%20Movie3--Control%20Vy%20Heatmap%20Video.avi/content"
+      }
+    },
+    {
+      "id": "9ba0c03a-3528-4a6a-97e0-a22229dc1968",
+      "key": "Isolated part of Movie3--Control Vx Heatmap Video.avi",
+      "size": 8836574,
+      "checksum": "md5:551aca82c44c38ec4cd2bb4fc57ca497",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Isolated%20part%20of%20Movie3--Control%20Vx%20Heatmap%20Video.avi/content"
+      }
+    },
+    {
+      "id": "7c4ec2ec-2036-42a1-b05c-89df46b610c4",
+      "key": "Control tissue PIV data.mat",
+      "size": 153729717,
+      "checksum": "md5:7350858b9bbf1f40aed956d3128e1aa0",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Control%20tissue%20PIV%20data.mat/content"
+      }
+    },
+    {
+      "id": "14ab3036-df05-4737-b799-0bd99a5cba5b",
+      "key": "_README2.0.0_.txt",
+      "size": 5264,
+      "checksum": "md5:5abe5bd29c4b1229644e6424f843f89e",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/_README2.0.0_.txt/content"
+      }
+    },
+    {
+      "id": "177438be-badb-4ac0-8057-c952765536a4",
+      "key": "Uncompressed version of Movie6--Control & Stimulated Strain Waves in x and y.tif",
+      "size": 1065405914,
+      "checksum": "md5:a933d79f50dd49281f1532bda2ea7a9c",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Uncompressed%20version%20of%20Movie6--Control%20&%20Stimulated%20Strain%20Waves%20in%20x%20and%20y.tif/content"
+      }
+    },
+    {
+      "id": "98ecfa9a-330b-4c36-bdee-02d034b2fc5d",
+      "key": "Uncompressed version of Movie5--Stimulated RFP-E-Cad cells--bulk, edge, clusters&singles.tif",
+      "size": 87850355,
+      "checksum": "md5:d3385da22c05f4fdae92c7149ea87b66",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Uncompressed%20version%20of%20Movie5--Stimulated%20RFP-E-Cad%20cells--bulk,%20edge,%20clusters&singles.tif/content"
+      }
+    },
+    {
+      "id": "e2e49dd8-60b6-462b-97ed-ba12e9d533a3",
+      "key": "Uncompressed version of Movie2_phase_0.5mmStrips_timelapse.tif",
+      "size": 263530378,
+      "checksum": "md5:86e83b790183ef4eb8931b824639cc91",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Uncompressed%20version%20of%20Movie2_phase_0.5mmStrips_timelapse.tif/content"
+      }
+    },
+    {
+      "id": "3ff2ed43-4186-4afb-8113-2857c985612f",
+      "key": "Control tissue nuclei.tif",
+      "size": 1599089229,
+      "checksum": "md5:190279cc151009ab4db3549e64e5782e",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Control%20tissue%20nuclei.tif/content"
+      }
+    },
+    {
+      "id": "772a3ce7-225d-4466-8026-6a2b0ab1e2e7",
+      "key": "Stimulated tissue phase timelpase.tif",
+      "size": 1703927762,
+      "checksum": "md5:a5ede54d7b2e7251a6dd1de46a968d34",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Stimulated%20tissue%20phase%20timelpase.tif/content"
+      }
+    },
+    {
+      "id": "45628eba-674a-4038-99ca-6afbe5138160",
+      "key": "Stimulated tissue nuclei.tif",
+      "size": 1703927977,
+      "checksum": "md5:eaa8aa826955b26c1672c22d54b8ff1d",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Stimulated%20tissue%20nuclei.tif/content"
+      }
+    },
+    {
+      "id": "1d798c7c-fda2-43e0-b84b-031c01c2dfb9",
+      "key": "Control tissue phase timelpase.tif",
+      "size": 1599090234,
+      "checksum": "md5:88b9ed00b174fa03aa7d96a7357dd4a4",
+      "links": {
+        "self": "https://zenodo.org/api/records/5880000/files/Control%20tissue%20phase%20timelpase.tif/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "242795"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 1554,
+    "unique_downloads": 1436,
+    "views": 1758,
+    "unique_views": 1721,
+    "version_downloads": 981,
+    "version_unique_downloads": 939,
+    "version_unique_views": 1331,
+    "version_views": 1352
+  },
+  "state": "done",
+  "submitted": true
+}

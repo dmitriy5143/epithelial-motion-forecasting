@@ -1,0 +1,38 @@
+{
+  "canary": {
+    "with_future_finite": 128,
+    "with_future_missing": 0,
+    "issued_in_both": 128,
+    "issued_node_keys_five_forecasts_and_banks_equal": true,
+    "issue_parameters_and_drawn_vectors_sha256": "f11da51892d00c2b1890124eba90a69a89558695b188d504f73cee2c9601c3aa"
+  },
+  "records": [
+    {
+      "recording": "WOLF_control",
+      "measurement": "phase_NCC_central_native",
+      "declared_mask_source": "unspecified",
+      "mask_all_true": false,
+      "mask_equals_previous_finite_from_frame1": false,
+      "mask_equals_next_finite_before_terminal": false,
+      "observations_forward_missing": 0,
+      "eligible_active_before_cap": 5077,
+      "eligible_before_cap_missing_later": 0,
+      "elapsed_min": 600.0,
+      "issued_node_key_sha256": "48d4c6658b65fb48ea69cd53cb4d45071c2424e1d8efefd350b3a56f0b60b39b"
+    },
+    {
+      "recording": "WOLF_stimulated",
+      "measurement": "phase_NCC_central_native",
+      "declared_mask_source": "unspecified",
+      "mask_all_true": false,
+      "mask_equals_previous_finite_from_frame1": false,
+      "mask_equals_next_finite_before_terminal": false,
+      "observations_forward_missing": 0,
+      "eligible_active_before_cap": 7838,
+      "eligible_before_cap_missing_later": 0,
+      "elapsed_min": 600.0,
+      "issued_node_key_sha256": "a30b510359160e1e6d1a8feec66d0e7bfefe51eb08c4de6a950e92cf5ded3025"
+    }
+  ],
+  "scope": "Temporal causality of upstream PIV and mask source requires separate documentary/measurement evidence."
+}

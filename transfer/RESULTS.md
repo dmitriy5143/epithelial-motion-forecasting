@@ -1,0 +1,22 @@
+# External tests of local epithelial motion forecasts
+
+The same five frozen predictions and two ensembles of 64 candidate velocities were applied to previously unscored MDCK records from two studies. A prediction targets the measured local two-component velocity on the next interval. The tables use “oracle” for the candidate closest to the subsequently measured velocity. Its error measures the coverage of the ensemble. An issued forecast uses only the field history available at prediction time.
+
+| Source and condition | Cadence | Tissues | Scored location–interval pairs | Lowest mean component RMSE (µm/min) | Three-bin RMSE reduction versus one coefficient | Retrospective oracle gain retained with random angles |
+| --- | --- | ---: | ---: | --- | ---: | ---: |
+| Wolf, control | 10 min | 1 | 5,024 | 0.12377, persistence | 12.55% | 99.79% |
+| Wolf, stimulation | 10 min | 1 | 6,383 | 0.15230, persistence | 15.80% | 99.53% |
+| Heinrich, small circles | 20 min | 45 | 810,009 | 0.11363, scalar memory | 10.29% | 100.56% |
+| Heinrich, large circles | 20 min | 23 | 413,213 | 0.07692, scalar memory | 14.63% | 100.38% |
+
+The table reports 100 × (1 − RMSE of the three-bin correction / RMSE of the one-coefficient model). For Heinrich, tissue contrasts are averaged within source block and then across the six blocks per size. A fraction over 100% in the last column means the retrospective oracle under randomized angles was slightly closer than the directed one. In each of the four conditions, nearly all the original oracle gain could be recovered after randomizing direction while retaining the lengths. The best point forecast depended on the assay. Six small Heinrich tissues individually favored one coefficient over three speed bins. [Machine-readable table](manuscript_table.csv) · [Points by Heinrich tissue](known/results/points.csv) · [Points by Wolf recording](wolf/scores/points.csv)
+
+The fair energy score evaluates the whole issued ensemble at a common expected centre. At the corrected centre, preserving direction reduced the score by 1.48% and 0.57% for Wolf control and stimulation, and by 2.16% and 3.20% for Heinrich small and large tissues. At the scalar-memory centre the corresponding mean changes were −0.62%, −0.77%, −0.90% and −1.42%. Candidate-set coverage and an improvement in the issued distribution are distinct observations. [Wolf realizations](wolf/scores/bank_seeds.csv) · [Heinrich realizations](known/results/bank_seeds.csv)
+
+## Acquisition and replication
+
+Both Wolf phase recordings had 61 frames, a scheduled 10-minute interval and 1.308 µm pixels. A fixed central 1024 × 1024 region was selected before scoring. The checks using artificial image translations and original images passed. The control and stimulated tissues represent one sample per condition. Between-culture treatment effects cannot be estimated from this pair. [Wolf measurement protocol](wolf/protocol.md) · [Independent raw-image check](pipeline/validation/wolf_native.json)
+
+Heinrich velocities were converted from µm/h to µm/min on the original 58.4-µm grid. Checks against consecutive frames of the two identifiable raw phase movies supported the spatial orientation, scale and time alignment. Across all 68 records the two stored components were independently decoded and compared to the derived field inputs, including the locations of missing values. Of 1,223,680 nonterminal forecasts, 458 lacked an observed next vector. [Scale and image comparison](known/measurement_validation.json) · [Time shifts](known/measurement_timing.csv) · [Native archive check](pipeline/validation/heinrich_native.json)
+
+In the authors' starting-density subgroup (2350 < density < 3050 cells/mm²), 16 tissues in each size came from five reported independent experiments per size. The three-bin versus one-coefficient reductions were 10.42% for small and 16.40% for large tissues, averaged within and then across the five blocks. The randomized-angle control retained 101.12% and 100.05% of the oracle gains. A source experiment can contribute both sizes. The full archive does not identify the original cell-culture preparation for each tissue. The two publications share investigators and laboratory context. These results apply to local tissue velocity over the two sampling intervals studied. [Subgroup by size](known/middle_density_sizes.csv) · [Subgroup by source experiment](known/middle_density_groups.csv) · [Primary study](https://doi.org/10.7554/eLife.58945)

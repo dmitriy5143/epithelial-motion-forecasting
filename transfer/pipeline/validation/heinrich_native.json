@@ -1,0 +1,478 @@
+[
+  {
+    "recording": "Heinrich_F1d1L1",
+    "u_elements": 2039184,
+    "u_finite": 762368,
+    "v_elements": 2039184,
+    "v_finite": 762368
+  },
+  {
+    "recording": "Heinrich_F1d1L2",
+    "u_elements": 2039184,
+    "u_finite": 759996,
+    "v_elements": 2039184,
+    "v_finite": 759996
+  },
+  {
+    "recording": "Heinrich_F1d1s1",
+    "u_elements": 2039184,
+    "u_finite": 306737,
+    "v_elements": 2039184,
+    "v_finite": 306737
+  },
+  {
+    "recording": "Heinrich_F1d1s2",
+    "u_elements": 2039184,
+    "u_finite": 320666,
+    "v_elements": 2039184,
+    "v_finite": 320666
+  },
+  {
+    "recording": "Heinrich_F1d2L1",
+    "u_elements": 2039184,
+    "u_finite": 802262,
+    "v_elements": 2039184,
+    "v_finite": 802262
+  },
+  {
+    "recording": "Heinrich_F1d2L2",
+    "u_elements": 2039184,
+    "u_finite": 814173,
+    "v_elements": 2039184,
+    "v_finite": 814173
+  },
+  {
+    "recording": "Heinrich_F1d2s1",
+    "u_elements": 2039184,
+    "u_finite": 353031,
+    "v_elements": 2039184,
+    "v_finite": 353031
+  },
+  {
+    "recording": "Heinrich_F1d2s2",
+    "u_elements": 2039184,
+    "u_finite": 369359,
+    "v_elements": 2039184,
+    "v_finite": 369359
+  },
+  {
+    "recording": "Heinrich_F1d3L1",
+    "u_elements": 2039184,
+    "u_finite": 756926,
+    "v_elements": 2039184,
+    "v_finite": 756926
+  },
+  {
+    "recording": "Heinrich_F1d3L2",
+    "u_elements": 2039184,
+    "u_finite": 762522,
+    "v_elements": 2039184,
+    "v_finite": 762522
+  },
+  {
+    "recording": "Heinrich_F1d3s1",
+    "u_elements": 2039184,
+    "u_finite": 327192,
+    "v_elements": 2039184,
+    "v_finite": 327192
+  },
+  {
+    "recording": "Heinrich_F1d3s2",
+    "u_elements": 2039184,
+    "u_finite": 306727,
+    "v_elements": 2039184,
+    "v_finite": 306727
+  },
+  {
+    "recording": "Heinrich_F1d4L1",
+    "u_elements": 2039184,
+    "u_finite": 771062,
+    "v_elements": 2039184,
+    "v_finite": 771062
+  },
+  {
+    "recording": "Heinrich_F1d4L2",
+    "u_elements": 2039184,
+    "u_finite": 771106,
+    "v_elements": 2039184,
+    "v_finite": 771106
+  },
+  {
+    "recording": "Heinrich_F1d4s1",
+    "u_elements": 2039184,
+    "u_finite": 333285,
+    "v_elements": 2039184,
+    "v_finite": 333285
+  },
+  {
+    "recording": "Heinrich_F1d4s2",
+    "u_elements": 2039184,
+    "u_finite": 315931,
+    "v_elements": 2039184,
+    "v_finite": 315931
+  },
+  {
+    "recording": "Heinrich_F3d1L1",
+    "u_elements": 2010862,
+    "u_finite": 763293,
+    "v_elements": 2010862,
+    "v_finite": 763293
+  },
+  {
+    "recording": "Heinrich_F3d1L2",
+    "u_elements": 2010862,
+    "u_finite": 777318,
+    "v_elements": 2010862,
+    "v_finite": 777318
+  },
+  {
+    "recording": "Heinrich_F3d1s1",
+    "u_elements": 2010862,
+    "u_finite": 302731,
+    "v_elements": 2010862,
+    "v_finite": 302731
+  },
+  {
+    "recording": "Heinrich_F3d1s2",
+    "u_elements": 2010862,
+    "u_finite": 309574,
+    "v_elements": 2010862,
+    "v_finite": 309574
+  },
+  {
+    "recording": "Heinrich_F3d2L1",
+    "u_elements": 2010862,
+    "u_finite": 738001,
+    "v_elements": 2010862,
+    "v_finite": 738001
+  },
+  {
+    "recording": "Heinrich_F3d2L2",
+    "u_elements": 2010862,
+    "u_finite": 733378,
+    "v_elements": 2010862,
+    "v_finite": 733378
+  },
+  {
+    "recording": "Heinrich_F3d2s1",
+    "u_elements": 2010862,
+    "u_finite": 282154,
+    "v_elements": 2010862,
+    "v_finite": 282154
+  },
+  {
+    "recording": "Heinrich_F3d2s2",
+    "u_elements": 2010862,
+    "u_finite": 297009,
+    "v_elements": 2010862,
+    "v_finite": 297009
+  },
+  {
+    "recording": "Heinrich_F3d3L1",
+    "u_elements": 2010862,
+    "u_finite": 743851,
+    "v_elements": 2010862,
+    "v_finite": 743851
+  },
+  {
+    "recording": "Heinrich_F3d3s2",
+    "u_elements": 2010862,
+    "u_finite": 315296,
+    "v_elements": 2010862,
+    "v_finite": 315296
+  },
+  {
+    "recording": "Heinrich_F3d4L1",
+    "u_elements": 2010862,
+    "u_finite": 757286,
+    "v_elements": 2010862,
+    "v_finite": 757286
+  },
+  {
+    "recording": "Heinrich_F3d4L2",
+    "u_elements": 2010862,
+    "u_finite": 785214,
+    "v_elements": 2010862,
+    "v_finite": 785214
+  },
+  {
+    "recording": "Heinrich_F3d4s1",
+    "u_elements": 2010862,
+    "u_finite": 325819,
+    "v_elements": 2010862,
+    "v_finite": 325819
+  },
+  {
+    "recording": "Heinrich_F3d4s2",
+    "u_elements": 2010862,
+    "u_finite": 301150,
+    "v_elements": 2010862,
+    "v_finite": 301150
+  },
+  {
+    "recording": "Heinrich_F5d1s1",
+    "u_elements": 2039184,
+    "u_finite": 283544,
+    "v_elements": 2039184,
+    "v_finite": 283544
+  },
+  {
+    "recording": "Heinrich_F5d1s2",
+    "u_elements": 2039184,
+    "u_finite": 299025,
+    "v_elements": 2039184,
+    "v_finite": 299025
+  },
+  {
+    "recording": "Heinrich_F5d1s3",
+    "u_elements": 2039184,
+    "u_finite": 314568,
+    "v_elements": 2039184,
+    "v_finite": 314568
+  },
+  {
+    "recording": "Heinrich_F5d1s4",
+    "u_elements": 2039184,
+    "u_finite": 312335,
+    "v_elements": 2039184,
+    "v_finite": 312335
+  },
+  {
+    "recording": "Heinrich_F5d1s5",
+    "u_elements": 2039184,
+    "u_finite": 323897,
+    "v_elements": 2039184,
+    "v_finite": 323897
+  },
+  {
+    "recording": "Heinrich_F5d1s6",
+    "u_elements": 2039184,
+    "u_finite": 306472,
+    "v_elements": 2039184,
+    "v_finite": 306472
+  },
+  {
+    "recording": "Heinrich_F5d2L1",
+    "u_elements": 2039184,
+    "u_finite": 741763,
+    "v_elements": 2039184,
+    "v_finite": 741763
+  },
+  {
+    "recording": "Heinrich_F5d2L2",
+    "u_elements": 2039184,
+    "u_finite": 773528,
+    "v_elements": 2039184,
+    "v_finite": 773528
+  },
+  {
+    "recording": "Heinrich_F5d2L4",
+    "u_elements": 2039184,
+    "u_finite": 709268,
+    "v_elements": 2039184,
+    "v_finite": 709268
+  },
+  {
+    "recording": "Heinrich_F5d3s1",
+    "u_elements": 2039184,
+    "u_finite": 284872,
+    "v_elements": 2039184,
+    "v_finite": 284872
+  },
+  {
+    "recording": "Heinrich_F5d3s2",
+    "u_elements": 2039184,
+    "u_finite": 291680,
+    "v_elements": 2039184,
+    "v_finite": 291680
+  },
+  {
+    "recording": "Heinrich_F5d3s3",
+    "u_elements": 2039184,
+    "u_finite": 328598,
+    "v_elements": 2039184,
+    "v_finite": 328598
+  },
+  {
+    "recording": "Heinrich_F5d3s4",
+    "u_elements": 2039184,
+    "u_finite": 311146,
+    "v_elements": 2039184,
+    "v_finite": 311146
+  },
+  {
+    "recording": "Heinrich_F5d4s1",
+    "u_elements": 2039184,
+    "u_finite": 268007,
+    "v_elements": 2039184,
+    "v_finite": 268007
+  },
+  {
+    "recording": "Heinrich_F5d4s2",
+    "u_elements": 2039184,
+    "u_finite": 284689,
+    "v_elements": 2039184,
+    "v_finite": 284689
+  },
+  {
+    "recording": "Heinrich_F7d1L1",
+    "u_elements": 2039184,
+    "u_finite": 745732,
+    "v_elements": 2039184,
+    "v_finite": 745732
+  },
+  {
+    "recording": "Heinrich_F7d3s1",
+    "u_elements": 2039184,
+    "u_finite": 305277,
+    "v_elements": 2039184,
+    "v_finite": 305277
+  },
+  {
+    "recording": "Heinrich_F7d4s1",
+    "u_elements": 2039184,
+    "u_finite": 321690,
+    "v_elements": 2039184,
+    "v_finite": 321690
+  },
+  {
+    "recording": "Heinrich_F8d1s1",
+    "u_elements": 2039184,
+    "u_finite": 266736,
+    "v_elements": 2039184,
+    "v_finite": 266736
+  },
+  {
+    "recording": "Heinrich_F8d1s2",
+    "u_elements": 2039184,
+    "u_finite": 250440,
+    "v_elements": 2039184,
+    "v_finite": 250440
+  },
+  {
+    "recording": "Heinrich_F8d1s3",
+    "u_elements": 2039184,
+    "u_finite": 285371,
+    "v_elements": 2039184,
+    "v_finite": 285371
+  },
+  {
+    "recording": "Heinrich_F8d1s4",
+    "u_elements": 2039184,
+    "u_finite": 287481,
+    "v_elements": 2039184,
+    "v_finite": 287481
+  },
+  {
+    "recording": "Heinrich_F8d1s5",
+    "u_elements": 2039184,
+    "u_finite": 290666,
+    "v_elements": 2039184,
+    "v_finite": 290666
+  },
+  {
+    "recording": "Heinrich_F8d1s6",
+    "u_elements": 2039184,
+    "u_finite": 288304,
+    "v_elements": 2039184,
+    "v_finite": 288304
+  },
+  {
+    "recording": "Heinrich_F8d2L1",
+    "u_elements": 2039184,
+    "u_finite": 730347,
+    "v_elements": 2039184,
+    "v_finite": 730347
+  },
+  {
+    "recording": "Heinrich_F8d2L2",
+    "u_elements": 2039184,
+    "u_finite": 722456,
+    "v_elements": 2039184,
+    "v_finite": 722456
+  },
+  {
+    "recording": "Heinrich_F8d2L3",
+    "u_elements": 2039184,
+    "u_finite": 697726,
+    "v_elements": 2039184,
+    "v_finite": 697726
+  },
+  {
+    "recording": "Heinrich_F8d3s1",
+    "u_elements": 2039184,
+    "u_finite": 277371,
+    "v_elements": 2039184,
+    "v_finite": 277371
+  },
+  {
+    "recording": "Heinrich_F8d3s2",
+    "u_elements": 2039184,
+    "u_finite": 239047,
+    "v_elements": 2039184,
+    "v_finite": 239047
+  },
+  {
+    "recording": "Heinrich_F8d3s5",
+    "u_elements": 2039184,
+    "u_finite": 290560,
+    "v_elements": 2039184,
+    "v_finite": 290560
+  },
+  {
+    "recording": "Heinrich_F8d3s6",
+    "u_elements": 2039184,
+    "u_finite": 311923,
+    "v_elements": 2039184,
+    "v_finite": 311923
+  },
+  {
+    "recording": "Heinrich_F8d4s1",
+    "u_elements": 2039184,
+    "u_finite": 275488,
+    "v_elements": 2039184,
+    "v_finite": 275488
+  },
+  {
+    "recording": "Heinrich_F8d4s2",
+    "u_elements": 2039184,
+    "u_finite": 272911,
+    "v_elements": 2039184,
+    "v_finite": 272911
+  },
+  {
+    "recording": "Heinrich_F8d4s3",
+    "u_elements": 2039184,
+    "u_finite": 289870,
+    "v_elements": 2039184,
+    "v_finite": 289870
+  },
+  {
+    "recording": "Heinrich_F8d4s4",
+    "u_elements": 2039184,
+    "u_finite": 285059,
+    "v_elements": 2039184,
+    "v_finite": 285059
+  },
+  {
+    "recording": "Heinrich_F8d4s5",
+    "u_elements": 2039184,
+    "u_finite": 302034,
+    "v_elements": 2039184,
+    "v_finite": 302034
+  },
+  {
+    "recording": "Heinrich_F9d1L1",
+    "u_elements": 2039184,
+    "u_finite": 730175,
+    "v_elements": 2039184,
+    "v_finite": 730175
+  },
+  {
+    "recording": "Heinrich_F9d2s1",
+    "u_elements": 2039184,
+    "u_finite": 291002,
+    "v_elements": 2039184,
+    "v_finite": 291002
+  }
+]
