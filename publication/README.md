@@ -1,6 +1,6 @@
 # Figures and supporting data
 
-The four figures describe forecasts of cell displacement, local velocity and traction-associated errors. The [supporting data](S1_Data.zip) include the values in every figure and in Table 1, summaries by recording, the experimental units, a variable dictionary and the source datasets. Open README.txt and files.csv in the archive for aggregation rules and units. Individual cell displacements are expressed in the native coordinates of the source recording. Local velocity errors are in µm/min.
+The four figures describe forecasts of cell displacement, local velocity and traction-associated errors. The [supplementary methods in Russian](S1_Text.docx) give the forecasting equations, experimental units, rules for selecting a candidate and sensitivity analyses. The [supporting data](S1_Data.zip) include the values in every figure and in Table 1, summaries by recording, the experimental units, a variable dictionary and the source datasets. Open README.txt and files.csv in the archive for aggregation rules and units. Individual cell displacements are expressed in the native coordinates of the source recording. Local velocity errors are in µm/min.
 
 From the repository root, with the [study dependencies](../study/requirements.lock.txt) installed, run:
 
