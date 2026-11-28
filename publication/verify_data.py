@@ -79,6 +79,39 @@ def check_spatial_models(tables):
              row.lower_pp, row.upper_pp, row.transitions, row.recordings])
 
 
+def check_archived_directions(tables):
+    runs = tables["historical_ensemble_runs"]
+    if runs.duplicated(["dataset", "recording", "seed"]).any():
+        raise ValueError("Duplicate dataset, recording and seed in archived control")
+    by_record = runs.groupby(["dataset", "recording"])
+    if not by_record.seed.nunique().eq(3).all() or not by_record.n.nunique().eq(1).all():
+        raise ValueError("Each recording must have three seeds on the same observation count")
+    errors = ["scalar_rmse", "dir_oracle_rmse", "null_oracle_rmse"]
+    records = by_record[errors].mean()
+    archives = records.groupby("dataset").mean()
+    reported_records = tables["historical_ensemble_recordings"].set_index(["dataset", "recording"])
+    reported_archives = tables["historical_direction_control"].set_index("dataset")
+    for frame, reported in ((records, reported_records), (archives, reported_archives)):
+        if not frame.index.sort_values().equals(reported.index.sort_values()):
+            raise ValueError("Archived rotation-control groups do not match")
+        denominator = frame.scalar_rmse - frame.dir_oracle_rmse
+        if not (denominator > 0).all():
+            raise ValueError("Undefined fraction of the gain retained")
+        retained = 100 * (frame.scalar_rmse - frame.null_oracle_rmse) / denominator
+        compare(frame, reported.loc[frame.index, errors])
+        compare(retained, reported.loc[frame.index, "oracle_gain_retained_pct"])
+    compare(by_record.n.first(), reported_records.loc[records.index, "n"])
+    counts = records.groupby("dataset").size()
+    compare(counts, reported_archives.loc[counts.index, "n_recordings"])
+    expected = {"Devany": (3, 96.79), "GigaDB": (10, 95.75), "Islands": (22, 95.48),
+                "SSBD265": (3, 99.66)}
+    if set(expected) != set(archives.index):
+        raise ValueError("Unexpected archival datasets")
+    for dataset, (record_count, retained_rounded) in expected.items():
+        compare(counts[dataset], record_count)
+        compare(round(reported_archives.loc[dataset, "oracle_gain_retained_pct"], 2), retained_rounded)
+
+
 MODELS = ["persistence", "scalar", "three_bin", "shrink", "direct_ridge"]
 
 
@@ -93,6 +126,23 @@ def check_external_forecasts(tables):
     means["oracle_gain_retained_pct"] = (
         100 * (means.scalar - means.null_oracle_rmse) / (means.scalar - means.dir_oracle_rmse))
     compare(means, summary.loc[means.index, means.columns])
+    effects = []
+    for centre in ("scalar", "corrected"):
+        direction = records[f"{centre}_dir_es"]
+        random = records[f"{centre}_rand_es"]
+        gain = 100 * (1 - direction / random)
+        compare(gain, records[f"{centre}_direction_gain_pct"])
+        effects.append(gain.rename(centre))
+    heinrich = records.study == "Heinrich"
+    tissue_effects = pd.concat([records[["condition", "analysis_group"]], *effects], axis=1)
+    by_block = tissue_effects[heinrich].groupby(["condition", "analysis_group"]).mean()
+    for size, expected in {"small": (1, 6, 5), "large": (0, 6, 6)}.items():
+        group = by_block.loc[size]
+        positive_scalar = group.scalar > 0
+        positive_corrected = group.corrected > 0
+        switches = (group.scalar * group.corrected < 0).sum()
+        compare([len(group), positive_scalar.sum(), positive_corrected.sum(), switches],
+                [6, *expected])
     intervals = tables["external_intervals"]
     counts = intervals[~intervals.terminal].groupby("study")["observed"].sum()
     compare(counts, summary.groupby("study").n.sum().loc[counts.index])
@@ -130,7 +180,9 @@ if __name__ == "__main__":
     tables = read_tables(parser.parse_args().archive)
     check_cell_forecasts(tables)
     check_spatial_models(tables)
+    check_archived_directions(tables)
     check_external_forecasts(tables)
     check_traction(tables)
     check_table(tables)
-    print(f"Verified checksums and {len(tables)} indexed tables. Recalculated Figs 1–4 and Table 1.")
+    print(f"Verified checksums and {len(tables)} indexed tables. Recalculated Figs 1–4, Table 1, "
+          "the four archived direction controls and the Heinrich block-level signs.")
