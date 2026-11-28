@@ -12,7 +12,7 @@ The study separates an individual cell's displacement over a fixed horizon from 
 | [Sensitivity analyses](sensitivity/README.md) | How do observation error, recording composition and the uncertainty in mechanical reconstruction affect the conclusions? |
 | [External MDCK tests](transfer/README.md) | Which findings reproduce on previously unscored tissues with frozen predictors, a fixed bank of 64 candidates, and different conditions and sampling intervals? |
 
-The [four manuscript figures and accompanying data](publication/README.md) can be reproduced from the checked numerical tables. The [study figures and summary tables](study/results/README.md) can be viewed without running the analysis. Each directory contains its own reproduction instructions. Versioned release assets supply the derived external velocity fields. Original acquisitions are credited at their source.
+The [supporting materials page](publication/README.md) gathers the supplementary methods, numerical data, four figures and the evidence for each hypothesis. The [study figures and summary tables](study/results/README.md) can be viewed without running the analysis. Each directory contains its own reproduction instructions. Versioned release assets supply the derived external velocity fields. Original acquisitions are credited at their source.
 
 ## Result of the external test
 

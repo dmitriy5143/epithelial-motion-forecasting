@@ -1,6 +1,57 @@
-# Figures and supporting data
+# Supporting materials for the epithelial motion forecasting study
 
-The four figures describe forecasts of cell displacement, local velocity and traction-associated errors. The [supplementary methods in Russian](S1_Text.docx) give the forecasting equations, experimental units, rules for selecting a candidate and sensitivity analyses. The [supporting data](S1_Data.zip) include the values in every figure and in Table 1, summaries by recording, the experimental units, a variable dictionary and the source datasets. Open README.txt and files.csv in the archive for aggregation rules and units. Individual cell displacements are expressed in the native coordinates of the source recording. Local velocity errors are in µm/min.
+The study compares two forecasts made from time-lapse microscopy. One predicts where an individual cell will move over the next hour. The other predicts the local velocity of an epithelial sheet over its next imaging interval. The evidence below links each comparison to the observations on which it was evaluated.
+
+**Supplementary methods in Russian** · [Read the PDF](S1_Text.pdf) · [Download the editable Word file](S1_Text.docx). Section 7 gives the hypothesis, control, experimental units and limits for each main finding.
+
+**Numerical data** · [Download S1 Data](S1_Data.zip). Its 35 analytical tables include figure and table values, results by recording, and frozen coefficients. The archive also contains a file index and variable definitions. [External velocity fields and checksums](../transfer/README.md) · [Download the versioned field archives](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.1.0).
+
+## What each comparison establishes
+
+| Question | Evidence | Scope of the comparison |
+| --- | --- | --- |
+| Does a candidate that falls close to the observed endpoint identify a better forecast in advance? | [Three MDCK recordings](../study/results/historical/edge_macro.csv) · [Two DCIS.COM evaluation repeats](../study/results/historical/dcis_by_biological_repeat.csv) · [Earlier field use](../sensitivity/reference/dcis_reuse/by_subset.csv) | The MDCK recordings were used during development. DCIS.COM evaluates a procedure calibrated on repeat 1. Scoring the closest candidate after observation and selecting one before observation use different information. |
+| Does the spatial model improve on recent velocity history, and is its proposed relaxation visible in the tissue? | [Paired island comparisons](../study/results/historical/physics_velocity_contrasts.csv) · [Lagged history control](../study/results/controls/lag_contrasts.csv) · [Observed and time-shifted transitions](../study/results/historical/functional_macro.csv) | The spatial comparison covers 22 islands. The relaxation test compares the fitted functional on observed transitions with time-shifted transitions. |
+| How much does the direction of the sampled corrections contribute? | [Previously examined recording sets](../study/results/historical/k64_by_dataset.csv) · [External conditions](../transfer/manuscript_table.csv) · [Documented experimental subgroup](../transfer/known/middle_density_groups.csv) | The external data comprise two Wolf recordings and 68 Heinrich tissues. Near-retention of the retrospective gain and a change in the energy score at a common centre describe different properties of the same forecast. |
+| Is measured traction informative about the magnitude or direction of subsequent errors? | [Traction by dataset and predictor](../study/results/forecast/traction_macro.csv) · [Vector forecast under perturbations](../study/results/historical/mechanical_by_scenario.csv) · [Reconstruction sensitivity](../sensitivity/reference/traction/summary.csv) | The error-magnitude analysis covers 22 source islands and one additional Bera island. The perturbations test sensitivity to specified measurement errors. Their amplitudes would require independent calibration to estimate the actual uncertainty. |
+
+Both external velocity collections come from the same laboratory. The Heinrich starting-density subgroup documents five experimental preparations per size and 16 tissues per size. Some preparations contributed tissues of both sizes. Sampling more locations or frames increases the number of scored forecasts within the same experimental material. [External measurement, aggregation and replication details](../transfer/RESULTS.md)
+
+## Figures
+
+### Figure 1. Endpoint errors for individual cell forecasts
+
+![Endpoint errors for individual cell forecasts.](figures/previews/fig1.png)
+
+A. Six-interval forecasts for cells at the MDCK wound edge. Navy bars show forecasts issued before observing the endpoint. Orange bars show the closest of 64 candidates to the observed endpoint, using either the generated directions or random directions with the same correction lengths. The three previously examined recordings have equal weight. B. DCIS.COM cells in two biological repeats. The rule fitted on repeat 1 produced a continuous forecast. The orange bar shows the error of the candidate closest to this forecast, chosen before the endpoint was observed. Twelve of 39 fields in repeat 2 had previously been analysed. In both panels, root mean squared error (RMSE) measures the endpoint displacement error in the native coordinate units of each dataset.
+
+[Download Figure 1 as TIFF](figures/Fig1.tif)
+
+### Figure 2. Velocity prediction and the model functional on 22 epithelial islands
+
+![Velocity prediction and the model functional on 22 epithelial islands.](figures/previews/fig2.png)
+
+A. Positive values indicate lower component root mean squared error (RMSE) for the first method in each comparison. Persistence predicts that velocity will remain constant. The mean and conditional 95% bootstrap interval are calculated across recordings with predictions held fixed. B. The model functional decreased in all 398 model updates. The fractions for the observed and time-shifted fields were averaged with equal weight per recording. The paired difference between those fractions was 0.97 percentage points (conditional 95% interval −2.05 to 3.97).
+
+[Download Figure 2 as TIFF](figures/Fig2.tif)
+
+### Figure 3. Velocity forecasts on 70 external MDCK recordings
+
+![Velocity forecasts on 70 external MDCK recordings.](figures/previews/fig3.png)
+
+Wolf contributed one control and one electrically stimulated tissue sampled every 10 min. Heinrich contributed 45 small and 23 large expanding tissues sampled every 20 min. A. Component root mean squared error (RMSE) across the two velocity components in µm/min. The minimum in each condition is outlined. B. Percentage of the gain over scalar memory retained after randomizing correction directions. Gain is measured using the closest of 64 candidates to the observed velocity. Values above 100% indicate a slightly lower error for the randomized ensemble. C. Positive values indicate a lower fair energy score for directed corrections than for randomized corrections at the same expected centre. Points in panels B and C follow the row order in panel A. For Heinrich, tissues receive equal weight within a source block and blocks receive equal weight within size. The two Wolf recordings do not estimate a treatment effect.
+
+[Download Figure 3 as TIFF](figures/Fig3.tif)
+
+### Figure 4. Traction, forecast error and reconstruction sensitivity
+
+![Traction, forecast error and reconstruction sensitivity.](figures/previews/fig4.png)
+
+A. Partial Spearman correlations between prior traction magnitude and subsequent velocity error magnitude, adjusted for prior speed, persistence error and radial position. Frame correlations were summarized by the median for each recording. Circles show the mean across 22 islands. Diamonds show one Bera tissue. B. Relative increase in velocity root mean squared error (RMSE) when mechanical predictors were added to the kinematic model. The diamond shows the nominal reconstruction. Each circle is the mean paired change across the 22 islands for one of eight joint perturbation scenarios. C. Correlations for the three-bin forecast after reconstructing traction with aligned component axes. For each draw we perturbed the measured bead displacements using spatially correlated position errors in the loaded and reference frames (standard deviation 0.20 pixels per component). The measured velocities and forecast errors were held fixed. Panel A uses the original traction maps. Error bars in A and C are conditional 95% bootstrap intervals over the 22 islands.
+
+[Download Figure 4 as TIFF](figures/Fig4.tif)
+
+## Reproduce the comparisons
 
 From the repository root, with the [study dependencies](../study/requirements.lock.txt) installed, run:
 
@@ -12,6 +63,4 @@ python publication/make_figures.py journal-figures
 
 The first command checks the archive manifest and recomputes the main results from the supplied recording, field or interval tables. The second reimplements the five frozen rules from the two parameter tables in S1 Data and checks their outputs against the reference implementation. The test covers zero velocity, both speed thresholds and clipping of velocity changes. The plotting command reads the original result tables in this checkout and creates a new output directory with four 450 dpi TIFF figures, PNG previews, their English captions and an index of source checksums. The publication figures use Arial. For a preview on a machine with different fonts, pass an installed font name such as `--font "DejaVu Sans"`. Exact image reproduction depends on the font files and graphics-library versions. Pre-rendered [TIFF figures](figures/) are included.
 
-For the first figure, the error of the closest candidate uses the measured endpoint. The selector and continuous correction use information available when issuing the forecast. For Fig 2, percentage changes are paired within islands. For Fig 3B, retention is a ratio of improvements calculated after aggregating errors within each external condition. In Fig 4B a positive value indicates that adding mechanical predictors increased the error. In Fig 4C the perturbation amplitude refers to the standard deviation of the error in a single position coordinate in a frame.
-
-Historical cell-forecast comparisons can be checked from saved predictions and scores. Reproducing the exact original generator training and random draws would also require the corresponding training state. The external velocity-field archive and [replay](../transfer/README.md) support evaluation of the frozen forecasts on 70 recordings. The [study](../study/README.md) and [sensitivity analyses](../sensitivity/README.md) describe the inputs for each comparison.
+Historical single-cell comparisons start from saved predictions and scores. Exact replay of the original generator training and random draws also requires the corresponding training state. [Main analysis](../study/README.md) · [Sensitivity analyses](../sensitivity/README.md) · [External velocity replay](../transfer/README.md)
