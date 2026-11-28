@@ -5,3 +5,5 @@ __pycache__/
 .pytest_cache/
 field-archives/
 reproduced/
+/transfer/known/fields/
+/transfer/wolf/fields/*.npz
