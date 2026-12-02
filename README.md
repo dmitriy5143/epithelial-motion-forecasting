@@ -15,6 +15,7 @@ Start with the [Russian manuscript, five figures and supporting data](publicatio
 | [Paired measurement of a single MDCK movie](tlili/README.md) | Does the best of nine forecasts change when the same hour of movement is measured by a phase landmark or a nuclear marker? |
 | [Image-based remeasurement](observation/README.md) | Can the two sets of tracked positions be rebuilt from the authors’ original movies? |
 | [Saved cell-displacement candidates](ensembles/README.md) | Can complete-ensemble and closest-candidate scores be reconstructed from all 64 issued vectors per window? |
+| [Kinematic, distributional and temporal controls](controls/README.md) | How does hourly extrapolation rank across recordings, and how sensitive are the ensemble and tissue-model conclusions to the choice of control? |
 | [External MDCK tests](transfer/README.md) | Which findings reproduce on previously unscored tissues with frozen predictors, a fixed bank of 64 candidates, and different conditions and sampling intervals? |
 
 The [six analysis figures](study/results/README.md) give additional comparisons by recording date and motion measurement. The [field archives](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.1.0) supply the derived velocities for the external replay.

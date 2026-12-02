@@ -26,7 +26,17 @@ python3.12 -m venv ../study-env
 ../study-env/bin/python -B ensembles/verify.py --out ../ensemble-check.json
 ```
 
-The Tlili run recalculates the phase–nuclear comparisons from released positions and issued forecasts, renders Figure 5, and checks 39 CSV tables plus the S4 crop summary. The supplement command rebuilds 17 Tlili tables and three tables comparing the diffusion and five-component mixture generators. The archive retains the 35 earlier tables. The verification checks the new bank-, recording- and generator-level estimates against the released forecast inputs. The observation command downloads the two original source movies and compares every position, track identifier and phase-texture measurement with the packaged inputs. An offline run is possible with copies of the original movies. The historical ensemble command scores all 27 original 64-member diffusion draws on three MDCK Edge recordings. For the mixture, the release provides the issued selected displacement, ensemble mean, nearest member and the two terms of the fair energy score per origin. These inputs reproduce the reported mixture scores. The earlier training runs and arbitrary new selections from the mixture would require further inputs. The training of the original neural predictors is outside the evaluation replay. [Tlili methods](tlili/README.md) · [Original movies and decoder requirements](observation/README.md) · [Historical diffusion draws](ensembles/README.md) · [Gaussian mixture readouts](ensembles/mixture/README.md)
+The Tlili run reconstructs the phase–nuclear comparison from positions and issued forecasts, renders Figure 5 and checks 39 CSV tables plus the S4 crop summary. The observation command downloads the two original movies and compares every recovered position, track identifier and phase-texture measurement with the packaged inputs. It also accepts local copies of the two source movies. [Tlili methods](tlili/README.md) · [Source movies and decoder requirements](observation/README.md)
+
+For each historical generator, the release includes all 64 issued displacement vectors at each origin in each of 27 draws. The supplement rebuild recalculates the nearest displacement, mean and fair energy score, checks the issued selection, and compares selection errors on the starts shared by all three training initializations. The Gaussian mixture also provides its analytic conditional mean. Each initialization uses 9,000 windows per movie. Its three draws repeat those windows. The initializations overlap in only part of their windows. The scripts evaluate frozen forecasts and do not refit the original neural networks. [Diffusion candidates](ensembles/README.md) · [Gaussian mixture candidates and outputs](ensembles/mixture/README.md)
+
+## Additional comparisons in S1
+
+```sh
+../study-env/bin/python -B controls/reproduce.py --out ../control-results --regenerate-trend
+```
+
+These controls compare hourly extrapolation rules on the historical MDCK Edge films and the dual-channel Tlili recording, quantify how predictive spread changes two different scores for a known Gaussian distribution, and test the observed frequency of decreases in the tissue model functional under six assumptions about temporal dependence. The supplement archive indexes the underlying numeric tables and gives the units of each measure. [Control inputs, calculations and interpretation](controls/README.md)
 
 ## Independent field analyses and sensitivity tests
 
