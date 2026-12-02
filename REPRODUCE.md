@@ -14,7 +14,7 @@ python3.12 -m venv ../journal-env
 
 These checks validate the supporting data and compare the five frozen field rules on 360 test inputs. Exact TIFF pixels depend on the font files. See the [Russian manuscript, supporting methods and figures](publication/README.md).
 
-## Paired cell measurements, Figure 5 and historical candidate scores
+## Paired cell measurements, Figure 5 and comparison of two generators
 
 ```sh
 python3.12 -m venv ../study-env
@@ -26,7 +26,7 @@ python3.12 -m venv ../study-env
 ../study-env/bin/python -B ensembles/verify.py --out ../ensemble-check.json
 ```
 
-The Tlili run recalculates the phase–nuclear comparisons from released positions and issued forecasts, renders Figure 5, and checks 39 CSV tables plus the S4 crop summary. The supplement command replaces all 17 Tlili tables in the archive with regenerated results. The 35 earlier tables are retained. The observation command downloads the two original source movies and compares every position, track identifier and phase-texture measurement with the packaged inputs. An offline run is possible with copies of the original movies. The historical ensemble command scores all 27 original 64-member draws on three MDCK Edge recordings. The training of the original neural predictors is outside the evaluation replay. [Tlili methods](tlili/README.md) · [Original movies and decoder requirements](observation/README.md) · [Historical draws](ensembles/README.md)
+The Tlili run recalculates the phase–nuclear comparisons from released positions and issued forecasts, renders Figure 5, and checks 39 CSV tables plus the S4 crop summary. The supplement command rebuilds 17 Tlili tables and three tables comparing the diffusion and five-component mixture generators. The archive retains the 35 earlier tables. The verification checks the new bank-, recording- and generator-level estimates against the released forecast inputs. The observation command downloads the two original source movies and compares every position, track identifier and phase-texture measurement with the packaged inputs. An offline run is possible with copies of the original movies. The historical ensemble command scores all 27 original 64-member diffusion draws on three MDCK Edge recordings. For the mixture, the release provides the issued selected displacement, ensemble mean, nearest member and the two terms of the fair energy score per origin. These inputs reproduce the reported mixture scores. The earlier training runs and arbitrary new selections from the mixture would require further inputs. The training of the original neural predictors is outside the evaluation replay. [Tlili methods](tlili/README.md) · [Original movies and decoder requirements](observation/README.md) · [Historical diffusion draws](ensembles/README.md) · [Gaussian mixture readouts](ensembles/mixture/README.md)
 
 ## Independent field analyses and sensitivity tests
 
