@@ -4,6 +4,8 @@ Research code and data for comparing forecasts of epithelial motion in time-laps
 
 The study separates an individual cell's displacement over a fixed horizon from the local velocity measured between two images of an epithelial tissue. For a generator issuing multiple candidates, the distance to whichever candidate is closest **after observation** measures coverage. We evaluate point forecasts separately and compare complete ensembles with the fair energy score.
 
+Start with the [four manuscript figures, supporting methods and numerical data](publication/README.md). To regenerate the figures and verify Table 1 from this checkout, follow the [Python 3.12 instructions](publication/README.md#reproduce-the-comparisons). This part runs offline after installation.
+
 ## Analyses
 
 | Directory | Scientific question |
@@ -12,7 +14,7 @@ The study separates an individual cell's displacement over a fixed horizon from 
 | [Sensitivity analyses](sensitivity/README.md) | How do observation error, recording composition and the uncertainty in mechanical reconstruction affect the conclusions? |
 | [External MDCK tests](transfer/README.md) | Which findings reproduce on previously unscored tissues with frozen predictors, a fixed bank of 64 candidates, and different conditions and sampling intervals? |
 
-The [supporting materials page](publication/README.md) gathers the supplementary methods, numerical data, four figures and the evidence for each hypothesis. The [study figures and summary tables](study/results/README.md) can be viewed without running the analysis. Each directory contains its own reproduction instructions. Versioned release assets supply the derived external velocity fields. Original acquisitions are credited at their source.
+The [six analysis figures](study/results/README.md) give additional comparisons by recording date and motion measurement. The [field archives](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.1.0) supply the derived velocities for the external replay.
 
 ## Result of the external test
 

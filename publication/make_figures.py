@@ -17,20 +17,22 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("output", type=Path, help="New directory for the four figures and their numerical metadata")
-parser.add_argument("--font", default="Arial", help="Installed font, e.g. Arial for the journal TIFFs or DejaVu Sans for a local preview")
+parser.add_argument("--font", help="Installed font family (default: Arial when available, otherwise DejaVu Sans)")
 args = parser.parse_args()
 repo = ROOT
 output = args.output.resolve()
+font = args.font or ("Arial" if "Arial" in font_manager.get_font_names() else "DejaVu Sans")
+try:
+    font_manager.findfont(font, fallback_to_default=False)
+except ValueError:
+    parser.error(f"Cannot find font family {font!r}. Omit --font to use the default.")
 output.mkdir(parents=True, exist_ok=False)
+print(f"Drawing the figures with {font}.")
 sources = {}
 captions = {}
 navy, teal, ochre = "#24445C", "#007873", "#A65027"
 grey, pale, ink = "#707E85", "#B7C9C8", "#20313D"
-for font_path in (Path("/System/Library/Fonts/Supplemental/Arial.ttf"), Path("/System/Library/Fonts/Supplemental/Arial Bold.ttf")):
-    if font_path.is_file():
-        font_manager.fontManager.addfont(font_path)
-font_manager.findfont(args.font, fallback_to_default=False)
-plt.rcParams.update({"font.family":args.font,"font.size":9.2,"axes.labelsize":9.2,
+plt.rcParams.update({"font.family":font,"font.size":9.2,"axes.labelsize":9.2,
                      "axes.titlesize":10.5,"axes.titleweight":"bold","axes.labelcolor":ink,
                      "axes.edgecolor":"#70818B","xtick.color":ink,"ytick.color":ink,"text.color":ink,
                      "axes.linewidth":0.65,"xtick.major.width":0.6,"ytick.major.width":0.6,

@@ -42,8 +42,8 @@
       "sha256": "0353048ff07c69d0a2bbcb0275bfb6673d20a4d2de852817d160314df8fcca98"
     },
     "modules/forecast/README.md": {
-      "bytes": 7845,
-      "sha256": "81dcb22915b0725e822a6e1e0a40e17691d460f4290691833c6f42ad846064f2"
+      "bytes": 8031,
+      "sha256": "4e2bb4ca54dbfa6351461e6e0960bdbcb57a8683bce8afba8663ea34806abb45"
     },
     "modules/forecast/inputs/bera.npz": {
       "bytes": 1420488,

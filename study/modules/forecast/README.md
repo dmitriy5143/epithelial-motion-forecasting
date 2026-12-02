@@ -17,11 +17,12 @@
 | Bera | Pradip Kumar Bera, Molly McCord, Zhang Jun and Jacob Notbohm, *Traction and stress control formation and motion of +1/2 topological defects in epithelial cell monolayers*, v2, CC BY 4.0. Native archived DIC displacements and traction maps registered to a common central grid, 0.65 µm/px and 901.87567 s per interval. [Figshare data](https://doi.org/10.6084/m9.figshare.28774310.v2) |
 | SSBD265 | Kimiya Matsuda (imaging), Kimiya Matsuda, Michiyuki Matsuda and Kenta Terai (quantitative data), *All four knockout of ErbB-family genes delineates their roles in proliferation, survival, and collective cell migration of epithelial cells*. Derived numerical fields and texture masks use the registered WT CFP images. The authors reserve [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) for their deposit. Obtain images directly from the public archive using the reconstruction script. [SSBD project and license](https://ssbd.riken.jp/repository/v2/project/ssbd-repos-000265) · [Dataset DOI](https://doi.org/10.24631/ssbd.repos.2023.02.265) |
 
-`ssbd_tiffs.csv` specifies all 273 author URLs, original SHA-256 checksums, pixel scales and native clocks. To rebuild these numerical fields from original images independently of the stored fields, install `tifffile` and `opencv-python-headless==4.11.0.86`. From the release root run
+The [image roster](ssbd_tiffs.csv) gives the URLs, SHA-256 checksums, pixel scales and native timing for all 273 TIFFs. From the repository root, with the Python 3.12 environment active, run:
 
 ```sh
-python modules/forecast/rebuild_ssbd.py raw_cache regenerated_fields --fetch
+python -m pip install -r study/requirements-imaging.txt
+python study/modules/forecast/rebuild_ssbd.py study-cache/images study-cache/fields --fetch
+python study/reproduce.py study-results --ssbd-fields study-cache/fields
 ```
 
-
-The historical checks are archived comparison values, independent of the newly computed results. The packaged runner reads locally reconstructed SSBD fields via its --ssbd-fields argument.
+The first analysis command checks each source TIFF and reconstructs three motion fields. The second uses those fields to reproduce the study tables and six analysis figures. Choose fresh output directories for the fields and results. Once the source images are in the cache, omit `--fetch` to repeat the measurement offline.

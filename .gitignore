@@ -5,5 +5,11 @@ __pycache__/
 .pytest_cache/
 field-archives/
 reproduced/
+/journal-figures/
+/study-env/
+/study-cache/
+/study-results/
+/results/sensitivity/
+/transfer/reproduced_from_originals/
 /transfer/known/fields/
 /transfer/wolf/fields/*.npz

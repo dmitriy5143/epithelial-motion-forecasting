@@ -6,6 +6,8 @@ The study compares two forecasts made from time-lapse microscopy. One predicts w
 
 **Numerical data** · [Download S1 Data](S1_Data.zip). Its 35 analytical tables include figure and table values, results by recording, and frozen coefficients. The archive also contains a file index and variable definitions. [External velocity fields and checksums](../transfer/README.md) · [Download the versioned field archives](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.1.0).
 
+In the data tables, `Source` and `Islands` denote the 22 islands from Saraswathibhatla et al. `GigaDB` and `Zaritsky` refer to the same ten wound-healing recordings. `SSBD265` identifies the three Matsuda recording dates from deposit 265. In the field archive filenames, `known` denotes the Heinrich tissues. [Source datasets and identifiers](../study/DATA_SOURCES.md)
+
 ## What each comparison establishes
 
 | Question | Evidence | Scope of the comparison |
@@ -53,14 +55,24 @@ A. Partial Spearman correlations between prior traction magnitude and subsequent
 
 ## Reproduce the comparisons
 
-From the repository root, with the [study dependencies](../study/requirements.lock.txt) installed, run:
+From the repository root, create a Python 3.12 environment. On macOS or Linux, run:
 
 ~~~sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+~~~
+
+On Windows PowerShell, run `py -3.12 -m venv .venv` and then `.\.venv\Scripts\Activate.ps1`. With the environment active, install the pinned packages and run the three commands below. These checks use the files included in the repository.
+
+~~~sh
+python -m pip install -r publication/requirements.lock.txt
 python publication/verify_data.py
 python publication/verify_forecasts.py
 python publication/make_figures.py journal-figures
 ~~~
 
-The first command checks the archive manifest and recomputes the main results from the supplied recording, field or interval tables. The second reimplements the five frozen rules from the two parameter tables in S1 Data and checks their outputs against the reference implementation. The test covers zero velocity, both speed thresholds and clipping of velocity changes. The plotting command reads the original result tables in this checkout and creates a new output directory with four 450 dpi TIFF figures, PNG previews, their English captions and an index of source checksums. The publication figures use Arial. For a preview on a machine with different fonts, pass an installed font name such as `--font "DejaVu Sans"`. Exact image reproduction depends on the font files and graphics-library versions. Pre-rendered [TIFF figures](figures/) are included.
+`verify_data.py` checks the archive manifest and recalculates the main results from the recording, field and interval tables. `verify_forecasts.py` reconstructs the five frozen rules from the two parameter tables in S1 Data and checks their output on 360 velocity pairs, including zero speed, speed-bin boundaries and clipping of velocity changes.
+
+`make_figures.py` writes four 450 dpi TIFFs, PNG previews, English captions and a source checksum index to a new directory. It uses Arial when installed and the bundled DejaVu Sans otherwise. Numeric results are independent of the font. To use the journal font explicitly, add `--font Arial`. Exact image reproduction also depends on the font files and graphics-library versions. [Published TIFFs](figures/)
 
 Historical single-cell comparisons start from saved predictions and scores. Exact replay of the original generator training and random draws also requires the corresponding training state. [Main analysis](../study/README.md) · [Sensitivity analyses](../sensitivity/README.md) · [External velocity replay](../transfer/README.md)
