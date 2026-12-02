@@ -59,7 +59,7 @@ def draw(scores, output):
             color=colors[0],
             s=42,
             zorder=3,
-            label="Phase contour" if y == 0 else None,
+            label="Phase landmark" if y == 0 else None,
         )
         ax.scatter(
             q.loc["nuclear", "rmse"],

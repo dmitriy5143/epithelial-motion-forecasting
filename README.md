@@ -12,7 +12,7 @@ Start with the [Russian manuscript, five figures and supporting data](publicatio
 | --- | --- |
 | [Study](study/README.md) | How well can an available predictor select or correct future displacements? Do motion history, spatial structure and independently measured traction improve the prediction or interpretation of local velocity? |
 | [Sensitivity analyses](sensitivity/README.md) | How do observation error, recording composition and the uncertainty in mechanical reconstruction affect the conclusions? |
-| [Paired measurement of a single MDCK movie](tlili/README.md) | Does the best of nine forecasts change when the same hour of movement is measured by a phase contour or a nuclear marker? |
+| [Paired measurement of a single MDCK movie](tlili/README.md) | Does the best of nine forecasts change when the same hour of movement is measured by a phase landmark or a nuclear marker? |
 | [Image-based remeasurement](observation/README.md) | Can the two sets of tracked positions be rebuilt from the authors’ original movies? |
 | [Saved cell-displacement candidates](ensembles/README.md) | Can complete-ensemble and closest-candidate scores be reconstructed from all 64 issued vectors per window? |
 | [External MDCK tests](transfer/README.md) | Which findings reproduce on previously unscored tissues with frozen predictors, a fixed bank of 64 candidates, and different conditions and sampling intervals? |

@@ -1,6 +1,6 @@
 # Paired motion measurements in the Tlili MDCK movie
 
-This analysis asks how the ranking of fixed-origin, 60-minute displacement forecasts changes when two observers measure the same movement. A phase-contrast contour and a fluorescent nuclear marker supply independent image channels from one previously examined field. Their positions and temporal identities are assigned algorithmically. Repeated starts, time blocks and fluorescence crops all belong to the same recording.
+This analysis asks how the ranking of fixed-origin, 60-minute displacement forecasts changes when two observers measure the same movement. A phase-contrast landmark and a fluorescent nuclear marker supply independent image channels from one previously examined field. Their positions and temporal identities are assigned algorithmically. Repeated starts, time blocks and fluorescence crops all belong to the same recording.
 
 ## Run the analysis
 
@@ -43,4 +43,4 @@ At issue time, a match must be the mutual nearest phase–nuclear pair and must 
 | `zoom/flow.csv`, `zoom/summary.json` | S4 support and four-control scores on the overlapping crop for green-channel and green-excess tracks, their joint support and each issue time |
 | `registration.json`, `intermediate/` | Independent affine fits and their held-out errors; public origin, control and paired-target tables regenerated during evaluation |
 
-**Figure 5.** Sensitivity of 60-minute endpoint error to the motion measurement in the Tlili MDCK movie. (A) Root mean squared error for nine forecasts on the same 868 phase–nuclear origins, evaluated separately against phase-contour and nuclear-marker displacements. (B) Error for three forecasts in five consecutive blocks from the same recording. Solid lines show phase contours and dashed lines show nuclear markers. Error is measured in exported movie pixels.
+**Figure 5.** Sensitivity of 60-minute endpoint error to the motion measurement in the Tlili MDCK movie. (A) Root mean squared error for nine forecasts on the same 868 phase–nuclear origins, evaluated separately against phase-landmark and nuclear-marker displacements. (B) Error for three forecasts in five consecutive blocks from the same recording. Solid lines show phase landmarks and dashed lines show nuclear markers. Error is measured in exported movie pixels.
