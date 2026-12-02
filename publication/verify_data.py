@@ -9,7 +9,7 @@ from zipfile import ZipFile
 import numpy as np
 import pandas as pd
 
-from support_data.generator_comparison import calculate as score_generators
+from support_data.generator_comparison import TABLE_KEYS, calculate as score_generators
 
 
 def compare(calculated, reported):
@@ -48,9 +48,16 @@ def read_tables(archive):
         for row in index.itertuples():
             frame = pd.read_csv(bundle.open(row.file),
                                 dtype={"film": str, "recording": str})
+            key = Path(row.file).stem
+            if key in frames:
+                raise ValueError(f"Duplicate analytical table name: {key}")
+            if row.file.startswith(("controls/", "generators/")):
+                missing = set(frame.columns) - set(units.index)
+                if missing:
+                    raise ValueError(f"Missing column definitions for {row.file}: {sorted(missing)}")
             if len(frame) != row.rows:
                 raise ValueError(f"Incorrect row count for {row.file}")
-            frames[Path(row.file).stem] = frame
+            frames[key] = frame
         return frames
 
 
@@ -65,6 +72,30 @@ def check_cell_forecasts(tables):
     compare(np.sqrt(field_mse.groupby("repeat").mean()), dcis.loc[sorted(dcis.index), columns])
 
 
+def check_supplementary_controls(tables):
+    edge = tables["edge_endpoint"].pivot(index="recording", columns="method", values="endpoint_rmse_px")
+    films = edge.loc[["03", "10", "11"]]
+    compare(films.mean(), edge.loc["equal_movie_mean"])
+    compare(films.proposal, tables["edge_movies"].set_index("recording").loc[films.index, "proposal"])
+    if not films[["hour", "half_hour", "last", "zero"]].gt(films.proposal, axis=0).all().all():
+        raise ValueError("The four kinematic control comparisons on MDCK Edge changed.")
+    tlili = tables["tlili_endpoint"].rename(columns={"method": "model", "endpoint_rmse_px": "rmse"})
+    same_panel(tlili, tables["Fig5A"], ["observer", "model"], ["origins", "rmse"])
+    gaussian = tables["gaussian_spread"].set_index("candidate_sd", verify_integrity=True).sort_index()
+    compare(gaussian.index, [1.0, 1.25])
+    compare(gaussian.ensemble_size, 64)
+    compare(gaussian.population_energy, np.sqrt(np.pi / 2 * (1 + gaussian.index ** 2))
+            - np.sqrt(np.pi) / 2 * gaussian.index)
+    compare(gaussian.nearest_mse.round(4), [0.1313, 0.1154])
+    trend = tables["functional_trend"].set_index(
+        ["time_correlation", "shared_covariance_weight"], verify_integrity=True).sort_index()
+    expected_index = pd.MultiIndex.from_product([[0., .8], [0., .5, .9]], names=trend.index.names)
+    pd.testing.assert_index_equal(trend.index, expected_index)
+    compare(trend.reference_draws, 9999)
+    compare(trend.observed_decrease_frequency * 100, tables["Fig2B"].iloc[0].observed_pct)
+    compare([trend.conditional_p.min(), trend.conditional_p.max()], [0.3419, 0.6344])
+
+
 def interval(values, seed):
     values = np.asarray(values)
     indices = np.random.default_rng(seed).integers(len(values), size=(20000, len(values)))
@@ -75,13 +106,8 @@ def check_generators(tables):
     # Compare every released row with the public example-level inputs. Duplicates,
     # missing strata and reordered labels fail independently of the numerical tolerances.
     expected = score_generators()
-    labels = {
-        "generator_banks": ["generator", "recording", "training_seed", "draw_offset"],
-        "generator_recordings": ["generator", "recording"],
-        "generator_macro": ["generator"],
-    }
     for name, reference in expected.items():
-        keys = labels[name]
+        keys = TABLE_KEYS[name]
         observed = tables[name].set_index(keys, verify_integrity=True).sort_index()
         reference = reference.set_index(keys, verify_integrity=True).sort_index()
         pd.testing.assert_index_equal(observed.index, reference.index)
@@ -179,6 +205,10 @@ def check_external_forecasts(tables):
         compare(gain, records[f"{centre}_direction_gain_pct"])
         effects.append(gain.rename(centre))
     heinrich = records.study == "Heinrich"
+    local = records.loc[heinrich]
+    retention = 100 * (local.scalar - local.null_oracle_rmse) / (local.scalar - local.dir_oracle_rmse)
+    compare(retention, local.oracle_gain_retained_pct)
+    compare(np.round([retention.min(), retention.max()], 2), [92.59, 102.70])
     tissue_effects = pd.concat([records[["condition", "analysis_group"]], *effects], axis=1)
     by_block = tissue_effects[heinrich].groupby(["condition", "analysis_group"]).mean()
     for size, expected in {"small": (1, 6, 5), "large": (0, 6, 6)}.items():
@@ -198,6 +228,10 @@ def check_traction(tables):
     registered["dataset"] = registered.dataset.str.capitalize()
     mean = registered.groupby(["dataset", "model"]).matched.mean()
     compare(mean, tables["Fig4A"].set_index(["dataset", "model"]).loc[mean.index, "mean"])
+    aligned_gain = registered.matched - registered[["rot90", "rot180", "rot270"]].mean(axis=1)
+    by_recording_group = aligned_gain.groupby([registered.dataset, registered.model]).mean()
+    compare(by_recording_group.loc[[("Source", "three_bin"), ("Bera", "three_bin"),
+                                    ("Bera", "direct_ridge")]].round(5), [0.02318, -0.00681, 0.01619])
     mechanical = tables["mechanical_recordings"].copy()
     mechanical["increase"] = 100 * (mechanical.full_rmse / mechanical.base_rmse - 1)
     increase = mechanical.groupby("world").increase.mean()
@@ -380,5 +414,7 @@ if __name__ == "__main__":
     check_table(tables)
     check_tlili(tables)
     check_generators(tables)
+    check_supplementary_controls(tables)
     print(f"Verified checksums and {len(tables)} indexed tables. Recalculated Figs 1–5, Table 1, "
-          "archived direction controls, Heinrich block-level signs, paired Tlili sensitivities and the two-generator comparison.")
+          "archived direction controls, Heinrich block-level signs, paired Tlili sensitivities, "
+          "the two-generator comparison and the supplementary motion and statistical controls.")

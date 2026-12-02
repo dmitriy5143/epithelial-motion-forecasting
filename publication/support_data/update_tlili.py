@@ -1,4 +1,4 @@
-"""Rebuild the Tlili and paired-generator tables in S1 Data from the public inputs."""
+"""Rebuild the paired cell forecasts, ensemble scores and controls in S1 Data."""
 import argparse
 import csv
 import hashlib
@@ -13,6 +13,7 @@ import numpy as np
 import pandas as pd
 
 from generator_comparison import add_to_archive
+from review_controls import add_to_archive as add_review_controls
 
 REPO = Path(__file__).resolve().parents[2]
 KEY = ["frame", "track_id"]
@@ -233,6 +234,7 @@ input_scale = native (screen pixels), width (3.831 µm/px), registered (3.817 µ
 """
     contents["tlili/Guide.txt"] = guide.encode()
     add_to_archive(contents, index, encode, records)
+    add_review_controls(contents, records(contents["files.csv"]), encode, records)
     contents["SHA256SUMS.txt"] = "".join(hashlib.sha256(data).hexdigest() + "  " + name + "\n"
                                               for name, data in sorted(contents.items())).encode()
     check = pd.DataFrame(records(read(PRIMARY + "by_start_time.csv")))
