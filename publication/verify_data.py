@@ -9,6 +9,8 @@ from zipfile import ZipFile
 import numpy as np
 import pandas as pd
 
+from support_data.generator_comparison import calculate as score_generators
+
 
 def compare(calculated, reported):
     np.testing.assert_allclose(calculated, reported, rtol=1e-9, atol=3e-8)
@@ -67,6 +69,33 @@ def interval(values, seed):
     values = np.asarray(values)
     indices = np.random.default_rng(seed).integers(len(values), size=(20000, len(values)))
     return np.quantile(values[indices].mean(axis=1), [.025, .975])
+
+
+def check_generators(tables):
+    # Compare every released row with the public example-level inputs. Duplicates,
+    # missing strata and reordered labels fail independently of the numerical tolerances.
+    expected = score_generators()
+    labels = {
+        "generator_banks": ["generator", "recording", "training_seed", "draw_offset"],
+        "generator_recordings": ["generator", "recording"],
+        "generator_macro": ["generator"],
+    }
+    for name, reference in expected.items():
+        keys = labels[name]
+        observed = tables[name].set_index(keys, verify_integrity=True).sort_index()
+        reference = reference.set_index(keys, verify_integrity=True).sort_index()
+        pd.testing.assert_index_equal(observed.index, reference.index)
+        pd.testing.assert_index_equal(observed.columns, reference.columns)
+        np.testing.assert_allclose(observed, reference, rtol=1e-12, atol=1e-12)
+
+    diffusion = tables["generator_recordings"].query("generator == 'diffusion'").set_index("recording")
+    original = tables["edge_movies"].set_index("recording").loc[diffusion.index]
+    for statistic, column in [("proposal_rmse_px", "proposal"),
+                               ("selected_rmse_px", "validation_selected_selector"),
+                               ("nearest_rmse_px", "oracle64"),
+                               ("ensemble_mean_rmse_px", "mean64"),
+                               ("fair_energy_px", "directed_energy")]:
+        compare(diffusion[statistic], original[column])
 
 
 def check_spatial_models(tables):
@@ -350,5 +379,6 @@ if __name__ == "__main__":
     check_traction(tables)
     check_table(tables)
     check_tlili(tables)
+    check_generators(tables)
     print(f"Verified checksums and {len(tables)} indexed tables. Recalculated Figs 1–5, Table 1, "
-          "archived direction controls, Heinrich block-level signs and paired Tlili sensitivities.")
+          "archived direction controls, Heinrich block-level signs, paired Tlili sensitivities and the two-generator comparison.")

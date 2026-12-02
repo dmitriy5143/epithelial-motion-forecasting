@@ -1,4 +1,4 @@
-"""Rebuild the Tlili tables in S1 Data from the public paired-observer release."""
+"""Rebuild the Tlili and paired-generator tables in S1 Data from the public inputs."""
 import argparse
 import csv
 import hashlib
@@ -11,6 +11,8 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 import numpy as np
 import pandas as pd
+
+from generator_comparison import add_to_archive
 
 REPO = Path(__file__).resolve().parents[2]
 KEY = ["frame", "track_id"]
@@ -230,6 +232,7 @@ distribution = directed generator or random_angles (same radii about proposal, r
 input_scale = native (screen pixels), width (3.831 µm/px), registered (3.817 µm/px); the training archive scale is 0.73 µm/px. S4 zoom_variant = green intensity or excess green after subtracting the mean of red and blue. support = all available per variant or common intersection. In zoom_flow: all_phase_S2_start counts full-field phase:nuclear pairs at issue; in_zoom additionally requires the zoom field; fullpair_continuous_in_zoom requires complete full-field trajectories there; three_at_start counts successful three-way start matches; fullpair_complete_among_matched and zoom_complete_among_matched count complete full and zoom paths separately; all_complete requires both. At five issue frames the same registered crop of the original movie provided a third image readout. The zoom is not an independent experiment.
 """
     contents["tlili/Guide.txt"] = guide.encode()
+    add_to_archive(contents, index, encode, records)
     contents["SHA256SUMS.txt"] = "".join(hashlib.sha256(data).hexdigest() + "  " + name + "\n"
                                               for name, data in sorted(contents.items())).encode()
     check = pd.DataFrame(records(read(PRIMARY + "by_start_time.csv")))
