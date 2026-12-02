@@ -2,6 +2,7 @@
 
 import argparse
 import hashlib
+import re
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -25,6 +26,21 @@ def read_tables(archive):
         for member, expected in digests.items():
             if hashlib.sha256(bundle.read(member)).hexdigest() != expected:
                 raise ValueError(f"Checksum mismatch for {member}")
+        units = pd.read_csv(bundle.open("columns.csv")).set_index("column", verify_integrity=True).unit
+        expected_units = {
+            "movie pixels": ["rmse", "mae", "rms", "nuclear_energy", "phase_energy",
+                             "nuclear_nearest_rmse", "phase_nearest_rmse"],
+            "movie pixels squared": ["mse", "mean_mse", "paired_mse", "wrong_mse",
+                                    "nuclear_min_sq", "phase_min_sq"],
+        }
+        for unit, names in expected_units.items():
+            if not units.loc[names].eq(unit).all():
+                raise ValueError(f"Incorrect Tlili endpoint units for {unit}")
+        guide = bundle.read("tlili/Guide.txt").decode()
+        for scale, value in [("width", 3.831), ("registered", 3.817)]:
+            measurement = re.search(rf"{scale} \(([0-9.]+) µm/px\)", guide)
+            if measurement is None or float(measurement[1]) != value:
+                raise ValueError(f"Incorrect Tlili {scale} scale calibration")
         index = pd.read_csv(bundle.open("files.csv"))
         frames = {}
         for row in index.itertuples():
@@ -163,6 +179,155 @@ def check_traction(tables):
     compare(means.loc[displayed.index], displayed["mean"])
 
 
+TLILI_CONTROLS = ['hour', 'half_hour', 'zero', 'last']
+TLILI_MODELS = TLILI_CONTROLS + ['ridge', 'point_mlp', 'selected', 'mean64', 'proposal']
+TLILI_KEYS = ['scope', 'observer', 'model']
+TLILI_VALUES = ['origins', 'evaluations', 'mse', 'rmse', 'mae']
+
+
+def same_panel(calculated, reported, keys, values, *, atol=3e-8):
+    calculated = calculated.set_index(keys, verify_integrity=True).sort_index()
+    reported = reported.set_index(keys, verify_integrity=True).sort_index()
+    if not calculated.index.equals(reported.index):
+        raise ValueError(f'Unexpected panel entries for {keys}')
+    np.testing.assert_allclose(calculated[values], reported[values], rtol=1e-9, atol=atol)
+
+
+def pool_tlili(losses, keys):
+    """Pool per-group losses before taking the square root, retaining repeated forecast draws."""
+    totals = losses.assign(mse_sum=losses.mse * losses.evaluations,
+                           mae_sum=losses.mae * losses.evaluations)
+    sums = totals.groupby(keys)[['origins', 'evaluations', 'mse_sum', 'mae_sum']].sum()
+    sums['mse'] = sums.mse_sum / sums.evaluations
+    sums['rmse'] = np.sqrt(sums.mse)
+    sums['mae'] = sums.mae_sum / sums.evaluations
+    return sums.reset_index()
+
+
+def check_tlili(tables):
+    flow = tables['tlili_flow']
+    grid = pd.MultiIndex.from_product([['all_controls', 'coverage_sample'], range(6,151,6)])
+    observed = flow.set_index(['cohort','frame'], verify_integrity=True).sort_index()
+    if not observed.index.equals(grid):
+        raise ValueError('Missing or duplicated Tlili issue times.')
+    if not ((flow.both <= flow.phase_survives) & (flow.both <= flow.nuclear_survives)
+            & (flow.phase_survives <= flow.matched) & (flow.nuclear_survives <= flow.matched)
+            & (flow.matched <= flow.issued)).all():
+        raise ValueError('Impossible paired-channel attrition.')
+    totals = flow[flow.frame <= 144].groupby('cohort')[['issued','matched','both']].sum()
+    compare(totals.loc[['all_controls','coverage_sample']], [[85762,67993,48592],[1536,1229,868]])
+    frames = tables['tlili_by_frame'].rename(columns={'sample':'frame'}).copy()
+    frames.set_index(['frame', *TLILI_KEYS], verify_integrity=True)
+    expected = {(scope, observer, method, frame) for scope, methods in
+                [('all_controls',TLILI_CONTROLS),('coverage_sample',TLILI_MODELS)]
+                for observer in ('phase','nuclear') for method in methods for frame in range(6,145,6)}
+    if set(frames[[*TLILI_KEYS,'frame']].itertuples(index=False,name=None)) != expected:
+        raise ValueError('The primary per-time model panel is incomplete.')
+    sizes = observed.both.reindex(pd.MultiIndex.from_frame(frames[['scope','frame']]))
+    compare(frames.origins, sizes)
+    compare(frames.evaluations, frames.origins * np.where(frames.scope=='coverage_sample',9,1))
+    compare(frames.rmse**2, frames.mse)
+    if (frames.mae < 0).any() or (frames.mae > frames.rmse + 1e-10).any():
+        raise ValueError('Inconsistent per-time endpoint distances.')
+
+    points = tables['tlili_point']
+    primary = points[(points['sample']=='primary') & (points.variant=='primary')]
+    all_scores = pool_tlili(frames, TLILI_KEYS)
+    all_scores['rank'] = all_scores.groupby(['scope','observer']).rmse.rank(method='min')
+    values = TLILI_VALUES + ['rank']
+    same_panel(all_scores, primary, TLILI_KEYS, values)
+    full_panel = all_scores[all_scores.scope=='coverage_sample']
+    panel_a = tables['Fig5A']
+    panel_b = tables['Fig5B']
+    if not ((panel_a['sample']=='primary') & (panel_a.variant=='primary')).all() or not (panel_b.variant=='primary').all():
+        raise ValueError('Figure 5 uses the primary paired observations.')
+    same_panel(full_panel, panel_a, TLILI_KEYS, values)
+    last = full_panel[full_panel.model=='last'].set_index('observer')
+    compare(last.loc[['phase','nuclear'],'rank'], [5,3])
+    compare(all_scores[all_scores.model=='hour']['rank'],1)
+    frames['sample'] = 'block_' + (((frames.frame//6-1)//5)+1).astype(str)
+    block_keys = ['sample', *TLILI_KEYS]
+    blocks = pool_tlili(frames, block_keys)
+    blocks['rank'] = blocks.groupby(['sample','scope','observer']).rmse.rank(method='min')
+    same_panel(blocks, points[(points.variant=='primary') & points['sample'].str.startswith('block_')], block_keys, values)
+    plotted = blocks[(blocks.scope=='coverage_sample') & blocks.model.isin(['hour','half_hour','point_mlp'])]
+    same_panel(plotted, panel_b, block_keys, values)
+    compare(blocks[blocks.model=='hour']['rank'],1)
+    compare(frames.groupby('sample').frame.nunique(),[5,5,5,5,4])
+    equal_time = frames.groupby(TLILI_KEYS).agg(mean_mse=('mse','mean'),times=('frame','nunique')).reset_index()
+    equal_time['rmse'] = np.sqrt(equal_time.mean_mse)
+    same_panel(equal_time,tables['tlili_equal_time'],TLILI_KEYS,['mean_mse','rmse','times'])
+    seeds = tables['tlili_by_seed']
+    if set(seeds.variant) != {7,42,123}:
+        raise ValueError('Unexpected training seeds.')
+    for _, subset in seeds.groupby('variant'):
+        same_panel(subset.assign(evaluations=subset.evaluations*3),full_panel,TLILI_KEYS,['origins','evaluations'])
+    pooled_seeds = pool_tlili(seeds, TLILI_KEYS)
+    same_panel(pooled_seeds, full_panel, TLILI_KEYS, ['evaluations','mse','rmse','mae'])
+
+    agreement = tables['tlili_agreement'].query("tracker=='primary' and subset=='primary'").iloc[0]
+    compare(agreement.origins,totals.loc['all_controls','both'])
+    compare(np.round([agreement.rms,agreement['median'],agreement.p90],3),[1.070,.816,1.626])
+    nearby = tables['tlili_nearby_control'].set_index('frame', verify_integrity=True).sort_index()
+    compare(nearby.index, range(6,145,6))
+    decoy_rmse = np.sqrt(np.average(nearby[['paired_mse','wrong_mse']], weights=nearby.n,axis=0))
+    compare(np.round(decoy_rmse,3),[1.063,2.311])
+    scale = tables['tlili_scale']
+    if set(scale.input_scale) != {'native','width','registered'}:
+        raise ValueError('Incomplete input-scale comparison.')
+    same_panel(scale[scale.input_scale=='registered'],full_panel,TLILI_KEYS,values)
+    controls = full_panel[full_panel.model.isin(TLILI_CONTROLS)]
+    for _, group in scale.groupby('input_scale'):
+        # All observers report endpoint distances in the same movie pixels.
+        same_panel(group[group.model.isin(TLILI_CONTROLS)],controls,TLILI_KEYS,TLILI_VALUES)
+    camera = tables['tlili_camera']
+    if set(camera.variant) != {0,90,180,270}:
+        raise ValueError('Incomplete orientation comparison.')
+    # The zero-degree forecast was issued afresh. Model components differed from the
+    # original width-scale forecasts by up to 1.4e-6 pixels after coordinate conversion.
+    camera_zero = camera[(camera.variant==0) & (camera['sample']=='all')]
+    nominal = scale[scale.input_scale=='width']
+    same_panel(camera_zero, nominal, TLILI_KEYS, ['origins','evaluations'])
+    same_panel(camera_zero, nominal, TLILI_KEYS, ['mse','rmse','mae'], atol=1e-6)
+    for _, group in camera[camera['sample']=='all'].groupby('variant'):
+        same_panel(group[group.model.isin(TLILI_CONTROLS)],controls,TLILI_KEYS,TLILI_VALUES)
+    bank = tables['tlili_bank'].set_index('distribution',verify_integrity=True)
+    angles = tables['tlili_angles'].set_index('degrees',verify_integrity=True).sort_index()
+    compare(angles.index,range(0,360,30))
+    for observer in ['phase','nuclear']:
+        compare(bank[observer+'_nearest_rmse']**2,bank[observer+'_min_sq'])
+        compare(bank.loc['directed',observer+'_energy'],angles.loc[0,observer])
+        if (bank.loc['random_angles',observer+'_nearest_rmse'] >= bank.loc['directed',observer+'_nearest_rmse']
+                or bank.loc['random_angles',observer+'_energy'] <= bank.loc['directed',observer+'_energy']):
+            raise ValueError('The reported nearest-member and energy-score ordering changed.')
+    front_flow = tables['tlili_front_flow'].set_index('depth_band',verify_integrity=True)
+    compare(front_flow[['issued','matched','both']].sum(),totals.loc['all_controls'])
+    front = tables['tlili_front']
+    for label, bands in [('0-25',['[0.0, 25.0)']),('25-50',['[25.0, 50.0)']),('0-50',['[0.0, 25.0)','[25.0, 50.0)'])]:
+        rows = front[front['sample']==label]
+        expected_size = front_flow.loc[bands,'both'].sum()
+        compare(rows.origins, expected_size)
+        compare(rows.evaluations,9 * expected_size)
+    proximal = front_flow.loc[['[0.0, 25.0)','[25.0, 50.0)']].sum()
+    compare([proximal.issued,proximal.both],[3562,946])
+    same_panel(pool_tlili(front[front['sample']!='0-50'],TLILI_KEYS),front[front['sample']=='0-50'],TLILI_KEYS,TLILI_VALUES)
+    zoom = tables['tlili_zoom']
+    zoom_flow = tables['tlili_zoom_flow']
+    expected_zoom = pd.MultiIndex.from_product([['excess','green'],[66,72,78,84,90]])
+    if not zoom_flow.set_index(['variant','frame'],verify_integrity=True).sort_index().index.equals(expected_zoom):
+        raise ValueError('Unexpected zoom support.')
+    counts = zoom_flow.groupby('variant')[['in_zoom','all_complete']].sum()
+    compare(counts.loc[['green','excess']],[[1512,569],[1512,568]])
+    for variant,rows in zoom.groupby('zoom_variant'):
+        compare(rows.loc[rows.support=='all','origins'], counts.loc[variant,'all_complete'])
+    common = zoom[zoom.support=='common']
+    compare(common.origins,430)
+    compare(zoom.groupby(['zoom_variant','support','observer']).rmse.rank(method='min'), zoom['rank'])
+    compare(common[common.model=='hour']['rank'],1)
+    a = common[common.observer!='zoom']
+    same_panel(a[a.zoom_variant=='green'],a[a.zoom_variant=='excess'],['observer','model'],['origins','rmse','rank'])
+
+
 def check_table(tables):
     points = tables["point_recordings"]
     for row in tables["Table1"].to_dict("records"):
@@ -184,5 +349,6 @@ if __name__ == "__main__":
     check_external_forecasts(tables)
     check_traction(tables)
     check_table(tables)
-    print(f"Verified checksums and {len(tables)} indexed tables. Recalculated Figs 1–4, Table 1, "
-          "the four archived direction controls and the Heinrich block-level signs.")
+    check_tlili(tables)
+    print(f"Verified checksums and {len(tables)} indexed tables. Recalculated Figs 1–5, Table 1, "
+          "archived direction controls, Heinrich block-level signs and paired Tlili sensitivities.")

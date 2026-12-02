@@ -4,7 +4,7 @@ Research code and data for comparing forecasts of epithelial motion in time-laps
 
 The study separates an individual cell's displacement over a fixed horizon from the local velocity measured between two images of an epithelial tissue. For a generator issuing multiple candidates, the distance to whichever candidate is closest **after observation** measures coverage. We evaluate point forecasts separately and compare complete ensembles with the fair energy score.
 
-Start with the [four manuscript figures, supporting methods and numerical data](publication/README.md). To regenerate the figures and verify Table 1 from this checkout, follow the [Python 3.12 instructions](publication/README.md#reproduce-the-comparisons). This part runs offline after installation.
+Start with the [Russian manuscript, five figures and supporting data](publication/README.md). The [reproduction guide](REPRODUCE.md) lists the inputs, expected checks and commands for each result.
 
 ## Analyses
 
@@ -12,6 +12,9 @@ Start with the [four manuscript figures, supporting methods and numerical data](
 | --- | --- |
 | [Study](study/README.md) | How well can an available predictor select or correct future displacements? Do motion history, spatial structure and independently measured traction improve the prediction or interpretation of local velocity? |
 | [Sensitivity analyses](sensitivity/README.md) | How do observation error, recording composition and the uncertainty in mechanical reconstruction affect the conclusions? |
+| [Paired measurement of a single MDCK movie](tlili/README.md) | Does the best of nine forecasts change when the same hour of movement is measured by a phase contour or a nuclear marker? |
+| [Image-based remeasurement](observation/README.md) | Can the two sets of tracked positions be rebuilt from the authors’ original movies? |
+| [Saved cell-displacement candidates](ensembles/README.md) | Can complete-ensemble and closest-candidate scores be reconstructed from all 64 issued vectors per window? |
 | [External MDCK tests](transfer/README.md) | Which findings reproduce on previously unscored tissues with frozen predictors, a fixed bank of 64 candidates, and different conditions and sampling intervals? |
 
 The [six analysis figures](study/results/README.md) give additional comparisons by recording date and motion measurement. The [field archives](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.1.0) supply the derived velocities for the external replay.

@@ -2,9 +2,11 @@
 
 The study compares two forecasts made from time-lapse microscopy. One predicts where an individual cell will move over the next hour. The other predicts the local velocity of an epithelial sheet over its next imaging interval. The evidence below links each comparison to the observations on which it was evaluated.
 
-**Supplementary methods in Russian** · [Read the PDF](S1_Text.pdf) · [Download the editable Word file](S1_Text.docx). Section 7 gives the hypothesis, control, experimental units and limits for each main finding.
+**Russian manuscript** · [Download the Word file](Manuscript_RU.docx). The figure captions are in the manuscript. The five figures are available below as separate TIFFs.
 
-**Numerical data** · [Download S1 Data](S1_Data.zip). Its 35 analytical tables include figure and table values, results by recording, and frozen coefficients. The archive also contains a file index and variable definitions. [External velocity fields and checksums](../transfer/README.md) · [Download the versioned field archives](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.1.0).
+**Supplementary methods in Russian** · [Read the PDF](S1_Text.pdf) · [Download the editable Word file](S1_Text.docx). Section 7 links each hypothesis to its controls and experimental units. Section 8 describes the paired measurements in the Tlili recording.
+
+**Numerical data** · [Download S1 Data](S1_Data.zip). Its 52 analytical tables include figure and table values, results by recording, and frozen coefficients. The archive also contains a file index and variable definitions. [External velocity fields and checksums](../transfer/README.md) · [Download the versioned field archives](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.1.0).
 
 In the data tables, `Source` and `Islands` denote the 22 islands from Saraswathibhatla et al. `GigaDB` and `Zaritsky` refer to the same ten wound-healing recordings. `SSBD265` identifies the three Matsuda recording dates from deposit 265. In the field archive filenames, `known` denotes the Heinrich tissues. [Source datasets and identifiers](../study/DATA_SOURCES.md)
 
@@ -53,6 +55,12 @@ A. Partial Spearman correlations between prior traction magnitude and subsequent
 
 [Download Figure 4 as TIFF](figures/Fig4.tif)
 
+### Figure 5. One-hour displacement forecasts scored against two measurements in one MDCK movie
+
+![Point errors and temporal blocks in the phase and nuclear channels.](figures/previews/fig5.png)
+
+A. Nine forecasts were scored on the same 868 origins. Each channel provided its own starting and ending positions. The previous hour’s displacement had the lowest RMSE in both channels (3.330 and 3.344 exported movie pixels). Extrapolating the last 10-minute displacement moved from fifth to third place. B. Three point forecasts across five successive blocks in this recording. The blocks share the same biological preparation. [Figure 5 as TIFF](figures/Fig5.tif) · [Paired measurements and checks](../tlili/README.md)
+
 ## Reproduce the comparisons
 
 From the repository root, create a Python 3.12 environment. On macOS or Linux, run:
@@ -75,4 +83,4 @@ python publication/make_figures.py journal-figures
 
 `make_figures.py` writes four 450 dpi TIFFs, PNG previews, English captions and a source checksum index to a new directory. It uses Arial when installed and the bundled DejaVu Sans otherwise. Numeric results are independent of the font. To use the journal font explicitly, add `--font Arial`. Exact image reproduction also depends on the font files and graphics-library versions. [Published TIFFs](figures/)
 
-Historical single-cell comparisons start from saved predictions and scores. Exact replay of the original generator training and random draws also requires the corresponding training state. [Main analysis](../study/README.md) · [Sensitivity analyses](../sensitivity/README.md) · [External velocity replay](../transfer/README.md)
+The [complete reviewer instructions](../REPRODUCE.md) cover Figure 5, rebuilding the Tlili supplement tables and scoring the historical candidate vectors. Predictions from previously trained neural networks are provided at issue time. The evaluation can be repeated from those predictions. [Main analysis](../study/README.md) · [Sensitivity analyses](../sensitivity/README.md) · [External velocity replay](../transfer/README.md)
