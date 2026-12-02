@@ -1,0 +1,56 @@
+{
+  "src": "mitomycin_data/raw_results_1_1.mat",
+  "source_axis_um": 10.4,
+  "source_axis_derivation": "author read_code.m dbox=16 dx=0.65; xline=dbox*dx*[1:s(1)]",
+  "grid_index_to_movie_mat": [
+    [
+      2.7240120451425556,
+      0.00013154667915360693,
+      -32.86094766131774
+    ],
+    [
+      -0.00626434290204524,
+      -2.725084481431606,
+      837.9193304412133
+    ]
+  ],
+  "scale_um_per_pixel_xy": [
+    3.8178878534782164,
+    3.816395439755028
+  ],
+  "heldout_residual_median_px": 0.36795245451584224,
+  "heldout_residual_p95_px": 0.7996148427322255,
+  "n_qualified_train": 153,
+  "n_qualified_temporal_holdout": 183,
+  "first_frames": 17,
+  "last_frame_available": 156,
+  "last_frame_tested": 130,
+  "disjoint_time_sensitivity": [
+    [
+      3.81743921474123,
+      3.8177427325139437
+    ],
+    [
+      3.818415097284643,
+      3.8148998003743757
+    ],
+    [
+      3.8157371691004855,
+      3.8173576367295152
+    ],
+    [
+      3.814664929725745,
+      3.816659291894031
+    ]
+  ],
+  "late_times": [
+    40,
+    70,
+    100,
+    130
+  ],
+  "late_tiles": 49,
+  "late_median_px": 0.3220584774089784,
+  "late_p95_px": 0.7982547049835232,
+  "scope": "Density texture tiles with NCC at least 0.5. Geometric data processing only. This tests processed-image scale against the author grid, not a fiducial calibration or error on nuclear IDs."
+}

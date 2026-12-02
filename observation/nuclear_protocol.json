@@ -1,0 +1,14 @@
+{
+  "status": "fixed before computing detections, links or forecast errors",
+  "input": "Tlili supplementary movie S2, movie2.avi",
+  "md5": "59d0a4e4796819d530b2149c220bf0a7",
+  "channel": "decoded green channel only",
+  "frame_start": 0, "frame_end": 156, "minutes_per_frame": 10,
+  "shape_yx": [824,261],
+  "detector": {"method":"spatial DoG local maxima; subpixel fluorescence centroids","sigma_inner":0.75,"sigma_outer":2.5,"min_response":10,"min_local_green":24,"min_center_distance":2.5,"border_px":4,"centroid_patch_radius":2,"centroid_background_percentile":20,"maximum_centroid_refinement":1},
+  "primary": {"method":"pyramidal LK forward/backward flow from each detected center plus mutually nearest source-prediction to target-center association","window_px":15,"max_pyramid_level":2,"max_iter":30,"eps":0.01,"max_roundtrip_error_px":0.9,"max_observed_step_px":7,"max_prediction_residual_px":2,"max_gap":0},
+  "geometry": {"method":"mutually nearest source-target centers","max_observed_step_px":3,"max_gap":0},
+  "selection": "Every visible admissible detection on every frame. All losses create track breaks; no imputation, hindsight, exclusion based on trajectory length or pruning short tracks in the delivered CSV.",
+  "audit": "Report length distribution, source-to-target link fraction and continuity conditioned on origins available to the forecast analysis. Example overlays at fixed frames 0,78,156.",
+  "identity": "No human per-frame lineage IDs; not an identity accuracy measurement."
+}

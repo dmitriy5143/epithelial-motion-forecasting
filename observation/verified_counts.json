@@ -1,0 +1,11 @@
+{
+  "source_sha256": {
+    "movie1.avi": "9f5564eb9e6b1965acbe34ce2f98c571a8b7102f7cf3d689fea6d505a544222a",
+    "movie2.avi": "60f831cbc5605f9599809e6ee4fc54b709dc9ba071afae43f166892aaaa63ce3"
+  },
+  "rows_agree_exactly": {
+    "phase_tracks.csv.gz": 870318,
+    "phase_texture.csv.gz": 138865,
+    "nuclear_tracks.csv.gz": 920091
+  }
+}

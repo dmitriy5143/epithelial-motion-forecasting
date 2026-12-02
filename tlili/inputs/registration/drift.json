@@ -1,0 +1,11 @@
+{
+  "initial_marks": 20,
+  "count_with_5": 80,
+  "first": 0,
+  "last": 79,
+  "maxabs_dxy_with_5": [
+    0.0,
+    0.0
+  ],
+  "interpretation": "Marked textures in bare substrate in the movie; independent coverslip fiducials absent."
+}

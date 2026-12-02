@@ -1,0 +1,26 @@
+{
+  "s4_to_s2_affine": [
+    [
+      -0.3403405659685691,
+      -0.00011916989569373913,
+      261.2358653702357
+    ],
+    [
+      1.149374296592157e-05,
+      0.34076827013016736,
+      5.314137220442024
+    ]
+  ],
+  "source_frame_to_s2_even": "62 + f/2",
+  "frames_with_accepted_tiles": 36,
+  "tiles_train": 815,
+  "tiles_test": 826,
+  "heldout_median_px": 0.07533418850308493,
+  "heldout_p95_px": 0.18959373153700662,
+  "heldout_max_px": 0.46089847037134896,
+  "range_across_frames_median_xy_residual_px": [
+    0.07505652738586832,
+    0.04198819389257835
+  ],
+  "qualification": "Image correspondence relative to published videos, possible optics offsets between physical phase and fluorophore landmarks not assessed."
+}
