@@ -109,10 +109,11 @@ def compare_forecasts(out, output_features, groups, fit_jobs, names):
     primary = float(np.mean([100 * (np.sqrt(row['full_sse'] / row['base_sse']) - 1) for row in rows]))
     expected_primary = float(np.mean([100 * (np.sqrt(float(row['full_sse']) / float(row['base_sse'])) - 1)
                                      for row in expected.values()]))
-    return {'islands': len(rows), 'scalar_fits': 4 * len(rows), 'max_absolute_rmse_difference': max(discrepancies),
+    max_rmse_difference = float(max(discrepancies))
+    return {'islands': len(rows), 'scalar_fits': 4 * len(rows), 'max_absolute_rmse_difference': max_rmse_difference,
             'absolute_rmse_tolerance': refit.ATOL_RMSE, 'mean_paired_rmse_increase_pct': primary,
             'reference_mean_paired_rmse_increase_pct': expected_primary,
-            'pass': max(discrepancies) <= refit.ATOL_RMSE}
+            'pass': max_rmse_difference <= refit.ATOL_RMSE}
 
 
 def digest(path):

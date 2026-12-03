@@ -1,0 +1,231 @@
+{
+  "frames": 570,
+  "field_comparisons": 2850,
+  "max_abs_pa": 5.625411958476434e-08,
+  "max_relative_l2": 7.181772253820202e-12,
+  "unequal_after_f32": 1943,
+  "passed_field_gates": 2850,
+  "recordings": 22,
+  "max_abs_pa_gate": 1e-06,
+  "relative_l2_gate": 1e-08,
+  "by_field": {
+    "tx": {
+      "frames": 570,
+      "field_comparisons": 570,
+      "max_abs_pa": 1.000444171950221e-11,
+      "max_relative_l2": 5.4160690164748645e-15,
+      "unequal_after_f32": 70,
+      "passed_field_gates": 570
+    },
+    "ty": {
+      "frames": 570,
+      "field_comparisons": 570,
+      "max_abs_pa": 1.000444171950221e-11,
+      "max_relative_l2": 5.304953844326943e-15,
+      "unequal_after_f32": 42,
+      "passed_field_gates": 570
+    },
+    "Sxx": {
+      "frames": 570,
+      "field_comparisons": 570,
+      "max_abs_pa": 5.625411958476434e-08,
+      "max_relative_l2": 4.407727200265491e-12,
+      "unequal_after_f32": 473,
+      "passed_field_gates": 570
+    },
+    "Syy": {
+      "frames": 570,
+      "field_comparisons": 570,
+      "max_abs_pa": 2.3251189418260765e-08,
+      "max_relative_l2": 4.032874051401212e-12,
+      "unequal_after_f32": 277,
+      "passed_field_gates": 570
+    },
+    "Sxy": {
+      "frames": 570,
+      "field_comparisons": 570,
+      "max_abs_pa": 2.3836058460346976e-08,
+      "max_relative_l2": 7.181772253820202e-12,
+      "unequal_after_f32": 1081,
+      "passed_field_gates": 570
+    }
+  },
+  "by_recording": {
+    "cn03_1_4_island01": {
+      "frames": 36,
+      "field_comparisons": 180,
+      "max_abs_pa": 1.0448015785868847e-08,
+      "max_relative_l2": 1.3786957680763098e-12,
+      "unequal_after_f32": 90,
+      "passed_field_gates": 180
+    },
+    "cn03_1_4_island02": {
+      "frames": 36,
+      "field_comparisons": 180,
+      "max_abs_pa": 6.370441951730754e-09,
+      "max_relative_l2": 1.480471112901871e-12,
+      "unequal_after_f32": 85,
+      "passed_field_gates": 180
+    },
+    "cn03_1_4_island03": {
+      "frames": 36,
+      "field_comparisons": 180,
+      "max_abs_pa": 3.3657638454087646e-08,
+      "max_relative_l2": 6.347944701713664e-12,
+      "unequal_after_f32": 176,
+      "passed_field_gates": 180
+    },
+    "cn03_1_4_island04": {
+      "frames": 36,
+      "field_comparisons": 180,
+      "max_abs_pa": 1.2924401104896788e-08,
+      "max_relative_l2": 1.4873783599014965e-12,
+      "unequal_after_f32": 135,
+      "passed_field_gates": 180
+    },
+    "cn03_5_8_island05": {
+      "frames": 36,
+      "field_comparisons": 180,
+      "max_abs_pa": 5.625411958476434e-08,
+      "max_relative_l2": 4.302333135095509e-12,
+      "unequal_after_f32": 122,
+      "passed_field_gates": 180
+    },
+    "cn03_5_8_island06": {
+      "frames": 36,
+      "field_comparisons": 180,
+      "max_abs_pa": 2.7694259330246496e-08,
+      "max_relative_l2": 1.6608779694727001e-12,
+      "unequal_after_f32": 90,
+      "passed_field_gates": 180
+    },
+    "cn03_5_8_island07": {
+      "frames": 36,
+      "field_comparisons": 180,
+      "max_abs_pa": 3.334017151246371e-08,
+      "max_relative_l2": 4.311675510829124e-12,
+      "unequal_after_f32": 169,
+      "passed_field_gates": 180
+    },
+    "cn03_5_8_island08": {
+      "frames": 36,
+      "field_comparisons": 180,
+      "max_abs_pa": 1.638449020902044e-08,
+      "max_relative_l2": 1.6136131067399969e-12,
+      "unequal_after_f32": 84,
+      "passed_field_gates": 180
+    },
+    "cytod_island01": {
+      "frames": 23,
+      "field_comparisons": 115,
+      "max_abs_pa": 8.084512614914274e-09,
+      "max_relative_l2": 1.7172780717773322e-12,
+      "unequal_after_f32": 49,
+      "passed_field_gates": 115
+    },
+    "cytod_island02": {
+      "frames": 23,
+      "field_comparisons": 115,
+      "max_abs_pa": 4.267056041840078e-09,
+      "max_relative_l2": 1.381227425354433e-12,
+      "unequal_after_f32": 100,
+      "passed_field_gates": 115
+    },
+    "cytod_island03": {
+      "frames": 23,
+      "field_comparisons": 115,
+      "max_abs_pa": 4.783458962265286e-09,
+      "max_relative_l2": 1.9213244104141262e-12,
+      "unequal_after_f32": 96,
+      "passed_field_gates": 115
+    },
+    "cytod_island04": {
+      "frames": 23,
+      "field_comparisons": 115,
+      "max_abs_pa": 1.1272334177192533e-08,
+      "max_relative_l2": 2.1380051319397526e-12,
+      "unequal_after_f32": 90,
+      "passed_field_gates": 115
+    },
+    "cytod_island05": {
+      "frames": 23,
+      "field_comparisons": 115,
+      "max_abs_pa": 1.2860988718443878e-08,
+      "max_relative_l2": 1.5971809033518913e-12,
+      "unequal_after_f32": 77,
+      "passed_field_gates": 115
+    },
+    "cytod_island06": {
+      "frames": 23,
+      "field_comparisons": 115,
+      "max_abs_pa": 6.348997771965514e-09,
+      "max_relative_l2": 7.181772253820202e-12,
+      "unequal_after_f32": 54,
+      "passed_field_gates": 115
+    },
+    "high_density_island01": {
+      "frames": 18,
+      "field_comparisons": 90,
+      "max_abs_pa": 8.299548243106969e-09,
+      "max_relative_l2": 2.3733360843515897e-12,
+      "unequal_after_f32": 60,
+      "passed_field_gates": 90
+    },
+    "high_density_island02": {
+      "frames": 18,
+      "field_comparisons": 90,
+      "max_abs_pa": 2.3506203650214275e-09,
+      "max_relative_l2": 1.64921763711204e-12,
+      "unequal_after_f32": 34,
+      "passed_field_gates": 90
+    },
+    "high_density_island03": {
+      "frames": 18,
+      "field_comparisons": 90,
+      "max_abs_pa": 2.515286090520874e-09,
+      "max_relative_l2": 2.7758344911678385e-12,
+      "unequal_after_f32": 63,
+      "passed_field_gates": 90
+    },
+    "high_density_island04": {
+      "frames": 18,
+      "field_comparisons": 90,
+      "max_abs_pa": 1.175805675046604e-08,
+      "max_relative_l2": 6.868264512394904e-12,
+      "unequal_after_f32": 107,
+      "passed_field_gates": 90
+    },
+    "low_density_island01": {
+      "frames": 18,
+      "field_comparisons": 90,
+      "max_abs_pa": 8.040123233854501e-09,
+      "max_relative_l2": 2.108879732418838e-12,
+      "unequal_after_f32": 69,
+      "passed_field_gates": 90
+    },
+    "low_density_island02": {
+      "frames": 18,
+      "field_comparisons": 90,
+      "max_abs_pa": 3.0574103249136897e-09,
+      "max_relative_l2": 9.903714544791535e-13,
+      "unequal_after_f32": 45,
+      "passed_field_gates": 90
+    },
+    "low_density_island03": {
+      "frames": 18,
+      "field_comparisons": 90,
+      "max_abs_pa": 2.9935000256386957e-08,
+      "max_relative_l2": 4.6147298417279766e-12,
+      "unequal_after_f32": 91,
+      "passed_field_gates": 90
+    },
+    "low_density_island04": {
+      "frames": 18,
+      "field_comparisons": 90,
+      "max_abs_pa": 1.2145569883159624e-08,
+      "max_relative_l2": 1.5514121502768846e-12,
+      "unequal_after_f32": 57,
+      "passed_field_gates": 90
+    }
+  }
+}

@@ -4,7 +4,7 @@ This procedure reconstructs substrate traction and monolayer stress from archive
 
 ## Run from the displacement archive
 
-Download `nominal_physics_inputs_v0.4.3.zip` from the [release](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.4.3) and check its SHA-256 against the release. Extract it to a new directory. The `--inputs` directory must contain `manifest.json`. The manifest identifies all source recordings and provides the SHA-256 of every converted input. [Input formats, data attribution and versioned sources](INPUTS.md)
+Download `nominal_physics_inputs_v0.4.3.zip` (886 MB) from the [release](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.4.3) and check its SHA-256 against the release. Extract it to a new directory. The `--inputs` directory must contain `manifest.json`. The manifest identifies all source recordings and provides the SHA-256 of every converted input. [Input formats, data attribution and versioned sources](INPUTS.md)
 
 From the repository root, with Python 3.12:
 
@@ -25,3 +25,9 @@ For a short run, add `--recording cn03_1_4/island01`. A run with a subset rebuil
 - In each fold, the test island and the original validation island are excluded from model fitting. The verification reads the previously reported errors only after computing the new predictions. Positive mean paired relative RMSE change indicates that adding mechanical predictors increased error.
 
 The starting point is the archived result of image correlation and segmentation. Reconstruction starts from the measured cell and substrate displacements, so readers can repeat the downstream computation while retaining the original displacement reference and the assumed material parameters.
+
+## Verification against the archived analysis
+
+All 2,850 map comparisons passed the original numerical checks across the 570 frames. The largest absolute difference across traction and stress components was 5.63 × 10⁻⁸ Pa, and the largest relative L2 difference was 7.18 × 10⁻¹². The component map checks used limits of 10⁻⁶ Pa and 10⁻⁸ in relative L2. [Map verification by component and island](map_verification.json)
+
+The 88 scalar fits reproduced both model errors in each of the 22 islands. The mean paired change after adding mechanical features was **+0.83514048% RMSE**, identical to the archived comparison. Minor differences from floating-point arithmetic in the mechanical matrix did not affect the fitted comparison. The runtime verifies both models' island RMSE against the archived values with an absolute tolerance of 10⁻⁸ µm/min.
