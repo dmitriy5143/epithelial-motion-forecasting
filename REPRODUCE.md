@@ -2,6 +2,8 @@
 
 From a clean checkout, use Python 3.12. Run the following commands at the repository root in an environment with assertions enabled. Use a new output directory for each run. The two environments preserve the plotting dependencies used for the published TIFFs.
 
+The [figure-by-figure reproducibility table](REPRODUCIBILITY.md) lists inputs, commands and verification targets for the principal findings.
+
 ## Manuscript, Table 1 and Figures 1–4
 
 ```sh
@@ -44,7 +46,7 @@ These controls compare hourly extrapolation rules on the historical MDCK Edge fi
 
 The [Figure 2A refit](refit/mechanics/README.md) rebuilds the two scalar-memory forecasts and the spatial forecast. The released input array gives the spatial terms, raw change in velocity and prediction target. Models are fitted with each island held out in turn. The verification checks the individual predictions and the island-averaged error contrasts.
 
-The [Figure 4B refit](refit/mechanics/README.md) uses the versioned numerical feature matrices and observed velocity changes from the article. Its 22 held-island comparisons per scenario cover the kinematic and mechanical feature sets across the original nine scenarios. The numerical arrays start after traction and stress reconstruction. The refit compares recorded errors only after producing its predictions.
+The [nominal Figure 4B reconstruction](refit/mechanics/reconstruct_nominal/README.md) starts from archived substrate and cell displacements, binary masks and fixed numerical geometry. It reconstructs traction and monolayer stress, builds the features and repeats the held-island comparison. The [nine-scenario refit](refit/mechanics/README.md) starts from versioned numerical feature matrices. Both routes consult recorded errors after prediction.
 
 ## Independent field analyses and sensitivity tests
 
