@@ -1,0 +1,632 @@
+{
+  "kinematic": [
+    "vel_lag1_x",
+    "vel_lag1_y",
+    "vel_lag1_speed",
+    "vel_lag2_x",
+    "vel_lag2_y",
+    "vel_lag3_x",
+    "vel_lag3_y",
+    "vel_accel_x",
+    "vel_accel_y",
+    "flow_div",
+    "flow_curl",
+    "flow_shear_normal",
+    "flow_shear_offdiag",
+    "flow_grad_norm",
+    "boundary_distance_um",
+    "x_centered",
+    "y_centered",
+    "radius_norm",
+    "frame_norm",
+    "issue_frame_norm",
+    "is_high_density",
+    "is_cytod",
+    "is_cn03",
+    "is_treated",
+    "is_phase2"
+  ],
+  "mechanical": [
+    "traction_x",
+    "traction_y",
+    "traction_magnitude",
+    "traction_div",
+    "traction_curl",
+    "traction_grad_norm",
+    "stress_xx",
+    "stress_yy",
+    "stress_xy",
+    "stress_mean",
+    "stress_deviator",
+    "stress_shear_magnitude",
+    "stress_principal_cos2",
+    "stress_principal_sin2",
+    "stress_grad_norm",
+    "traction_delta_x",
+    "traction_delta_y",
+    "traction_delta_magnitude",
+    "stress_delta_mean",
+    "stress_delta_deviator",
+    "stress_delta_xy",
+    "traction_x_s1",
+    "traction_y_s1",
+    "traction_magnitude_s1",
+    "traction_radial_s1",
+    "traction_tangential_s1",
+    "traction_x_s2",
+    "traction_y_s2",
+    "traction_magnitude_s2",
+    "traction_radial_s2",
+    "traction_tangential_s2",
+    "traction_x_s4",
+    "traction_y_s4",
+    "traction_magnitude_s4",
+    "traction_radial_s4",
+    "traction_tangential_s4",
+    "traction_x_s8",
+    "traction_y_s8",
+    "traction_magnitude_s8",
+    "traction_radial_s8",
+    "traction_tangential_s8",
+    "stress_mean_s1",
+    "stress_deviator_s1",
+    "stress_xy_s1",
+    "stress_rr_s1",
+    "stress_tt_s1",
+    "stress_rt_s1",
+    "stress_mean_s2",
+    "stress_deviator_s2",
+    "stress_xy_s2",
+    "stress_rr_s2",
+    "stress_tt_s2",
+    "stress_rt_s2",
+    "stress_mean_s4",
+    "stress_deviator_s4",
+    "stress_xy_s4",
+    "stress_rr_s4",
+    "stress_tt_s4",
+    "stress_rt_s4",
+    "stress_mean_s8",
+    "stress_deviator_s8",
+    "stress_xy_s8",
+    "stress_rr_s8",
+    "stress_tt_s8",
+    "stress_rt_s8",
+    "traction_velocity_dot",
+    "traction_velocity_cross",
+    "traction_velocity_cosine",
+    "stress_velocity_alignment",
+    "stress_div_x",
+    "stress_div_y",
+    "force_balance_x",
+    "force_balance_y",
+    "force_balance_magnitude",
+    "global_traction_radial_mean",
+    "global_traction_tangential_mean",
+    "global_traction_magnitude_mean",
+    "global_stress_mean",
+    "global_stress_anisotropy_mean"
+  ],
+  "definitions": {
+    "vel_lag1_x": {
+      "definition": "v[t-1].x",
+      "units": "um/min (accel is a difference, not divided by time)",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "vel_lag1_y": {
+      "definition": "v[t-1].y",
+      "units": "um/min (accel is a difference, not divided by time)",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "vel_lag1_speed": {
+      "definition": "hypot(v[t-1].x,v[t-1].y)",
+      "units": "um/min (accel is a difference, not divided by time)",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "vel_lag2_x": {
+      "definition": "v[t-2].x",
+      "units": "um/min (accel is a difference, not divided by time)",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "vel_lag2_y": {
+      "definition": "v[t-2].y",
+      "units": "um/min (accel is a difference, not divided by time)",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "vel_lag3_x": {
+      "definition": "v[t-3].x",
+      "units": "um/min (accel is a difference, not divided by time)",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "vel_lag3_y": {
+      "definition": "v[t-3].y",
+      "units": "um/min (accel is a difference, not divided by time)",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "vel_accel_x": {
+      "definition": "v[t-1].x-v[t-2].x",
+      "units": "um/min (accel is a difference, not divided by time)",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "vel_accel_y": {
+      "definition": "v[t-1].y-v[t-2].y",
+      "units": "um/min (accel is a difference, not divided by time)",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "flow_div": {
+      "definition": "d_x v[t-1].x+d_y v[t-1].y",
+      "units": "1/min",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "flow_curl": {
+      "definition": "d_x v[t-1].y-d_y v[t-1].x",
+      "units": "1/min",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "flow_shear_normal": {
+      "definition": "d_x v[t-1].x-d_y v[t-1].y",
+      "units": "1/min",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "flow_shear_offdiag": {
+      "definition": "d_y v[t-1].x+d_x v[t-1].y",
+      "units": "1/min",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "flow_grad_norm": {
+      "definition": "sqrt((d_x v[t-1].x)^2+(d_y v[t-1].x)^2+(d_x v[t-1].y)^2+(d_y v[t-1].y)^2)",
+      "units": "1/min",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "boundary_distance_um": {
+      "definition": "distance_transform_edt(issue_domain) sampled at grid * 0.66",
+      "units": "um",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "x_centered": {
+      "definition": "(grid_x_coordinate-mean(grid_x_coordinate))/max_grid_radius",
+      "units": "dimensionless",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "y_centered": {
+      "definition": "(grid_y_coordinate-mean(grid_y_coordinate))/max_grid_radius",
+      "units": "dimensionless",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "radius_norm": {
+      "definition": "grid_radius/max_grid_radius",
+      "units": "dimensionless",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "frame_norm": {
+      "definition": "frame/max(number_of_retained_velocity_frames-1,1)",
+      "units": "dimensionless",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "issue_frame_norm": {
+      "definition": "issue_frame/max(number_of_domain_frames-1,1)",
+      "units": "dimensionless",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "is_high_density": {
+      "definition": "condition == high_density",
+      "units": "dimensionless",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "is_cytod": {
+      "definition": "condition == cytod",
+      "units": "dimensionless",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "is_cn03": {
+      "definition": "condition starts with cn03",
+      "units": "dimensionless",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "is_treated": {
+      "definition": "(condition == cytod and island_number >=4) or condition == cn03_5_8",
+      "units": "dimensionless",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "is_phase2": {
+      "definition": "condition == cytod or condition starts with cn03",
+      "units": "dimensionless",
+      "latest_state": "completed velocity through t or acquisition metadata"
+    },
+    "traction_x": {
+      "definition": "T.x(t)",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_y": {
+      "definition": "T.y(t)",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_magnitude": {
+      "definition": "hypot(T.x,T.y)",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_div": {
+      "definition": "d_x T(t).x+d_y T(t).y",
+      "units": "U_T/um",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_curl": {
+      "definition": "d_x T(t).y-d_y T(t).x",
+      "units": "U_T/um",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_grad_norm": {
+      "definition": "sqrt((d_x T(t).x)^2+(d_y T(t).x)^2+(d_x T(t).y)^2+(d_y T(t).y)^2)",
+      "units": "U_T/um",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_xx": {
+      "definition": "S.xx(t)",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_yy": {
+      "definition": "S.yy(t)",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_xy": {
+      "definition": "S.xy(t)",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_mean": {
+      "definition": "(S.xx+S.yy)/2",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_deviator": {
+      "definition": "(S.xx-S.yy)/2",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_shear_magnitude": {
+      "definition": "hypot((S.xx-S.yy)/2,S.xy)",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_principal_cos2": {
+      "definition": "cos(atan2(S.xy,(S.xx-S.yy)/2))",
+      "units": "dimensionless",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_principal_sin2": {
+      "definition": "sin(atan2(S.xy,(S.xx-S.yy)/2))",
+      "units": "dimensionless",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_grad_norm": {
+      "definition": "norm(gradient((S.xx+S.yy)/2))",
+      "units": "U_S/um",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_delta_x": {
+      "definition": "traction_x(t)-traction_x(t-1)",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_delta_y": {
+      "definition": "traction_y(t)-traction_y(t-1)",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_delta_magnitude": {
+      "definition": "traction_magnitude(t)-traction_magnitude(t-1)",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_delta_mean": {
+      "definition": "stress_mean(t)-stress_mean(t-1)",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_delta_deviator": {
+      "definition": "stress_deviator(t)-stress_deviator(t-1)",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_delta_xy": {
+      "definition": "stress_xy(t)-stress_xy(t-1)",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_x_s1": {
+      "definition": "T_s.x; sigma=1 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_y_s1": {
+      "definition": "T_s.y; sigma=1 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_magnitude_s1": {
+      "definition": "hypot(T_s.x,T_s.y); sigma=1 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_radial_s1": {
+      "definition": "T_s dot e_r; sigma=1 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_tangential_s1": {
+      "definition": "T_s dot e_theta; sigma=1 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_x_s2": {
+      "definition": "T_s.x; sigma=2 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_y_s2": {
+      "definition": "T_s.y; sigma=2 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_magnitude_s2": {
+      "definition": "hypot(T_s.x,T_s.y); sigma=2 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_radial_s2": {
+      "definition": "T_s dot e_r; sigma=2 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_tangential_s2": {
+      "definition": "T_s dot e_theta; sigma=2 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_x_s4": {
+      "definition": "T_s.x; sigma=4 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_y_s4": {
+      "definition": "T_s.y; sigma=4 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_magnitude_s4": {
+      "definition": "hypot(T_s.x,T_s.y); sigma=4 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_radial_s4": {
+      "definition": "T_s dot e_r; sigma=4 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_tangential_s4": {
+      "definition": "T_s dot e_theta; sigma=4 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_x_s8": {
+      "definition": "T_s.x; sigma=8 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_y_s8": {
+      "definition": "T_s.y; sigma=8 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_magnitude_s8": {
+      "definition": "hypot(T_s.x,T_s.y); sigma=8 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_radial_s8": {
+      "definition": "T_s dot e_r; sigma=8 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_tangential_s8": {
+      "definition": "T_s dot e_theta; sigma=8 native mechanics-grid sites before interpolation",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_mean_s1": {
+      "definition": "(S_s.xx+S_s.yy)/2; sigma=1 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_deviator_s1": {
+      "definition": "(S_s.xx-S_s.yy)/2; sigma=1 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_xy_s1": {
+      "definition": "S_s.xy; sigma=1 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_rr_s1": {
+      "definition": "e_r^T S_s e_r; sigma=1 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_tt_s1": {
+      "definition": "e_theta^T S_s e_theta; sigma=1 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_rt_s1": {
+      "definition": "e_r^T S_s e_theta; sigma=1 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_mean_s2": {
+      "definition": "(S_s.xx+S_s.yy)/2; sigma=2 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_deviator_s2": {
+      "definition": "(S_s.xx-S_s.yy)/2; sigma=2 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_xy_s2": {
+      "definition": "S_s.xy; sigma=2 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_rr_s2": {
+      "definition": "e_r^T S_s e_r; sigma=2 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_tt_s2": {
+      "definition": "e_theta^T S_s e_theta; sigma=2 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_rt_s2": {
+      "definition": "e_r^T S_s e_theta; sigma=2 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_mean_s4": {
+      "definition": "(S_s.xx+S_s.yy)/2; sigma=4 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_deviator_s4": {
+      "definition": "(S_s.xx-S_s.yy)/2; sigma=4 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_xy_s4": {
+      "definition": "S_s.xy; sigma=4 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_rr_s4": {
+      "definition": "e_r^T S_s e_r; sigma=4 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_tt_s4": {
+      "definition": "e_theta^T S_s e_theta; sigma=4 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_rt_s4": {
+      "definition": "e_r^T S_s e_theta; sigma=4 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_mean_s8": {
+      "definition": "(S_s.xx+S_s.yy)/2; sigma=8 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_deviator_s8": {
+      "definition": "(S_s.xx-S_s.yy)/2; sigma=8 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_xy_s8": {
+      "definition": "S_s.xy; sigma=8 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_rr_s8": {
+      "definition": "e_r^T S_s e_r; sigma=8 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_tt_s8": {
+      "definition": "e_theta^T S_s e_theta; sigma=8 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_rt_s8": {
+      "definition": "e_r^T S_s e_theta; sigma=8 native mechanics-grid sites before interpolation",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_velocity_dot": {
+      "definition": "T.x*v[t-1].x+T.y*v[t-1].y",
+      "units": "U_T * um/min",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_velocity_cross": {
+      "definition": "T.x*v[t-1].y-T.y*v[t-1].x",
+      "units": "U_T * um/min",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "traction_velocity_cosine": {
+      "definition": "traction_velocity_dot/(max(norm(T),1e-8)*max(norm(v[t-1]),1e-8))",
+      "units": "dimensionless",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_velocity_alignment": {
+      "definition": "cos(2*(0.5*atan2(S.xy,(S.xx-S.yy)/2)-atan2(v[t-1].y,v[t-1].x)))",
+      "units": "dimensionless",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_div_x": {
+      "definition": "d_x S.xx+d_y S.xy",
+      "units": "U_S/um",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "stress_div_y": {
+      "definition": "d_x S.xy+d_y S.yy",
+      "units": "U_S/um",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "force_balance_x": {
+      "definition": "stress_div_x+T.x/5um",
+      "units": "U_M/um, assuming compatible native traction and stress units; thickness=5um",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "force_balance_y": {
+      "definition": "stress_div_y+T.y/5um",
+      "units": "U_M/um, assuming compatible native traction and stress units; thickness=5um",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "force_balance_magnitude": {
+      "definition": "hypot(force_balance_x,force_balance_y)",
+      "units": "U_M/um, assuming compatible native traction and stress units; thickness=5um",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "global_traction_radial_mean": {
+      "definition": "nanmean over current domain and finite traction magnitude of T dot e_r",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "global_traction_tangential_mean": {
+      "definition": "nanmean over current domain and finite traction magnitude of T dot e_theta",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "global_traction_magnitude_mean": {
+      "definition": "nanmean over current domain and finite traction magnitude of norm(T)",
+      "units": "U_T",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "global_stress_mean": {
+      "definition": "nanmean over current domain and finite traction magnitude of (S.xx+S.yy)/2",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    },
+    "global_stress_anisotropy_mean": {
+      "definition": "nanmean over current domain and finite traction magnitude of hypot((S.xx-S.yy)/2,S.xy)",
+      "units": "U_S",
+      "latest_state": "offline mechanics at issue t"
+    }
+  }
+}

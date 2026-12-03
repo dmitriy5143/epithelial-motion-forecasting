@@ -1,0 +1,85 @@
+{
+  "recordings": [
+    "cn03_1_4/island01",
+    "cn03_1_4/island02",
+    "cn03_1_4/island03",
+    "cn03_1_4/island04",
+    "cn03_5_8/island05",
+    "cn03_5_8/island06",
+    "cn03_5_8/island07",
+    "cn03_5_8/island08",
+    "cytod/island01",
+    "cytod/island02",
+    "cytod/island03",
+    "cytod/island04",
+    "cytod/island05",
+    "cytod/island06",
+    "high_density/island01",
+    "high_density/island02",
+    "high_density/island03",
+    "high_density/island04",
+    "low_density/island01",
+    "low_density/island02",
+    "low_density/island03",
+    "low_density/island04"
+  ],
+  "scenarios": {
+    "zero": {
+      "sigma_px": 0.0,
+      "draw": -1,
+      "rho": 0.0
+    },
+    "a1_d1_r0": {
+      "sigma_px": 0.05,
+      "draw": 0,
+      "rho": 0.0
+    },
+    "a1_d2_r0": {
+      "sigma_px": 0.05,
+      "draw": 1,
+      "rho": 0.0
+    },
+    "a2_d1_r0": {
+      "sigma_px": 0.2,
+      "draw": 0,
+      "rho": 0.0
+    },
+    "a2_d1_rp5": {
+      "sigma_px": 0.2,
+      "draw": 0,
+      "rho": 0.5
+    },
+    "a2_d1_rm5": {
+      "sigma_px": 0.2,
+      "draw": 0,
+      "rho": -0.5
+    },
+    "a2_d2_r0": {
+      "sigma_px": 0.2,
+      "draw": 1,
+      "rho": 0.0
+    },
+    "a2_d2_rp5": {
+      "sigma_px": 0.2,
+      "draw": 1,
+      "rho": 0.5
+    },
+    "a2_d2_rm5": {
+      "sigma_px": 0.2,
+      "draw": 1,
+      "rho": -0.5
+    }
+  },
+  "sha256": {
+    "zero.npz": "ef82fab54271f9be09a7de5f7a38cebe4f51f34c2bced4677b4b17b9b30ca3e8",
+    "a1_d1_r0.npz": "03679d7ebb3b1f5f0969a0a4b23c4780cfd84147f4044c29fb70283b6545cdb8",
+    "a1_d2_r0.npz": "3863754d2c40f88404a0c2058edd55c5d059a301cb12b1d6e15f27f1c6517343",
+    "a2_d1_r0.npz": "6fd72e1c56914c100663571e468e42cdbaaf8c96cbecbd175e06cdb7be72efb9",
+    "a2_d1_rp5.npz": "f7938489a17db6b9c9d6ab5c8a9989b9bb42db428094a5a06284092d21590e75",
+    "a2_d1_rm5.npz": "987055621c972b8ee860993fa6149b812ceab0b54611a9296510bbcc0552845e",
+    "a2_d2_r0.npz": "ca5ca361c67f5668e5f95317df935afcc2b623c000cdbd62bc71e988dd335a2b",
+    "a2_d2_rp5.npz": "35eb4f44801986888b1f9aeda3480aeab189fc7514c4c20b09b7ab034517f2ca",
+    "a2_d2_rm5.npz": "31e0506a78e53b87fa84254a7feaa58edd51d71595933ea522a0503c74ed2ad1",
+    "groups.npy": "2cda3d24321dd8d68530be7091ab72f335e5896c2bdc7585d9b96cd16ed67d94"
+  }
+}

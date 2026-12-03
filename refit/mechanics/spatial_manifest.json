@@ -1,0 +1,12 @@
+{
+  "feature_sha256": "0f79e88e1b2782989ae6865d4da7e0331c992d9107f3ed6bdaba39202d7e491b",
+  "public_observations_sha256": "0faf8ce34ba2b22cc3fdd87127fffca1c0aecd3485629e6d2bf75b119b32da4f",
+  "term_order": [
+    "u_prev",
+    "lap_u",
+    "grad_div_u",
+    "advect_v_u",
+    "advect_u_u",
+    "cubic_u"
+  ]
+}
