@@ -75,7 +75,7 @@ dcis=table(dcis_rel).set_index("repeat")
 fig=paperfig(3.05)
 gs=fig.add_gridspec(1,2,left=.195,right=.981,bottom=.205,top=.83,width_ratios=[1.15,1.06],wspace=.49)
 a,b=fig.add_subplot(gs[0]),fig.add_subplot(gs[1])
-title(a,"A","MDCK wound edge")
+title(a,"A","MDCK free edge")
 keys=["proposal","ridge_continuous","mean64","validation_selected_selector","oracle64","random_oracle64"]
 y=np.array([5.55,4.55,3.55,2.55,1.25,.25])
 colors=[navy]*4+[ochre]*2
@@ -92,7 +92,7 @@ for j,(k,label,c) in enumerate([("source_proposal","Reference",navy),("validatio
 b.set_xticks(xx,["Repeat 2","Repeat 3"]);b.set_ylabel("Endpoint RMSE (px)",labelpad=2);b.set_ylim(0,50);b.set_yticks([0,10,20,30,40]);frame(b)
 b.legend(loc="upper left",fontsize=8.25,borderaxespad=0.02,labelspacing=.20,handlelength=.86,handletextpad=.25)
 save(fig,1,"Endpoint errors for individual cell forecasts.",
-     "A. Six-interval forecasts for cells at the MDCK wound edge. Navy bars show forecasts issued before observing the endpoint. Orange bars show the closest of 64 candidates to the observed endpoint, using either the generated directions or random directions with the same correction lengths. The three previously examined recordings have equal weight. B. DCIS.COM cells in two biological repeats. The rule fitted on repeat 1 produced a continuous forecast. The orange bar shows the error of the candidate closest to this forecast, chosen before the endpoint was observed. Twelve of 39 fields in repeat 2 had previously been analysed. In both panels, root mean squared error (RMSE) measures the endpoint displacement error in the native coordinate units of each dataset.",[edge_rel,dcis_rel])
+     "A. Six-interval forecasts for cells at the free edge of expanding MDCK monolayers. Navy bars show forecasts issued before observing the endpoint. Orange bars show the closest of 64 candidates to the observed endpoint, using either the generated directions or random directions with the same correction lengths. The three previously examined recordings have equal weight. B. DCIS.COM cells in two biological repeats. The rule fitted on repeat 1 produced a continuous forecast. The orange bar shows the error of the candidate closest to this forecast, chosen before the endpoint was observed. Twelve of 39 fields in repeat 2 had previously been analysed. In both panels, root mean squared error (RMSE) measures the endpoint displacement error in the native coordinate units of each dataset.",[edge_rel,dcis_rel])
 
 contr_rel="study/results/historical/physics_velocity_contrasts.csv"
 functional_rel="study/results/historical/functional_macro.csv"
@@ -191,7 +191,7 @@ save(fig,4,"Traction, forecast error and reconstruction sensitivity.",
 (output/"captions.json").write_text(json.dumps(captions,ensure_ascii=False,indent=2)+"\n")
 (output/"source_hashes.json").write_text(json.dumps(sources,indent=2)+"\n")
 values = {
-    "fig1": {"step": "Six native intervals for MDCK wound edge",
+    "fig1": {"step": "Six native intervals at the free edge of expanding MDCK monolayers",
              "edge_endpoint_RMSE_px": edge[keys].to_dict(),
              "dcis_endpoint_RMSE_px": dcis[["source_proposal","validation_chosen_continuous","validation_chosen_selector"]].to_dict("index")},
     "fig2": {"island_count": 22,"paired_velocity_gain_pct": contr.to_dict("records"),

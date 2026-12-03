@@ -30,6 +30,8 @@ The Tlili run reconstructs the phase–nuclear comparison from positions and iss
 
 For each historical generator, the release includes all 64 issued displacement vectors at each origin in each of 27 draws. The supplement rebuild recalculates the nearest displacement, mean and fair energy score, checks the issued selection, and compares selection errors on the starts shared by all three training initializations. The Gaussian mixture also provides its analytic conditional mean. Each initialization uses 9,000 windows per movie. Its three draws repeat those windows. The initializations overlap in only part of their windows. The scripts evaluate frozen forecasts and do not refit the original neural networks. [Diffusion candidates](ensembles/README.md) · [Gaussian mixture candidates and outputs](ensembles/mixture/README.md)
 
+The [source-track refit](refit/displacements/) trains a new diffusion model and Gaussian mixture directly from the published coordinate archive. It uses six completed cell displacements and a ridge starting forecast. Each candidate selection rule is chosen on the two validation movies. The three historical evaluation movies remain separate from fitting. The result is a secondary comparison with an independently reproducible feature set and one training initialization.
+
 ## Additional comparisons in S1
 
 ```sh
@@ -37,6 +39,12 @@ For each historical generator, the release includes all 64 issued displacement v
 ```
 
 These controls compare hourly extrapolation rules on the historical MDCK Edge films and the dual-channel Tlili recording, quantify how predictive spread changes two different scores for a known Gaussian distribution, and test the observed frequency of decreases in the tissue model functional under six assumptions about temporal dependence. The supplement archive indexes the underlying numeric tables and gives the units of each measure. [Control inputs, calculations and interpretation](controls/README.md)
+
+## Refit the spatial and mechanical comparisons
+
+The [Figure 2A refit](refit/mechanics/README.md) rebuilds the two scalar-memory forecasts and the spatial forecast. The released input array gives the spatial terms, raw change in velocity and prediction target. Models are fitted with each island held out in turn. The verification checks the individual predictions and the island-averaged error contrasts.
+
+The [Figure 4B refit](refit/mechanics/README.md) uses the versioned numerical feature matrices and observed velocity changes from the article. Its 22 held-island comparisons per scenario cover the kinematic and mechanical feature sets across the original nine scenarios. The numerical arrays start after traction and stress reconstruction. The refit compares recorded errors only after producing its predictions.
 
 ## Independent field analyses and sensitivity tests
 
