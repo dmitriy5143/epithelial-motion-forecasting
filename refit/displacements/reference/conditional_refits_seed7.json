@@ -1,0 +1,58 @@
+{
+  "scope": "Local numerical verification on original supplied feature packets. No protected inputs or parameters accompany this receipt.",
+  "seed": 7,
+  "training_origins": 97669,
+  "validation_origins": 7000,
+  "test_origins_per_movie": 9000,
+  "generators": [
+    {
+      "generator": "diffusion",
+      "epochs": 34,
+      "best_epoch": 20,
+      "validation_score": 0.7286351919174194,
+      "validation_metric": "noise_mse",
+      "max_parameter_difference": 0.0,
+      "max_candidate_coordinate_difference_px": 0.0,
+      "max_closest_rmse_difference_px": 0.0
+    },
+    {
+      "generator": "mixture",
+      "epochs": 17,
+      "best_epoch": 3,
+      "validation_score": 8.28115709927173,
+      "validation_metric": "equal_movie_native_nll",
+      "max_parameter_difference": 0.0,
+      "max_candidate_coordinate_difference_px": 1.52587890625e-05,
+      "max_closest_rmse_difference_px": 3.314486995975585e-08
+    }
+  ],
+  "selectors": [
+    {
+      "family": "diffusion",
+      "validation_score": 21.7908484123364,
+      "best_epoch": 10,
+      "epochs": 24,
+      "max_parameter_difference": 0.0,
+      "poison_test": "exact",
+      "permutation_test": "exact",
+      "shared_selection": {
+        "ridge_validation_score": 22.170303575448713,
+        "ridge_penalty": 100.0,
+        "point_validation_score": 22.000536240129783,
+        "point_weight_decay": 0.01,
+        "point_best_epoch": 12,
+        "point_parameter_difference": 0.0
+      }
+    },
+    {
+      "family": "mixture",
+      "validation_score": 21.873706154744347,
+      "best_epoch": 9,
+      "epochs": 23,
+      "max_parameter_difference": 0.0,
+      "poison_test": "exact",
+      "permutation_test": "exact"
+    }
+  ],
+  "selector_validation_metric": "equal_movie_endpoint_rmse_px"
+}
