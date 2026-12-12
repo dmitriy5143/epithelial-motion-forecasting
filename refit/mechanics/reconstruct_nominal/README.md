@@ -1,4 +1,4 @@
-# Reconstruct the nominal comparison in Figure 4B
+# Reconstruct the nominal comparison in Figure 5B
 
 This procedure reconstructs substrate traction and monolayer stress from archived measured displacements. It uses those fields, cell displacements and binary masks to build the predictors and target, then repeats the kinematic and mechanical comparisons across the 22 islands. The [perturbation scenarios](../README.md) can be refitted separately from the released feature matrices.
 
@@ -15,7 +15,7 @@ python3.12 -m venv ../mechanics-env
   --inputs ../nominal-physics-inputs --out ../nominal-physics-results --jobs 4 --fit-jobs 4
 ```
 
-For a short run, add `--recording cn03_1_4/island01`. A run with a subset rebuilds its maps and features. The full run uses 570 bead-displacement frames and 105,890 feature rows. It writes the three feature matrices, the historical fold assignments, errors for both models by island in `refit_by_recording.csv` and a `verification.json` receipt. Add `--save-maps` only if you also need the component maps. `--compare-features` accepts the directory containing `zero.npz` and `groups.npy` from the [feature release](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.4.2).
+For a short run, add `--recording cn03_1_4/island01`. A run with a subset rebuilds its maps and features. The full run uses 570 bead-displacement frames and 105,890 feature rows. It writes the three feature matrices, the historical fold assignments, errors for both models by island in `refit_by_recording.csv` and a `verification.json` receipt. The verification report retains the identifier `figure_4b` from the original analysis for the comparison now shown in manuscript Figure 5B. Add `--save-maps` only if you also need the component maps. `--compare-features` accepts the directory containing `zero.npz` and `groups.npy` from the [feature release](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.4.2).
 
 ## Reconstruction and evaluation
 

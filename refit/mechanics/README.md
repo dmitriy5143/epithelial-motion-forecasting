@@ -1,6 +1,6 @@
 # Refit the mechanical and spatial comparisons
 
-This workflow fits the two gradient-boosted predictors compared in Figure 4B. It starts with the exact numerical features and velocity changes used in the article. The nine feature arrays cover 22 MDCK islands and 105,890 observations per scenario.
+This workflow fits the two gradient-boosted predictors compared in Figure 5B. It starts with the exact numerical features and velocity changes used in the article. The nine feature arrays cover 22 MDCK islands and 105,890 observations per scenario.
 
 ## Run from the repository root
 
@@ -14,7 +14,7 @@ unzip mechanics_refit_inputs_v0.4.2.zip -d mechanics-inputs
   --world all --jobs 4 --out mechanics-results
 ```
 
-Use `--world zero` for the nominal reconstruction alone. The process count can be reduced if memory is limited. Each fit uses one computational thread. The expected scores are read after fitting to verify the result. The check compares both model errors in each test island with the previously published values. Figure 4B averages the percentage change in each island's vector RMSE, giving every island equal weight. Positive values indicate higher error after adding the mechanical features. Output files include the per-island sums of squared errors, their mean percent changes, and a verification report.
+Use `--world zero` for the nominal reconstruction alone. The process count can be reduced if memory is limited. Each fit uses one computational thread. The expected scores are read after fitting to verify the result. The check compares both model errors in each test island with the previously published values. Figure 5B averages the percentage change in each island's vector RMSE, giving every island equal weight. Positive values indicate higher error after adding the mechanical features. Output files include the per-island sums of squared errors, their mean percent changes, and a verification report.
 
 ## Observations and fitting
 
@@ -34,7 +34,7 @@ The nominal input uses the reconstruction with aligned traction components. The 
 
 These derived feature matrices and velocity changes use the five published MDCK island deposits by Aashrith Saraswathibatla, Emmett Galles and Jacob Notbohm. The original data carry the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/). The archive contains numerical transforms of those published data. The microscopy files remain with the originating authors. [Figshare collection](https://doi.org/10.6084/m9.figshare.c.4945206.v2) · [Data paper](https://doi.org/10.1038/s41597-020-0540-5) · [Source versions and terms](../../study/DATA_SOURCES.md)
 
-## Refit the predictors in Figure 2A
+## Refit the predictors in Figure 3A
 
 Download `spatial_refit_inputs_v0.4.2.zip` from the same [versioned data release](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.4.2). Use the environment above and run from the repository root.
 

@@ -1,4 +1,4 @@
-"""Plot the four manuscript figures from the numerical tables shipped with the study."""
+"""Render S1 Data figure sets 1–4 (manuscript Figs 2–5). For all six use build_figures.py."""
 import argparse
 import hashlib
 import json

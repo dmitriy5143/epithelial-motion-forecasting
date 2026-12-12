@@ -1,4 +1,4 @@
-"""Reconstruct Figure 4B's nominal input from archived displacement measurements."""
+"""Reconstruct Figure 5B's nominal input from archived displacement measurements."""
 
 import argparse
 import csv
@@ -146,7 +146,7 @@ def main():
     original = json.loads(refit.MANIFEST.read_text())
     names = original['recordings']
     if set(names) != known or len(recordings) != len(names):
-        raise ValueError('The source recording identities do not match Figure 4B.')
+        raise ValueError('The source recording identities do not match Figure 5B.')
     tasks = [(args.inputs, recording, args.out, args.save_maps) for recording in selected]
     if args.jobs == 1:
         components = dict(map(reconstruct_island, tasks))

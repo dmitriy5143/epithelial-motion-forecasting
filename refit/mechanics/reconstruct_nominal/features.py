@@ -1,4 +1,4 @@
-"""Rebuild the nominal Fig 4B predictors from aligned traction and stress maps."""
+"""Rebuild the nominal Fig 5B predictors from aligned traction and stress maps."""
 
 import json
 from functools import lru_cache

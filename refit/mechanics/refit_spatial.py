@@ -1,4 +1,4 @@
-"""Refit the spatial and scalar motion predictors behind Figure 2A."""
+"""Refit the spatial and scalar motion predictors behind Figure 3A."""
 import argparse
 import csv
 import hashlib

@@ -14,6 +14,12 @@ python3.12 -m venv .venv-tlili
 
 The run reads only packaged inputs and requires no network after installation. It validates their SHA-256 digests, refits two affine registrations from matched tiles, constructs the four motion controls from the observed phase histories, matches the two sets of tracks, scores all eligible releases and generates `Fig5.tif` (RGB, LZW, 450 dpi). It checks 38 main and sensitivity CSVs, the cropped-field flow table and the nested crop summary against deposited reference values. The output includes the verification counts, generated paired endpoints and per-origin ensemble losses. Use `tlili-results/verification.json` to inspect the check. The checked tables are also available directly in [tables.zip](reference/tables.zip).
 
+The standalone analysis keeps `Fig5.tif` and the S1 Data identifiers `Fig5A` and `Fig5B`. [Manuscript Figure 6](../publication/figures/Fig6.tif) displays the same measurements in a 600 dpi layout. Use the [journal figure build](../publication/README.md#reproduce-the-comparisons) for all six plates. To use the newly calculated Tlili table alone, run the command below in the journal environment. Append `--font "DejaVu Sans"` if Arial is unavailable.
+
+```sh
+python -B publication/draw_tlili.py tlili-results/results_calibrated/scores.csv tlili-results/Fig6.tif --report tlili-results/paired_observations.json
+```
+
 The starting materials for this evaluation are tracked positions, texture displacements, tile correspondences, and previously issued forecasts and candidate coordinates. A reviewer can change the matching, scoring, temporal weighting or spatial strata without fitting a prediction model. The evaluation does not estimate new model weights. See the [original experiment](https://doi.org/10.1098/rsos.172421), [open data](https://doi.org/10.5061/dryad.sk512), and [archive mirror](https://zenodo.org/records/4991621) for the source images and calibration data.
 
 ## Observers and units
@@ -43,4 +49,4 @@ At issue time, a match must be the mutual nearest phase–nuclear pair and must 
 | `zoom/flow.csv`, `zoom/summary.json` | S4 support and four-control scores on the overlapping crop for green-channel and green-excess tracks, their joint support and each issue time |
 | `registration.json`, `intermediate/` | Independent affine fits and their held-out errors; public origin, control and paired-target tables regenerated during evaluation |
 
-**Figure 5.** Sensitivity of 60-minute endpoint error to the motion measurement in the Tlili MDCK movie. (A) Root mean squared error for nine forecasts on the same 868 phase–nuclear origins, evaluated separately against phase-landmark and nuclear-marker displacements. (B) Error for three forecasts in five consecutive blocks from the same recording. Solid lines show phase landmarks and dashed lines show nuclear markers. Error is measured in exported movie pixels.
+**Manuscript Figure 6.** Sensitivity of 60-minute endpoint error to the motion measurement in the Tlili MDCK movie. (A) Root mean squared error for nine forecasts on the same 868 phase–nuclear origins, evaluated separately against phase-landmark and nuclear-marker displacements. (B) Error for three forecasts in five consecutive blocks from the same recording. Solid lines show phase landmarks and dashed lines show nuclear markers. Error is measured in exported movie pixels.

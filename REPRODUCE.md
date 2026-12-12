@@ -1,22 +1,22 @@
 # Reviewer reproduction guide
 
-From a clean checkout, use Python 3.12. Run the following commands at the repository root in an environment with assertions enabled. Use a new output directory for each run. The two environments preserve the plotting dependencies used for the published TIFFs.
+From a clean checkout, use Python 3.12. Run the following commands at the repository root in an environment with assertions enabled. Use a new output directory for each run. The journal environment renders all six manuscript TIFFs. The separate study environment supports image measurements and independent analyses.
 
 The [figure-by-figure reproducibility table](REPRODUCIBILITY.md) lists inputs, commands and verification targets for the principal findings.
 
-## Manuscript, Table 1 and Figures 1–4
+## Manuscript, Table 1 and Figures 1–6
 
 ```sh
 python3.12 -m venv ../journal-env
 ../journal-env/bin/python -m pip install -r publication/requirements.lock.txt
-../journal-env/bin/python publication/verify_data.py
-../journal-env/bin/python publication/verify_forecasts.py
-../journal-env/bin/python publication/make_figures.py ../journal-figures
+../journal-env/bin/python -B publication/build_figures.py ../journal-figures
 ```
 
-These checks validate the supporting data and compare the five frozen field rules on 360 test inputs. Exact TIFF pixels depend on the font files. See the [Russian manuscript, supporting methods and figures](publication/README.md).
+The command verifies all 63 indexed tables, checks the five frozen field rules on 360 inputs and renders six TIFFs and PNG previews. See `checks.json` in the output directory for the image hashes. Append `--exact` to require byte-identical TIFFs. The reference render used Arial Regular and Bold on macOS. Font or library differences can change the hashes while preserving the numerical results.
 
-## Paired cell measurements, Figure 5 and comparison of two generators
+[Figure 1](publication/overview/) uses recording-level results and one island velocity map. Figures 2–6 use the comparisons originally indexed as 1–5 in S1 Data. The [manuscript gallery](publication/README.md#figures) maps the stable archive identifiers to the current figures. The six [study analysis plots](study/results/README.md) have separate numbering.
+
+## Paired cell measurements, Figure 6 and comparison of two generators
 
 ```sh
 python3.12 -m venv ../study-env
@@ -28,7 +28,15 @@ python3.12 -m venv ../study-env
 ../study-env/bin/python -B ensembles/verify.py --out ../ensemble-check.json
 ```
 
-The Tlili run reconstructs the phase–nuclear comparison from positions and issued forecasts, renders Figure 5 and checks 39 CSV tables plus the S4 crop summary. The observation command downloads the two original movies and compares every recovered position, track identifier and phase-texture measurement with the packaged inputs. It also accepts local copies of the two source movies. [Tlili methods](tlili/README.md) · [Source movies and decoder requirements](observation/README.md)
+The Tlili run reconstructs the phase–nuclear comparison from positions and issued forecasts. It checks 39 CSV tables plus the S4 crop summary and keeps the standalone plot name `Fig5.tif`. To render manuscript Figure 6 from the recalculated table, run the following command using the journal environment above.
+
+```sh
+../journal-env/bin/python -B publication/draw_tlili.py ../tlili-results/results_calibrated/scores.csv ../Fig6.tif --report ../paired_observations.json
+```
+
+On systems without Arial, append `--font "DejaVu Sans"`.
+
+The observation command downloads the two original movies and compares every recovered position, track identifier and phase-texture measurement with the packaged inputs. It also accepts local copies of the two source movies. [Tlili methods](tlili/README.md) · [Source movies and decoder requirements](observation/README.md)
 
 For each historical generator, the release includes all 64 issued displacement vectors at each origin in each of 27 draws. The supplement rebuild recalculates the nearest displacement, mean and fair energy score, checks the issued selection, and compares selection errors on the starts shared by all three training initializations. The Gaussian mixture also provides its analytic conditional mean. Each initialization uses 9,000 windows per movie. Its three draws repeat those windows. The initializations overlap in only part of their windows. The scripts evaluate frozen forecasts and do not refit the original neural networks. [Diffusion candidates](ensembles/README.md) · [Gaussian mixture candidates and outputs](ensembles/mixture/README.md)
 
@@ -44,9 +52,9 @@ These controls compare hourly extrapolation rules on the historical MDCK Edge fi
 
 ## Refit the spatial and mechanical comparisons
 
-The [Figure 2A refit](refit/mechanics/README.md) rebuilds the two scalar-memory forecasts and the spatial forecast. The released input array gives the spatial terms, raw change in velocity and prediction target. Models are fitted with each island held out in turn. The verification checks the individual predictions and the island-averaged error contrasts.
+The [Figure 3A refit](refit/mechanics/README.md#refit-the-predictors-in-figure-3a) rebuilds the two scalar-memory forecasts and the spatial forecast. The released input array gives the spatial terms, raw change in velocity and prediction target. Models are fitted with each island held out in turn. The verification checks the individual predictions and the island-averaged error contrasts.
 
-The [nominal Figure 4B reconstruction](refit/mechanics/reconstruct_nominal/README.md) starts from archived substrate and cell displacements, binary masks and fixed numerical geometry. It reconstructs traction and monolayer stress, builds the features and repeats the held-island comparison. The [nine-scenario refit](refit/mechanics/README.md) starts from versioned numerical feature matrices. Both routes consult recorded errors after prediction.
+The [nominal Figure 5B reconstruction](refit/mechanics/reconstruct_nominal/README.md) starts from archived substrate and cell displacements, binary masks and fixed numerical geometry. It reconstructs traction and monolayer stress, builds the features and repeats the held-island comparison. The [nine-scenario refit](refit/mechanics/README.md) starts from versioned numerical feature matrices. Both routes consult recorded errors after prediction.
 
 ## Independent field analyses and sensitivity tests
 

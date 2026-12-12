@@ -4,7 +4,7 @@ Research code and data for comparing forecasts of epithelial motion in time-laps
 
 The study separates an individual cell's displacement over a fixed horizon from the local velocity measured between two images of an epithelial tissue. For a generator issuing multiple candidates, the distance to whichever candidate is closest **after observation** measures coverage. We evaluate point forecasts separately and compare complete ensembles with the fair energy score.
 
-Start with the [Russian manuscript, five figures and supporting data](publication/README.md). The [reproduction guide](REPRODUCE.md) lists the inputs, expected checks and commands for each result.
+Start with the [Russian manuscript, six figures and supporting data](publication/README.md). The [reproduction guide](REPRODUCE.md) lists the inputs, expected checks and commands for each result. In the [Python 3.12 figure environment](publication/README.md#reproduce-the-comparisons), run `python -B publication/build_figures.py journal-figures` from the repository root to verify the tables and render all six manuscript TIFFs in a new directory.
 
 ## Analyses
 
@@ -21,7 +21,7 @@ Start with the [Russian manuscript, five figures and supporting data](publicatio
 | [Reconstruct the nominal mechanical comparison](refit/mechanics/reconstruct_nominal/README.md) | Can the comparison between kinematic and mechanical predictors be repeated from the archived displacement measurements? |
 | [External MDCK tests](transfer/README.md) | Which findings reproduce on previously unscored tissues with frozen predictors, a fixed bank of 64 candidates, and different conditions and sampling intervals? |
 
-The [six analysis figures](study/results/README.md) give additional comparisons by recording date and motion measurement. The [field archives](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.1.0) supply the derived velocities for the external replay.
+The [six analysis plots](study/results/README.md) have their own numbering within the standalone study workflow. They include additional comparisons by recording date and motion measurement. The [field archives](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.1.0) supply the derived velocities for the external replay.
 
 ## Result of the external test
 

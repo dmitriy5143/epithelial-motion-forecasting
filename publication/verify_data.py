@@ -415,6 +415,6 @@ if __name__ == "__main__":
     check_tlili(tables)
     check_generators(tables)
     check_supplementary_controls(tables)
-    print(f"Verified checksums and {len(tables)} indexed tables. Recalculated Figs 1–5, Table 1, "
+    print(f"Verified checksums and {len(tables)} indexed tables. Recalculated S1 Data figure sets 1–5 (manuscript Figs 2–6), Table 1, "
           "archived direction controls, Heinrich block-level signs, paired Tlili sensitivities, "
           "the two-generator comparison and the supplementary motion and statistical controls.")

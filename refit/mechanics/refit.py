@@ -1,4 +1,4 @@
-"""Fit the two models behind Figure 4B from frozen numerical features.
+"""Fit the two models behind Figure 5B from frozen numerical features.
 
 The expected squared errors are read only after prediction. They are used for
 verification and play no role in fitting, fold construction or model selection.
