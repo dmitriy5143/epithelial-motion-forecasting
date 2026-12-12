@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software version and the original datasets used in your analysis."
+title: "Forecasting collective epithelial motion"
+type: software
+authors:
+  - name: "dmitriy5143"
+    website: "https://github.com/dmitriy5143"
+repository-code: "https://github.com/dmitriy5143/epithelial-motion-forecasting"
+version: "0.5.0"
+date-released: 2026-12-13
+license: MIT
+keywords:
+  - epithelial motion
+  - forecasting
+  - time-lapse microscopy
+  - ensemble verification
