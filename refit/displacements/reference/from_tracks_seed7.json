@@ -1,0 +1,503 @@
+{
+  "scope": "All 16 point predictors fitted from the published track XML for seed 7. Compared to the ordered numerical inputs of the nested generator fits.",
+  "archive_sha256": "f94eb5442d6c0b28233def32f4d5a94d5d99b492b535114b9207c714b9ac29cf",
+  "seed": 7,
+  "threads_per_fit": 4,
+  "subsets": [
+    {
+      "training_films": [
+        "04",
+        "05",
+        "06"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 20,
+          "epochs": 32,
+          "validation_mse": 1.4208683967590332
+        },
+        "flow": {
+          "best_epoch": 3,
+          "epochs": 17,
+          "validation_mse": 1.2757216691970825
+        },
+        "proposal": {
+          "best_epoch": 32,
+          "epochs": 48,
+          "validation_mse": 1.2110342979431152
+        }
+      }
+    },
+    {
+      "training_films": [
+        "04",
+        "05",
+        "06",
+        "08"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 26,
+          "epochs": 32,
+          "validation_mse": 1.3991676568984985
+        },
+        "flow": {
+          "best_epoch": 2,
+          "epochs": 16,
+          "validation_mse": 1.2374144792556763
+        },
+        "proposal": {
+          "best_epoch": 45,
+          "epochs": 48,
+          "validation_mse": 1.1616735458374023
+        }
+      }
+    },
+    {
+      "training_films": [
+        "04",
+        "05",
+        "06",
+        "08",
+        "09"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 21,
+          "epochs": 32,
+          "validation_mse": 1.3735486268997192
+        },
+        "flow": {
+          "best_epoch": 14,
+          "epochs": 20,
+          "validation_mse": 1.199520230293274
+        },
+        "proposal": {
+          "best_epoch": 84,
+          "epochs": 96,
+          "validation_mse": 1.0868275165557861
+        }
+      }
+    },
+    {
+      "training_films": [
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 52,
+          "epochs": 64,
+          "validation_mse": 1.37014639377594
+        },
+        "flow": {
+          "best_epoch": 2,
+          "epochs": 16,
+          "validation_mse": 1.2086678743362427
+        },
+        "proposal": {
+          "best_epoch": 44,
+          "epochs": 48,
+          "validation_mse": 1.143479585647583
+        }
+      }
+    },
+    {
+      "training_films": [
+        "04",
+        "05",
+        "08"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 23,
+          "epochs": 32,
+          "validation_mse": 1.4185932874679565
+        },
+        "flow": {
+          "best_epoch": 3,
+          "epochs": 17,
+          "validation_mse": 1.2522579431533813
+        },
+        "proposal": {
+          "best_epoch": 45,
+          "epochs": 48,
+          "validation_mse": 1.1754612922668457
+        }
+      }
+    },
+    {
+      "training_films": [
+        "04",
+        "05",
+        "08",
+        "09"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 37,
+          "epochs": 49,
+          "validation_mse": 1.3566101789474487
+        },
+        "flow": {
+          "best_epoch": 2,
+          "epochs": 16,
+          "validation_mse": 1.1830912828445435
+        },
+        "proposal": {
+          "best_epoch": 89,
+          "epochs": 96,
+          "validation_mse": 1.0591208934783936
+        }
+      }
+    },
+    {
+      "training_films": [
+        "04",
+        "05",
+        "09"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 18,
+          "epochs": 30,
+          "validation_mse": 1.3932387828826904
+        },
+        "flow": {
+          "best_epoch": 3,
+          "epochs": 17,
+          "validation_mse": 1.2272595167160034
+        },
+        "proposal": {
+          "best_epoch": 62,
+          "epochs": 84,
+          "validation_mse": 1.1155303716659546
+        }
+      }
+    },
+    {
+      "training_films": [
+        "04",
+        "06",
+        "08"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 12,
+          "epochs": 24,
+          "validation_mse": 1.3835339546203613
+        },
+        "flow": {
+          "best_epoch": 6,
+          "epochs": 20,
+          "validation_mse": 1.2645596265792847
+        },
+        "proposal": {
+          "best_epoch": 75,
+          "epochs": 96,
+          "validation_mse": 1.1659890413284302
+        }
+      }
+    },
+    {
+      "training_films": [
+        "04",
+        "06",
+        "08",
+        "09"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 26,
+          "epochs": 32,
+          "validation_mse": 1.363550066947937
+        },
+        "flow": {
+          "best_epoch": 2,
+          "epochs": 16,
+          "validation_mse": 1.2058273553848267
+        },
+        "proposal": {
+          "best_epoch": 44,
+          "epochs": 48,
+          "validation_mse": 1.1238764524459839
+        }
+      }
+    },
+    {
+      "training_films": [
+        "04",
+        "06",
+        "09"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 20,
+          "epochs": 32,
+          "validation_mse": 1.3823031187057495
+        },
+        "flow": {
+          "best_epoch": 8,
+          "epochs": 20,
+          "validation_mse": 1.2412567138671875
+        },
+        "proposal": {
+          "best_epoch": 42,
+          "epochs": 48,
+          "validation_mse": 1.1768168210983276
+        }
+      }
+    },
+    {
+      "training_films": [
+        "04",
+        "08",
+        "09"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 49,
+          "epochs": 61,
+          "validation_mse": 1.341630220413208
+        },
+        "flow": {
+          "best_epoch": 15,
+          "epochs": 20,
+          "validation_mse": 1.204363465309143
+        },
+        "proposal": {
+          "best_epoch": 36,
+          "epochs": 48,
+          "validation_mse": 1.1391818523406982
+        }
+      }
+    },
+    {
+      "training_films": [
+        "05",
+        "06",
+        "08"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 8,
+          "epochs": 20,
+          "validation_mse": 1.4837207794189453
+        },
+        "flow": {
+          "best_epoch": 13,
+          "epochs": 20,
+          "validation_mse": 1.3085685968399048
+        },
+        "proposal": {
+          "best_epoch": 95,
+          "epochs": 96,
+          "validation_mse": 1.1702500581741333
+        }
+      }
+    },
+    {
+      "training_films": [
+        "05",
+        "06",
+        "08",
+        "09"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 17,
+          "epochs": 29,
+          "validation_mse": 1.4196983575820923
+        },
+        "flow": {
+          "best_epoch": 12,
+          "epochs": 20,
+          "validation_mse": 1.220207929611206
+        },
+        "proposal": {
+          "best_epoch": 87,
+          "epochs": 96,
+          "validation_mse": 1.0786677598953247
+        }
+      }
+    },
+    {
+      "training_films": [
+        "05",
+        "06",
+        "09"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 22,
+          "epochs": 32,
+          "validation_mse": 1.4138127565383911
+        },
+        "flow": {
+          "best_epoch": 8,
+          "epochs": 20,
+          "validation_mse": 1.2237787246704102
+        },
+        "proposal": {
+          "best_epoch": 37,
+          "epochs": 48,
+          "validation_mse": 1.1626806259155273
+        }
+      }
+    },
+    {
+      "training_films": [
+        "05",
+        "08",
+        "09"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 12,
+          "epochs": 24,
+          "validation_mse": 1.4134739637374878
+        },
+        "flow": {
+          "best_epoch": 19,
+          "epochs": 33,
+          "validation_mse": 1.2194641828536987
+        },
+        "proposal": {
+          "best_epoch": 84,
+          "epochs": 96,
+          "validation_mse": 1.105474829673767
+        }
+      }
+    },
+    {
+      "training_films": [
+        "06",
+        "08",
+        "09"
+      ],
+      "stages": {
+        "temporal": {
+          "best_epoch": 16,
+          "epochs": 28,
+          "validation_mse": 1.4297027587890625
+        },
+        "flow": {
+          "best_epoch": 9,
+          "epochs": 20,
+          "validation_mse": 1.227349877357483
+        },
+        "proposal": {
+          "best_epoch": 94,
+          "epochs": 96,
+          "validation_mse": 1.0968873500823975
+        }
+      }
+    }
+  ],
+  "comparison": {
+    "packets": 20,
+    "order_matches": true,
+    "max_absolute_differences": {
+      "exclude04/outer.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude04/train.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude04/validation.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude05/outer.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude05/train.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude05/validation.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude06/outer.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude06/train.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude06/validation.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude08/outer.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude08/train.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude08/validation.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude09/outer.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude09/train.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "exclude09/validation.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "final/movie03.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0
+      },
+      "final/movie10.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0
+      },
+      "final/movie11.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0
+      },
+      "final/train.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      },
+      "final/validation.npz": {
+        "features": 0.0,
+        "proposal_px": 0.0,
+        "target_px": 0.0
+      }
+    },
+    "largest_difference": 0.0
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "scope": "Downstream refits from the three released sets of intermediate arrays. Diagnostic forecasts evaluated on previously studied recordings.",
+  "generator_fit_units": "Diffusion validation loss or mixture negative log likelihood. Rule grid entries are [validation RMSE in pixels, penalty or weight decay].",
+  "by_training_seed": {
+    "7": {
+      "generator_fits": {
+        "04": {
+          "diffusion": {
+            "best_epoch": 22,
+            "validation_score": 0.7236737608909607,
+            "epochs": 36
+          },
+          "mixture": {
+            "best_epoch": 2,
+            "validation_score": 8.271537653360479,
+            "epochs": 16
+          }
+        },
+        "05": {
+          "diffusion": {
+            "best_epoch": 6,
+            "validation_score": 0.7318023443222046,
+            "epochs": 20
+          },
+          "mixture": {
+            "best_epoch": 3,
+            "validation_score": 8.298095515418794,
+            "epochs": 17
+          }
+        },
+        "06": {
+          "diffusion": {
+            "best_epoch": 13,
+            "validation_score": 0.7218637466430664,
+            "epochs": 27
+          },
+          "mixture": {
+            "best_epoch": 2,
+            "validation_score": 8.251774617003704,
+            "epochs": 16
+          }
+        },
+        "08": {
+          "diffusion": {
+            "best_epoch": 14,
+            "validation_score": 0.7272997498512268,
+            "epochs": 28
+          },
+          "mixture": {
+            "best_epoch": 2,
+            "validation_score": 8.304044291371227,
+            "epochs": 16
+          }
+        },
+        "09": {
+          "diffusion": {
+            "best_epoch": 4,
+            "validation_score": 0.7399430274963379,
+            "epochs": 18
+          },
+          "mixture": {
+            "best_epoch": 3,
+            "validation_score": 8.35916807975795,
+            "epochs": 17
+          }
+        },
+        "final": {
+          "diffusion": {
+            "best_epoch": 20,
+            "validation_score": 0.7286351919174194,
+            "epochs": 34
+          },
+          "mixture": {
+            "best_epoch": 3,
+            "validation_score": 8.28115709927173,
+            "epochs": 17
+          }
+        }
+      },
+      "shared_point_rules": {
+        "ridge_penalty": 100.0,
+        "ridge_score": 22.170303575448713,
+        "point_decay": 0.01,
+        "ridge_grid": [
+          [
+            22.555098863755397,
+            0.1
+          ],
+          [
+            22.540285898989204,
+            1.0
+          ],
+          [
+            22.456156455733137,
+            10.0
+          ],
+          [
+            22.170303575448713,
+            100.0
+          ]
+        ],
+        "point_grid": [
+          [
+            22.001654561415425,
+            0.0001
+          ],
+          [
+            22.000536240129783,
+            0.01
+          ]
+        ]
+      },
+      "validation": {
+        "diffusion": {
+          "scores": {
+            "ridge": 22.154458802556643,
+            "point_mlp": 21.975501213230544,
+            "risk_mlp": 21.7908484123364
+          },
+          "winner": "risk_mlp",
+          "risk": {
+            "best_epoch": 10,
+            "validation_score": 21.7908484123364,
+            "epochs": 24
+          }
+        },
+        "mixture": {
+          "scores": {
+            "ridge": 22.130423671106783,
+            "point_mlp": 21.94994305557767,
+            "risk_mlp": 21.873706154744347
+          },
+          "winner": "risk_mlp",
+          "risk": {
+            "best_epoch": 9,
+            "validation_score": 21.873706154744347,
+            "epochs": 23
+          }
+        }
+      },
+      "bank_count": 18,
+      "max_abs_px": {
+        "diffusion": {
+          "vectors": {
+            "proposal": 0.0,
+            "candidates": 0.0,
+            "selection": 0.0
+          },
+          "scores": 0.0
+        },
+        "mixture": {
+          "vectors": {
+            "proposal": 0.0,
+            "candidates": 0.0,
+            "selection": 0.0,
+            "mean": 0.0
+          },
+          "scores": 0.0
+        }
+      }
+    },
+    "42": {
+      "generator_fits": {
+        "04": {
+          "diffusion": {
+            "best_epoch": 12,
+            "validation_score": 0.7348034381866455,
+            "epochs": 26
+          },
+          "mixture": {
+            "best_epoch": 2,
+            "validation_score": 8.332247649531787,
+            "epochs": 16
+          }
+        },
+        "05": {
+          "diffusion": {
+            "best_epoch": 15,
+            "validation_score": 0.7402981519699097,
+            "epochs": 29
+          },
+          "mixture": {
+            "best_epoch": 1,
+            "validation_score": 8.283152260341453,
+            "epochs": 15
+          }
+        },
+        "06": {
+          "diffusion": {
+            "best_epoch": 33,
+            "validation_score": 0.722787082195282,
+            "epochs": 47
+          },
+          "mixture": {
+            "best_epoch": 2,
+            "validation_score": 8.286730498930744,
+            "epochs": 16
+          }
+        },
+        "08": {
+          "diffusion": {
+            "best_epoch": 7,
+            "validation_score": 0.731998860836029,
+            "epochs": 21
+          },
+          "mixture": {
+            "best_epoch": 2,
+            "validation_score": 8.309946413030946,
+            "epochs": 16
+          }
+        },
+        "09": {
+          "diffusion": {
+            "best_epoch": 10,
+            "validation_score": 0.7411395311355591,
+            "epochs": 24
+          },
+          "mixture": {
+            "best_epoch": 3,
+            "validation_score": 8.311037038815812,
+            "epochs": 17
+          }
+        },
+        "final": {
+          "diffusion": {
+            "best_epoch": 19,
+            "validation_score": 0.7389165759086609,
+            "epochs": 33
+          },
+          "mixture": {
+            "best_epoch": 2,
+            "validation_score": 8.34572857089209,
+            "epochs": 16
+          }
+        }
+      },
+      "shared_point_rules": {
+        "ridge_penalty": 100.0,
+        "ridge_score": 22.701282479287276,
+        "point_decay": 0.01,
+        "ridge_grid": [
+          [
+            22.913047819137454,
+            0.1
+          ],
+          [
+            22.904577439624184,
+            1.0
+          ],
+          [
+            22.85739473167658,
+            10.0
+          ],
+          [
+            22.701282479287276,
+            100.0
+          ]
+        ],
+        "point_grid": [
+          [
+            22.536215544343506,
+            0.0001
+          ],
+          [
+            22.53471838067372,
+            0.01
+          ]
+        ]
+      },
+      "validation": {
+        "diffusion": {
+          "scores": {
+            "ridge": 22.665117900968696,
+            "point_mlp": 22.51264049886374,
+            "risk_mlp": 22.45262936577815
+          },
+          "winner": "risk_mlp",
+          "risk": {
+            "best_epoch": 6,
+            "validation_score": 22.45262936577815,
+            "epochs": 20
+          }
+        },
+        "mixture": {
+          "scores": {
+            "ridge": 22.627923991123446,
+            "point_mlp": 22.441804134066587,
+            "risk_mlp": 22.452596352563596
+          },
+          "winner": "point_mlp",
+          "risk": {
+            "best_epoch": 6,
+            "validation_score": 22.452596352563596,
+            "epochs": 20
+          }
+        }
+      },
+      "bank_count": 18,
+      "max_abs_px": {
+        "diffusion": {
+          "vectors": {
+            "proposal": 0.0,
+            "candidates": 0.0,
+            "selection": 0.0
+          },
+          "scores": 0.0
+        },
+        "mixture": {
+          "vectors": {
+            "proposal": 0.0,
+            "candidates": 0.0,
+            "selection": 0.0,
+            "mean": 0.0
+          },
+          "scores": 0.0
+        }
+      }
+    },
+    "123": {
+      "generator_fits": {
+        "04": {
+          "diffusion": {
+            "best_epoch": 27,
+            "validation_score": 0.7360881567001343,
+            "epochs": 41
+          },
+          "mixture": {
+            "best_epoch": 3,
+            "validation_score": 8.331573303111796,
+            "epochs": 17
+          }
+        },
+        "05": {
+          "diffusion": {
+            "best_epoch": 15,
+            "validation_score": 0.7368737459182739,
+            "epochs": 29
+          },
+          "mixture": {
+            "best_epoch": 2,
+            "validation_score": 8.262532217925278,
+            "epochs": 16
+          }
+        },
+        "06": {
+          "diffusion": {
+            "best_epoch": 29,
+            "validation_score": 0.7319959998130798,
+            "epochs": 43
+          },
+          "mixture": {
+            "best_epoch": 3,
+            "validation_score": 8.281575486152194,
+            "epochs": 17
+          }
+        },
+        "08": {
+          "diffusion": {
+            "best_epoch": 14,
+            "validation_score": 0.7425686120986938,
+            "epochs": 28
+          },
+          "mixture": {
+            "best_epoch": 3,
+            "validation_score": 8.335683343767656,
+            "epochs": 17
+          }
+        },
+        "09": {
+          "diffusion": {
+            "best_epoch": 19,
+            "validation_score": 0.7438914179801941,
+            "epochs": 33
+          },
+          "mixture": {
+            "best_epoch": 3,
+            "validation_score": 8.316482605579735,
+            "epochs": 17
+          }
+        },
+        "final": {
+          "diffusion": {
+            "best_epoch": 22,
+            "validation_score": 0.7406238913536072,
+            "epochs": 36
+          },
+          "mixture": {
+            "best_epoch": 3,
+            "validation_score": 8.309988088247925,
+            "epochs": 17
+          }
+        }
+      },
+      "shared_point_rules": {
+        "ridge_penalty": 100.0,
+        "ridge_score": 22.672587195878386,
+        "point_decay": 0.0001,
+        "ridge_grid": [
+          [
+            22.784059755557195,
+            0.1
+          ],
+          [
+            22.789069767156697,
+            1.0
+          ],
+          [
+            22.76478941080688,
+            10.0
+          ],
+          [
+            22.672587195878386,
+            100.0
+          ]
+        ],
+        "point_grid": [
+          [
+            22.38783076144729,
+            0.0001
+          ],
+          [
+            22.388525263951976,
+            0.01
+          ]
+        ]
+      },
+      "validation": {
+        "diffusion": {
+          "scores": {
+            "ridge": 22.635267285805185,
+            "point_mlp": 22.36533170717529,
+            "risk_mlp": 22.338084238611284
+          },
+          "winner": "risk_mlp",
+          "risk": {
+            "best_epoch": 12,
+            "validation_score": 22.338084238611284,
+            "epochs": 26
+          }
+        },
+        "mixture": {
+          "scores": {
+            "ridge": 22.589708483365918,
+            "point_mlp": 22.32439781885587,
+            "risk_mlp": 22.2984732078722
+          },
+          "winner": "risk_mlp",
+          "risk": {
+            "best_epoch": 4,
+            "validation_score": 22.2984732078722,
+            "epochs": 18
+          }
+        }
+      },
+      "bank_count": 18,
+      "max_abs_px": {
+        "diffusion": {
+          "vectors": {
+            "proposal": 0.0,
+            "candidates": 0.0,
+            "selection": 0.0
+          },
+          "scores": 0.0
+        },
+        "mixture": {
+          "vectors": {
+            "proposal": 0.0,
+            "candidates": 0.0,
+            "selection": 0.0,
+            "mean": 0.0
+          },
+          "scores": 0.0
+        }
+      }
+    }
+  },
+  "mixture_configuration_validation": {
+    "validation": [
+      {
+        "components": 1,
+        "weight_decay": 0.0001,
+        "seeds": {
+          "7": 8.291812347691863,
+          "42": 8.360600219750271,
+          "123": 8.329329367209912
+        },
+        "mean_nll": 8.327247311550682
+      },
+      {
+        "components": 1,
+        "weight_decay": 0.01,
+        "seeds": {
+          "7": 8.291781887257027,
+          "42": 8.360584980453678,
+          "123": 8.329283525832974
+        },
+        "mean_nll": 8.327216797847893
+      },
+      {
+        "components": 5,
+        "weight_decay": 0.0001,
+        "seeds": {
+          "7": 8.281212927494886,
+          "42": 8.345719369477806,
+          "123": 8.310009006141513
+        },
+        "mean_nll": 8.312313767704735
+      },
+      {
+        "components": 5,
+        "weight_decay": 0.01,
+        "seeds": {
+          "7": 8.28115709927173,
+          "42": 8.34572857089209,
+          "123": 8.309988088247925
+        },
+        "mean_nll": 8.312291252803917
+      }
+    ],
+    "selected": {
+      "components": 5,
+      "weight_decay": 0.01,
+      "seeds": {
+        "7": 8.28115709927173,
+        "42": 8.34572857089209,
+        "123": 8.309988088247925
+      },
+      "mean_nll": 8.312291252803917
+    }
+  },
+  "maximum_table_differences_in_native_units": {
+    "generator_banks.csv": 5.116e-13,
+    "generator_recordings.csv": 5.329e-14,
+    "generator_macro.csv": 4.619e-14
+  },
+  "s1_data_sha256": "fe25989365ad2783ace74ea2daf751d5de6bedfde3436d7c513f87ed2d2cce12"
+}

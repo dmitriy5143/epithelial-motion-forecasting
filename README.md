@@ -6,8 +6,9 @@ The study separates an individual cell's displacement over a fixed horizon from 
 
 Start with the [Russian manuscript, six figures and supporting data](publication/README.md). The [reproduction guide](REPRODUCE.md) lists the inputs, expected checks and commands for each result. In the [Python 3.12 figure environment](publication/README.md#reproduce-the-comparisons), run `python -B publication/build_figures.py journal-figures` from the repository root to verify the tables and render all six manuscript TIFFs in a new directory.
 
-### Reproduce a result
+## Reproduce a result
 
+- **Offline verification.** [Check the local package](REPRODUCE.md#consolidated-offline-check) and save a report of the steps that ran.
 - **From issued forecasts.** Follow the [figure and table guide](REPRODUCIBILITY.md) for a specific comparison.
 - **From cell tracks.** [Train the historical displacement models](refit/displacements/HISTORICAL.md) from the published MDCK Edge coordinates. To start at the generator stage, download the [three optional intermediate archives](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.5.0).
 - **From measured fields.** [Reconstruct the numerical mechanics inputs](refit/mechanics/reconstruct_nominal/README.md) or [repeat the comparison on 70 external tissue recordings](transfer/README.md).

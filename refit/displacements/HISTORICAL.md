@@ -87,6 +87,16 @@ For each recording, average the nine mean squared errors, then take the square r
 | Diffusion | 20.672 | 20.897 | 20.800 | 5.475 | 12.699 |
 | Gaussian mixture | 20.672 | 20.831 | 20.850 | 5.792 | 12.708 |
 
+## Evidence from release verification
+
+| Starting point | Run for this release | Agreement with recorded outputs |
+|---|---|---|
+| Public track XML | [16 point fits for seed 7](reference/from_tracks_seed7.json) | All 20 input packets matched, including ordered IDs and all 61 feature columns. The largest numerical difference was zero. |
+| Archived subset predictions | [Assembly for all three seeds](reference/baseline_audit.json) | All 60 packets matched the originally retained inputs before removing diagnostic labels. The XML-to-point training run above was repeated for seed 7 only. |
+| Released intermediate arrays | [Nested training for three seeds and the validation grid](reference/nested_replay.json) | Every candidate and selected displacement matched the recorded output across both families and all 54 banks. All twelve mixture validation scores were recovered. |
+
+The seed-7 checks meet at the 20 matching input packets. The downstream training used the archived numerical arrays so the two checks can be repeated independently. The largest absolute difference from a saved S1 table entry was below 6 × 10⁻¹³ in the table's units. These checks cover the CPU configuration described above.
+
 ## Fitting design
 
 1. **Point prediction.** There are five training films (04, 05, 06, 08 and 09), two validation films (02 and 07) and three previously studied diagnostic films (03, 10 and 11). Each subset uses its own training normalizers. A 48-unit GRU reads the last six observed displacements. A network with widths 32 and 24 adds a coarse velocity-field correction. The graph predictor uses three message-passing steps with 72 node and 56 edge channels. Each stage freezes earlier stages and selects its checkpoint on validation. [Training, loss functions and stopping rules](baseline.py)

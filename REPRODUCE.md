@@ -16,6 +16,18 @@ The command verifies all 63 indexed tables, checks the five frozen field rules o
 
 [Figure 1](publication/overview/) uses recording-level results and one island velocity map. Figures 2–6 use the comparisons originally indexed as 1–5 in S1 Data. The [manuscript gallery](publication/README.md#figures) maps the stable archive identifiers to the current figures. The six [study analysis plots](study/results/README.md) have separate numbering.
 
+## Consolidated offline check
+
+After creating the environments in this guide and the [displacement guide](refit/displacements/HISTORICAL.md), use a single command for the bundled analyses and the optional check of the original coordinate file.
+
+```sh
+../journal-env/bin/python -B verify_release.py --out ../review-check \
+  --study-python ../study-env/bin/python --fit-python ../displacement-env/bin/python \
+  --tracks ../MDCK_Edge_XMLs.zip
+```
+
+Omit `--tracks` if you have no copy of the Zenodo file. Omit the optional interpreter arguments to run only the publication checks. The command records which checks ran in `verification.json` and keeps each log. It uses no network access. Add `--exact` to require byte-identical TIFFs, identical regenerated S1 archive members and matching graph fingerprints for the relevant steps. The full command also checks the fixed Tlili measurements, candidate scores, field protocols, control calculations and temporal ordering. It leaves network training, source-movie processing and the external field replay to the separate commands below.
+
 ## Paired cell measurements, Figure 6 and comparison of two generators
 
 ```sh
