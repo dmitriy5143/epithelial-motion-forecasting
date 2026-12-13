@@ -209,7 +209,7 @@ def random_cloud(ids, seed):
 
 
 @torch.no_grad()
-def sample_mixture(model, norm, issued, *, seed):
+def sample_mixture(model, norm, issued, *, seed, historical=False):
     x = norm.features(issued['features'])
     result, means = [], []
     for start in range(0, len(x), 1536):
@@ -230,7 +230,13 @@ def sample_mixture(model, norm, issued, *, seed):
                       + np.sqrt(1 - correlation * correlation) * eps[:, :, 1]), axis=2)
         residuals = mu[rows, component] + np.exp(log_std[rows, component]) * z
         proposal = issued['proposal_px'][start:stop]
-        result.append(proposal[:, None] + residuals * norm.residual_std + norm.residual_mean)
+        # Both routes use the same affine transformation. Preserve their original
+        # float32 addition order for exact comparison with each saved experiment.
+        scaled = residuals * norm.residual_std
+        if historical:
+            result.append(proposal[:, None] + (scaled + norm.residual_mean))
+        else:
+            result.append(proposal[:, None] + scaled + norm.residual_mean)
         means.append(proposal + (probabilities[:, :, None] * mu).sum(axis=1) * norm.residual_std + norm.residual_mean)
     return np.concatenate(result).astype(np.float32), np.concatenate(means).astype(np.float32)
 

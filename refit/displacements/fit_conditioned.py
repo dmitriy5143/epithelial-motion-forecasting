@@ -58,7 +58,7 @@ def fit_generator(args, train, val, test):
         model, trace = fit_mixture(train, val, norm, **params, weight_decay=args.mixture_weight_decay,
                                    components=args.components)
         if test is not None:
-            bank, mean = sample_mixture(model, norm, test, seed=args.draw_seed)
+            bank, mean = sample_mixture(model, norm, test, seed=args.draw_seed, historical=True)
             if not np.isfinite(bank).all() or not np.isfinite(mean).all():
                 raise ValueError('Nonfinite issued mixture displacements.')
             np.savez_compressed(args.out / 'issued.npz', example_id=test['example_id'], candidates=bank,

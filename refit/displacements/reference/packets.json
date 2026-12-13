@@ -1,0 +1,17 @@
+{
+  "7": {
+    "sha256": "2938e8b4f15fb34695ea5754be34b9a3196341c7ccf665d3d889e8cb7da9d003",
+    "bytes": 122577027,
+    "file": "displacement-inputs-seed7.zip"
+  },
+  "42": {
+    "sha256": "c90fcd2ce858b163470ec8c160e69ab27f5ad30cb16a590dd0c57993e12f567f",
+    "bytes": 122334970,
+    "file": "displacement-inputs-seed42.zip"
+  },
+  "123": {
+    "sha256": "029e6f823281cd4071e9a20f6f7fc1b83996a47618dee74b4b57df417ecfbdb7",
+    "bytes": 122602541,
+    "file": "displacement-inputs-seed123.zip"
+  }
+}
