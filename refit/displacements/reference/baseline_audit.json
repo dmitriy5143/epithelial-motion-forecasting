@@ -1,0 +1,116 @@
+{
+  "scope": "Component checks on archived numerical inputs. The following comparisons isolate point-network training, issue-time features and packet assembly. They do not measure biological generalization.",
+  "environment": {
+    "numpy": "2.0.2",
+    "scipy": "1.17.1",
+    "torch": "2.8.0",
+    "cpu_threads": 4
+  },
+  "point_training": {
+    "method": "Refit all three stages from scratch using the archived graph tensors. Compare the selected active parameters and issued starting forecasts to their recorded counterparts. Compare all 61 conditioning columns across all eligible rows using the same fitted parameters.",
+    "seed": 7,
+    "fits": [
+      {
+        "training_films": [
+          "04",
+          "05",
+          "06"
+        ],
+        "stages": {
+          "temporal": {
+            "epochs_completed": 32,
+            "best_epoch": 20,
+            "best_validation_objective": 1.4208683967590332
+          },
+          "flow": {
+            "epochs_completed": 17,
+            "best_epoch": 3,
+            "best_validation_objective": 1.2757216691970825
+          },
+          "proposal": {
+            "epochs_completed": 48,
+            "best_epoch": 32,
+            "best_validation_objective": 1.2110342979431152
+          }
+        },
+        "eligible_origin_counts": {
+          "train": 56744,
+          "val": 40842,
+          "test": 100587
+        },
+        "maximum_absolute_active_parameter_difference": 0.0,
+        "maximum_absolute_starting_forecast_difference_px": 0.0,
+        "maximum_absolute_feature_difference": 0.0,
+        "equal_identities_and_targets": true
+      },
+      {
+        "training_films": [
+          "04",
+          "05",
+          "06",
+          "08",
+          "09"
+        ],
+        "stages": {
+          "temporal": {
+            "epochs_completed": 32,
+            "best_epoch": 21,
+            "best_validation_objective": 1.3735486268997192
+          },
+          "flow": {
+            "epochs_completed": 20,
+            "best_epoch": 14,
+            "best_validation_objective": 1.199520230293274
+          },
+          "proposal": {
+            "epochs_completed": 96,
+            "best_epoch": 84,
+            "best_validation_objective": 1.0868275165557861
+          }
+        },
+        "eligible_origin_counts": {
+          "train": 97669,
+          "val": 40842,
+          "test": 59662
+        },
+        "maximum_absolute_active_parameter_difference": 0.0,
+        "maximum_absolute_starting_forecast_difference_px": 0.0,
+        "maximum_absolute_feature_difference": 0.0,
+        "equal_identities_and_targets": true
+      }
+    ]
+  },
+  "packet_assembly": {
+    "method": "Assemble the nested inputs from the archived subset outputs. Compare all ordered origins, film labels, 61 feature columns, forecasts and observed displacements against the retained generator inputs before withholding diagnostic labels.",
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "subset_sources_per_seed": 16,
+    "packets_per_seed": 20,
+    "exactly_equal_packets": 60,
+    "rows_per_final_training_packet": 97669,
+    "rows_per_validation_packet": 7000,
+    "rows_per_diagnostic_film": 9000
+  },
+  "issue_time_check": {
+    "method": "Using the original validation-selected seed-7 model with all five training films, rebuild the input graphs from the public XML archive. Independently replace held future displacement labels and invert the held eligibility mask after fitting. Evaluate the three predictions and 61 conditioning columns on all visible nodes. The positive control adds one normalized unit to the last horizontal increment for eligible histories.",
+    "validation": {
+      "current_rows": 48365,
+      "eligible_rows": 40842,
+      "altered_by_label_change": 0,
+      "altered_by_mask_change": 0,
+      "graph_predictions_changed_by_current_history_control": 48355
+    },
+    "diagnostic": {
+      "current_rows": 70330,
+      "eligible_rows": 59662,
+      "altered_by_label_change": 0,
+      "altered_by_mask_change": 0,
+      "graph_predictions_changed_by_current_history_control": 70311
+    },
+    "eligible_rows_with_identical_forecast_target_features_and_id_using_rebuilt_graphs": 198173,
+    "scope": "The intervention tests the issuance code after fitting. It does not evaluate possible errors in cell tracking or retrospective cohort selection."
+  }
+}

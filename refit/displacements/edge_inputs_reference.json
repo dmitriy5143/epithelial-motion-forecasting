@@ -1,0 +1,370 @@
+{
+  "04,05,06": {
+    "sha256": "62b55e811af88b0dec3d1d4c2234d04103aec3a9f1be7f95eefb1d7609b3384d",
+    "counts": {
+      "train": {
+        "nodes": 66971,
+        "edges": 345146,
+        "self_edges": 1,
+        "eligible": 56744
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 118200,
+        "edges": 648690,
+        "self_edges": 2,
+        "eligible": 100587
+      }
+    }
+  },
+  "04,05,06,08": {
+    "sha256": "715d53fd42b0fff058f41be1fb0ee5e9d8a288918bdfae4c8bb9e4f3f917f339",
+    "counts": {
+      "train": {
+        "nodes": 89058,
+        "edges": 446525,
+        "self_edges": 1,
+        "eligible": 75624
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 96113,
+        "edges": 547311,
+        "self_edges": 2,
+        "eligible": 81707
+      }
+    }
+  },
+  "04,05,06,08,09": {
+    "sha256": "551006d3bc393b6db82c6fd6a7dd15a1dc69eb633e6858e6708c3a7bc3e95d66",
+    "counts": {
+      "train": {
+        "nodes": 114841,
+        "edges": 588768,
+        "self_edges": 1,
+        "eligible": 97669
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 70330,
+        "edges": 405068,
+        "self_edges": 2,
+        "eligible": 59662
+      }
+    }
+  },
+  "04,05,06,09": {
+    "sha256": "4c2b178a1e5cd9f2da7e7b249e61fc0ccad047a0fe821eef92b173893d0a0446",
+    "counts": {
+      "train": {
+        "nodes": 92754,
+        "edges": 487389,
+        "self_edges": 1,
+        "eligible": 78789
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 92417,
+        "edges": 506447,
+        "self_edges": 2,
+        "eligible": 78542
+      }
+    }
+  },
+  "04,05,08": {
+    "sha256": "abc06951fcb74ea59ca9e6a334f962668e9c29e7d3df2aaf9bab523c15f4349e",
+    "counts": {
+      "train": {
+        "nodes": 66342,
+        "edges": 337652,
+        "self_edges": 0,
+        "eligible": 56303
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 118829,
+        "edges": 656184,
+        "self_edges": 3,
+        "eligible": 101028
+      }
+    }
+  },
+  "04,05,08,09": {
+    "sha256": "e145d4d5867ce01b9143abce036ea0359acfbf09f01fe75248971659649c3469",
+    "counts": {
+      "train": {
+        "nodes": 92125,
+        "edges": 479895,
+        "self_edges": 0,
+        "eligible": 78348
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 93046,
+        "edges": 513941,
+        "self_edges": 3,
+        "eligible": 78983
+      }
+    }
+  },
+  "04,05,09": {
+    "sha256": "d1b620499bf6bcd489f7827fb5a75f8050cf35aa7a3675754cf9af4666e051fc",
+    "counts": {
+      "train": {
+        "nodes": 70038,
+        "edges": 378516,
+        "self_edges": 0,
+        "eligible": 59468
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 115133,
+        "edges": 615320,
+        "self_edges": 3,
+        "eligible": 97863
+      }
+    }
+  },
+  "04,06,08": {
+    "sha256": "a08bdffce5fa454f5b489a4c40d90826165051454e4987dcddf33ffad3db2a81",
+    "counts": {
+      "train": {
+        "nodes": 67210,
+        "edges": 335897,
+        "self_edges": 1,
+        "eligible": 57177
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 117961,
+        "edges": 657939,
+        "self_edges": 2,
+        "eligible": 100154
+      }
+    }
+  },
+  "04,06,08,09": {
+    "sha256": "56a0d5e70f2b6c68544c391eded1fc453317000e5150fdb830ca968c9b597162",
+    "counts": {
+      "train": {
+        "nodes": 92993,
+        "edges": 478140,
+        "self_edges": 1,
+        "eligible": 79222
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 92178,
+        "edges": 515696,
+        "self_edges": 2,
+        "eligible": 78109
+      }
+    }
+  },
+  "04,06,09": {
+    "sha256": "c177c76b62a11e20fa7d88e787b8b9b13e760024cbe319288b7e50e9ee95cb4a",
+    "counts": {
+      "train": {
+        "nodes": 70906,
+        "edges": 376761,
+        "self_edges": 1,
+        "eligible": 60342
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 114265,
+        "edges": 617075,
+        "self_edges": 2,
+        "eligible": 96989
+      }
+    }
+  },
+  "04,08,09": {
+    "sha256": "f1cfe33e9fc6933347126936812b53e475eb5a26012106c49649f4277f05ddc5",
+    "counts": {
+      "train": {
+        "nodes": 70277,
+        "edges": 369267,
+        "self_edges": 0,
+        "eligible": 59901
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 114894,
+        "edges": 624569,
+        "self_edges": 3,
+        "eligible": 97430
+      }
+    }
+  },
+  "05,06,08": {
+    "sha256": "0c4073bae68643ae3ca4917fd48431cb65279df7efffc084891f9c4b33935b9c",
+    "counts": {
+      "train": {
+        "nodes": 66651,
+        "edges": 320880,
+        "self_edges": 1,
+        "eligible": 56648
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 118520,
+        "edges": 672956,
+        "self_edges": 2,
+        "eligible": 100683
+      }
+    }
+  },
+  "05,06,08,09": {
+    "sha256": "5655ed58eeee05b190d7ce3b5dc8d3cf14bc65d7b3a137803b49fde599147337",
+    "counts": {
+      "train": {
+        "nodes": 92434,
+        "edges": 463123,
+        "self_edges": 1,
+        "eligible": 78693
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 92737,
+        "edges": 530713,
+        "self_edges": 2,
+        "eligible": 78638
+      }
+    }
+  },
+  "05,06,09": {
+    "sha256": "dddf09ffe235566d54c27899922c068a16950a12b19005c7f79d760765c57d6c",
+    "counts": {
+      "train": {
+        "nodes": 70347,
+        "edges": 361744,
+        "self_edges": 1,
+        "eligible": 59813
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 114824,
+        "edges": 632092,
+        "self_edges": 2,
+        "eligible": 97518
+      }
+    }
+  },
+  "05,08,09": {
+    "sha256": "5b0cc46c1fc69c8e404758b01a277cdad5a5e8ae8fedc87454b616d975c08a72",
+    "counts": {
+      "train": {
+        "nodes": 69718,
+        "edges": 354250,
+        "self_edges": 0,
+        "eligible": 59372
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 115453,
+        "edges": 639586,
+        "self_edges": 3,
+        "eligible": 97959
+      }
+    }
+  },
+  "06,08,09": {
+    "sha256": "c6ed237c53b9295dafa84619583ccc51ff6be70a915153aa047e8a5d19d603d4",
+    "counts": {
+      "train": {
+        "nodes": 70586,
+        "edges": 352495,
+        "self_edges": 1,
+        "eligible": 60246
+      },
+      "val": {
+        "nodes": 48365,
+        "edges": 281384,
+        "self_edges": 2,
+        "eligible": 40842
+      },
+      "test": {
+        "nodes": 114585,
+        "edges": 641341,
+        "self_edges": 2,
+        "eligible": 97085
+      }
+    }
+  }
+}
