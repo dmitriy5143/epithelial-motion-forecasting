@@ -1,6 +1,8 @@
 # Refit displacement generators and selectors
 
-The directory supports two checks. The first fits a track-only benchmark from public coordinates. The second runs the historical downstream training recipes with caller-supplied numerical inputs.
+**For Figure 2A and S1, start with the [historical MDCK Edge workflow](HISTORICAL.md).** It constructs the original inputs from public tracks, trains the point predictor for each film subset, and refits the two generators and the selection rules. [Input details and timing checks](EDGE_INPUTS.md).
+
+The two additional paths below fit a track-only benchmark from public coordinates or run individual stages on supplied numerical inputs.
 
 ## Track-only check from published observations
 
@@ -42,6 +44,6 @@ The generator commands fit weights and train-only scales from scratch. The selec
 
 Use `mixture` or `selectors` as the first argument for the other stages. `--issued` is optional and its predictions use the issue-time inputs. Saved state dictionaries contain the newly fitted parameters. The command checks shapes, finite values and disjoint split films. It relies on the operator to establish which source films produced each fitted input.
 
-The numerical implementation was checked locally against original retained packets using seed 7. The final generator fits and the two final candidate-risk fits recovered the recorded parameters bitwise. [Scalar verification receipt](reference/conditional_refits_seed7.json). The exact historical upstream feature construction, training of its point-prediction network and production of the original cross-fitted feature packets remain outside this public fit interface. [Reproduce the scores of the original ensembles](../../ensembles/README.md).
+The numerical implementation was checked locally against original retained packets using seed 7. The final generator fits and the two final candidate-risk fits recovered the recorded parameters bitwise. [Scalar verification receipt](reference/conditional_refits_seed7.json). The [complete historical workflow](HISTORICAL.md) handles the cross-fitted inputs and film exclusions. [Reproduce the scores of the original ensembles](../../ensembles/README.md).
 
 Generator references: [Ho, Jain and Abbeel, diffusion](https://proceedings.neurips.cc/paper/2020/hash/4c5bcfec8584af0d967f1ab10179ca4b-Abstract.html), [Song, Meng and Ermon, implicit sampling](https://arxiv.org/abs/2010.02502) and [Bishop, mixture density networks](https://www.microsoft.com/en-us/research/publication/mixture-density-networks/).

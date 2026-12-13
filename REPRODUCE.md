@@ -42,6 +42,10 @@ For each historical generator, the release includes all 64 issued displacement v
 
 The [source-track refit](refit/displacements/) trains a new diffusion model and Gaussian mixture directly from the published coordinate archive. It uses six completed cell displacements and a ridge starting forecast. Each candidate selection rule is chosen on the two validation movies. The three historical evaluation movies remain separate from fitting. The result is a secondary comparison with an independently reproducible feature set and one training initialization.
 
+## Train the historical cell predictors and reproduce the S1 generator tables
+
+Use the [nested training guide](refit/displacements/HISTORICAL.md) for Figure 2A and S1. It covers the full path from the MDCK Edge track archive and a shorter path that starts from the intermediate arrays. The two paths meet at the 61 conditioning columns and the starting forecast. The guide also includes a test of time ordering, a separate check of the validation grid and a comparison of all 54 candidate banks to the released measurements. The DCIS.COM comparison in Figure 2B starts from archived errors.
+
 ## Additional comparisons in S1
 
 ```sh

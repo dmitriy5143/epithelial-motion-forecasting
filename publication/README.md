@@ -4,6 +4,8 @@ The study compares two forecasts made from time-lapse microscopy. One predicts w
 
 **Russian manuscript** · [Download the Word file](Manuscript_RU.docx). The figure captions are in the manuscript. The six figures are available below as separate TIFFs.
 
+**Code availability update.** The version cited in this Russian manuscript is v0.4.3. The [v0.5.0 training guide](../refit/displacements/HISTORICAL.md) now includes the MDCK Edge feature construction, point network, nested generator fits and selection rules. The numerical tables in S1 Data retain their original values and identifiers.
+
 **Supplementary methods in Russian** · [Read the PDF](S1_Text.pdf) · [Download the editable Word file](S1_Text.docx). Section 2 compares two conditional generators and reports a separate refit using only individual cell tracks. Section 7 links each hypothesis to its controls and experimental units. Section 8 describes the paired measurements in the Tlili recording and compares the same four kinematic rules on the historical MDCK Edge films.
 
 **Numerical data** · [Download S1 Data](S1_Data.zip). Its 63 analytical tables include figure and table values, results by recording, frozen coefficients and the additional control comparisons. The archive also contains a file index and variable definitions. [External velocity fields and checksums](../transfer/README.md) · [Download the versioned field archives](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.1.0).

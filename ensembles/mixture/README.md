@@ -4,6 +4,8 @@ Two generators propose 64 two-dimensional endpoint displacements from the same f
 
 Mixture stopping, recipe choice and selector-family selection used validation movies 02 and 07. The two shared point rules had previously been tuned against diffusion draws. The third rule, a candidate-risk predictor, was trained separately for each generator. This comparison tests whether the difference between selecting at issue time and choosing after observation appears with both generators. It does not estimate an independently optimized ranking of the two architectures.
 
+The [training guide](../../refit/displacements/HISTORICAL.md) includes the four-configuration mixture validation grid, selection rules for both families and a direct reconstruction of the three S1 generator tables.
+
 ## Forecast data
 
 Filenames identify the training seed, movie and draw offset. Each file in [vectors](vectors/) contains two numeric arrays in native movie pixels. The corresponding [historical forecast inputs](../../study/modules/historical/input/) provide the ordered origin IDs, observed displacements and starting forecasts. The origin-order digest in the issued summary identifies the matching rows. It covers the UTF-8 IDs separated by newlines, including the final newline.

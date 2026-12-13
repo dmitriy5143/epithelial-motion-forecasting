@@ -8,4 +8,4 @@ With the [study dependencies](../study/requirements.lock.txt) installed, run fro
 python ensembles/verify.py --out ensemble-check.json --workers 2
 ```
 
-The check aligns identifiers, validates the archives, recomputes squared distance to the closest candidate and the fair energy score, and generates three isotropic controls per window with the same proposal centre and correction lengths. It compares all eight example-level quantities against their archived values and reports maximum absolute discrepancies. The generator's training state is outside the scope of this scoring replay.
+The check aligns identifiers, validates the archives, recomputes squared distance to the closest candidate and the fair energy score, and generates three isotropic controls per window with the same proposal centre and correction lengths. It compares all eight example-level quantities against their archived values and reports maximum absolute discrepancies. For training from the original tracks or intermediate arrays, follow the [nested refit](../refit/displacements/HISTORICAL.md).
