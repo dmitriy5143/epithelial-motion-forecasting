@@ -6,8 +6,8 @@ authors:
   - name: "dmitriy5143"
     website: "https://github.com/dmitriy5143"
 repository-code: "https://github.com/dmitriy5143/epithelial-motion-forecasting"
-version: "0.5.0"
-date-released: 2026-12-13
+version: "0.5.1"
+date-released: 2026-12-14
 license: MIT
 keywords:
   - epithelial motion

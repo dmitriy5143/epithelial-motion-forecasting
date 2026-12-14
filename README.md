@@ -13,7 +13,7 @@ Start with the [Russian manuscript, six figures and supporting data](publication
 - **From cell tracks.** [Train the historical displacement models](refit/displacements/HISTORICAL.md) from the published MDCK Edge coordinates. To start at the generator stage, download the [three optional intermediate archives](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.5.0).
 - **From measured fields.** [Reconstruct the numerical mechanics inputs](refit/mechanics/reconstruct_nominal/README.md) or [repeat the comparison on 70 external tissue recordings](transfer/README.md).
 
-The Russian manuscript describes the data and code available at v0.4.3. Release v0.5.0 adds reproducible training of the MDCK Edge point predictor and the nested generator and selector fits. These checks use the same recordings and endpoints.
+The manuscript and supplement in v0.5.1 describe how we [selected cells in the MDCK Edge recordings](refit/displacements/EDGE_INPUTS.md#cohort-and-timing) and which stages we retrained. In each recording, we selected the 8% of first-frame cells closest to the coordinate medians after scaling each axis. We kept that group fixed. The label “MDCK Edge” in Figure 2A identifies the recording series. Distance to the tissue boundary played no role in selecting cells. The forecasts and numerical results are unchanged from v0.5.0.
 
 ## Analyses
 

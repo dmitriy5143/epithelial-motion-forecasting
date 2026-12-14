@@ -1,6 +1,6 @@
 # Reviewer reproduction guide
 
-From a clean checkout, use Python 3.12. Run the following commands at the repository root in an environment with assertions enabled. Use a new output directory for each run. The journal environment renders all six manuscript TIFFs. The separate study environment supports image measurements and independent analyses.
+Start from a clean checkout of tag `v0.5.1` or extract the corresponding source archive. Run the following commands from its root directory with Python 3.12 and assertions enabled. Use a new output directory for each run. The journal environment renders all six manuscript TIFFs. The separate study environment supports image measurements and independent analyses.
 
 The [figure-by-figure reproducibility table](REPRODUCIBILITY.md) lists inputs, commands and verification targets for the principal findings.
 
@@ -18,7 +18,16 @@ The command verifies all 63 indexed tables, checks the five frozen field rules o
 
 ## Consolidated offline check
 
-After creating the environments in this guide and the [displacement guide](refit/displacements/HISTORICAL.md), use a single command for the bundled analyses and the optional check of the original coordinate file.
+For the full set of offline checks, create two additional environments alongside the journal environment. To include the check of the original coordinates, download [MDCK_Edge_XMLs.zip](https://zenodo.org/records/4959169/files/MDCK_Edge_XMLs.zip?download=1) and place it in the parent directory of the checkout.
+
+```sh
+python3.12 -m venv ../study-env
+../study-env/bin/python -m pip install -r study/requirements-imaging.txt
+python3.12 -m venv ../displacement-env
+../displacement-env/bin/python -m pip install -r refit/displacements/requirements.txt
+```
+
+Once the environments and inputs are available, this command runs offline.
 
 ```sh
 ../journal-env/bin/python -B verify_release.py --out ../review-check \
@@ -26,13 +35,13 @@ After creating the environments in this guide and the [displacement guide](refit
   --tracks ../MDCK_Edge_XMLs.zip
 ```
 
-Omit `--tracks` if you have no copy of the Zenodo file. Omit the optional interpreter arguments to run only the publication checks. The command records which checks ran in `verification.json` and keeps each log. It uses no network access. Add `--exact` to require byte-identical TIFFs, identical regenerated S1 archive members and matching graph fingerprints for the relevant steps. The full command also checks the fixed Tlili measurements, candidate scores, field protocols, control calculations and temporal ordering. It leaves network training, source-movie processing and the external field replay to the separate commands below.
+Omit `--tracks` if you have no copy of the Zenodo file. To run only the journal checks, omit all three optional arguments and use the journal environment alone. The command records which checks ran in `verification.json` and keeps each log. Add `--exact` to require byte-identical TIFFs, identical regenerated S1 archive members and matching graph fingerprints for the relevant steps. The full command also checks the fixed Tlili measurements, candidate scores, field protocols, control calculations and temporal ordering. The separate workflows below cover training, source-movie processing and the external field replay.
 
 ## Paired cell measurements, Figure 6 and comparison of two generators
 
+Use the study environment created above. The observation command requires access to the original movies.
+
 ```sh
-python3.12 -m venv ../study-env
-../study-env/bin/python -m pip install -r study/requirements-imaging.txt
 ../study-env/bin/python -B tlili/reproduce.py --out ../tlili-results
 ../study-env/bin/python -B publication/support_data/update_tlili.py --tables ../tlili-results --out ../S1_Data.zip
 ../study-env/bin/python -B publication/verify_data.py ../S1_Data.zip
@@ -50,13 +59,18 @@ On systems without Arial, append `--font "DejaVu Sans"`.
 
 The observation command downloads the two original movies and compares every recovered position, track identifier and phase-texture measurement with the packaged inputs. It also accepts local copies of the two source movies. [Tlili methods](tlili/README.md) · [Source movies and decoder requirements](observation/README.md)
 
-For each historical generator, the release includes all 64 issued displacement vectors at each origin in each of 27 draws. The supplement rebuild recalculates the nearest displacement, mean and fair energy score, checks the issued selection, and compares selection errors on the starts shared by all three training initializations. The Gaussian mixture also provides its analytic conditional mean. Each initialization uses 9,000 windows per movie. Its three draws repeat those windows. The initializations overlap in only part of their windows. The scripts evaluate frozen forecasts and do not refit the original neural networks. [Diffusion candidates](ensembles/README.md) · [Gaussian mixture candidates and outputs](ensembles/mixture/README.md)
+For each historical generator, the release includes 27 sets of forecasts across three recordings, three training seeds and three draws. Each set contains all 64 displacement vectors for each of 9,000 forecast origins. The draws share the same origins within a seed. Origins overlap partially across seeds. The supplement rebuild recalculates the nearest displacement, ensemble mean and fair energy score, checks the issued selection, and compares selection errors on the origins shared by all three seeds. The Gaussian mixture also supplies its analytic conditional mean. These checks use frozen forecasts. [Diffusion candidates](ensembles/README.md) · [Gaussian mixture candidates and outputs](ensembles/mixture/README.md)
 
-The [source-track refit](refit/displacements/) trains a new diffusion model and Gaussian mixture directly from the published coordinate archive. It uses six completed cell displacements and a ridge starting forecast. Each candidate selection rule is chosen on the two validation movies. The three historical evaluation movies remain separate from fitting. The result is a secondary comparison with an independently reproducible feature set and one training initialization.
+The [track-only benchmark](refit/displacements/README.md#track-only-check-from-published-observations) trains a new diffusion model and Gaussian mixture from six completed cell displacements and a ridge starting forecast. It samples windows across the whole field of view, using 18,000 per training film and 3,500 per validation film. We selected one rule for each generator on the two validation films. For evaluation we used the same 9,000 origins per film as in the main comparison for seed 7.
 
 ## Train the historical cell predictors and reproduce the S1 generator tables
 
-Use the [nested training guide](refit/displacements/HISTORICAL.md) for Figure 2A and S1. It covers the full path from the MDCK Edge track archive and a shorter path that starts from the intermediate arrays. The two paths meet at the 61 conditioning columns and the starting forecast. The guide also includes a test of time ordering, a separate check of the validation grid and a comparison of all 54 candidate banks to the released measurements. The DCIS.COM comparison in Figure 2B starts from archived errors.
+Use the [nested training guide](refit/displacements/HISTORICAL.md) for Figure 2A and S1. The [cohort and timing specification](refit/displacements/EDGE_INPUTS.md#cohort-and-timing) describes the fixed sample of 8% of first-frame cells in each recording, the split by film and the eligibility of each forecast window. We checked training in two stages. The starting forecast and the 61 features produced in the first stage serve as inputs to both generators in the second.
+
+1. **From coordinates.** The [seed 7 run](refit/displacements/reference/from_tracks_seed7.json) retrained all 16 point predictors from the published MDCK Edge tracks. All 20 sets of generator inputs matched the saved values and identifiers.
+2. **From saved inputs.** We retrained both generators and their selection rules for seeds 7, 42 and 123 using the [three input archives hosted with v0.5.0](https://github.com/dmitriy5143/epithelial-motion-forecasting/releases/tag/v0.5.0). The [comparison of issued forecasts](refit/displacements/reference/nested_replay.json) verified every candidate and selected displacement across 54 sets of forecasts. These cover two generators, three recordings, three seeds and three draws.
+
+The training guide also covers the test of time ordering, the validation grid and the reconstruction of the S1 tables. The separate DCIS.COM comparison in Figure 2B starts from archived errors.
 
 ## Additional comparisons in S1
 
